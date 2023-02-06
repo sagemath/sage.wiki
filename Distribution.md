@@ -149,7 +149,7 @@ See [this post on sage-devel](https://groups.google.com/d/msg/sage-devel/jdLfIKQ
 * Allows user-installs, given that the nix package manager is already installed.
 * To install: `nix-env -iA nixpkgs.sage` or on NixOS just add sage to your `environment.systemPackages`
 * Betas are usually packaged in [a PR](https://github.com/NixOS/nixpkgs/pull/44527) until the release is final.
-* Currently (2018-07-26) maintained by timokau. Any help is appreciated. If you are interested (even if you don't know anything about nix yet), [open an issue](https://github.com/NixOS/nixpkgs/issues/new) pinging @timokau and I'll help you get started.
+* Currently (2018-07-26) maintained by timokau. Any help is appreciated. If you are interested (even if you don't know anything about nix yet), [open an issue](https://github.com/NixOS/nixpkgs/issues/new) pinging `@`timokau and I'll help you get started.
 
 ## RPM package (Fedora, Mandriva)
 
@@ -178,7 +178,7 @@ providing SageMath... See
 As of 2022-08 (Sage 9.6/9.7) in search of maintainers.
 
 * pending tickets: [component: "porting: cygwin"](https://trac.sagemath.org/query?status=!closed&component=porting%3A+Cygwin)
-* wiki pages on Sage's trac: [Cygwin32](https://trac.sagemath.org/wiki/CygwinPort), [Cygwin64](https://trac.sagemath.org/wiki/Cygwin64Port)
+* wiki pages on Sage's trac: [Cygwin32](https://github.com/sagemath/trac_to_gh/wiki/CygwinPort), [Cygwin64](https://github.com/sagemath/trac_to_gh/wiki/Cygwin64Port)
 
 ## SageMath installer for Windows (abandoned 2021)
 
@@ -193,7 +193,7 @@ As of 2022-08 (Sage 9.6/9.7) in search of maintainers.
 
 # Porting to exotic architectures
 
-* trac-wiki: [Porting SageMath to Exotic architectures](https://trac.sagemath.org/wiki/ExoticPorts)
+* trac-wiki: [Porting SageMath to Exotic architectures](https://github.com/sagemath/trac_to_gh/wiki/ExoticPorts)
 
 ## BSD (2020 most recent activity as of 2022)
 

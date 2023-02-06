@@ -7,185 +7,185 @@ Put your name and the bugs you plan to kill here.  :
 
 nw = needs work
 
-* William: #3852, (GIVE UP: #7870, #5187,#7837,  #4795, #6392, #7954 (nw), #3984);   SLAIN: day 4 -- fixed the virtual box farm, helped with NIS;   day 3 --  #4306, #7516,  slow disk (!!), #6018, #7975 (which closes, #2317, #2318, #2319, #4775, #5807, and many others);  day 2 -- #7972,  #5107,  #6428,  #6967, #5994, #3329,  #6960, #5646, ;  day 1 -- #4453, #6920, #6207, #3964, #7485, #6296,  #7959, #4889; Wontfix: #5998, #3248, #7896, #5807
+* William: [#3852](https://github.com/sagemath/sage/issues/3852), (GIVE UP: [#7870](https://github.com/sagemath/sage/issues/7870), [#5187](https://github.com/sagemath/sage/issues/5187),[#7837](https://github.com/sagemath/sage/issues/7837),  [#4795](https://github.com/sagemath/sage/issues/4795), [#6392](https://github.com/sagemath/sage/issues/6392), [#7954](https://github.com/sagemath/sage/issues/7954) (nw), [#3984](https://github.com/sagemath/sage/issues/3984));   SLAIN: day 4 -- fixed the virtual box farm, helped with NIS;   day 3 --  [#4306](https://github.com/sagemath/sage/issues/4306), [#7516](https://github.com/sagemath/sage/issues/7516),  slow disk (!!), [#6018](https://github.com/sagemath/sage/issues/6018), [#7975](https://github.com/sagemath/sage/issues/7975) (which closes, [#2317](https://github.com/sagemath/sage/issues/2317), [#2318](https://github.com/sagemath/sage/issues/2318), [#2319](https://github.com/sagemath/sage/issues/2319), [#4775](https://github.com/sagemath/sage/issues/4775), [#5807](https://github.com/sagemath/sage/issues/5807), and many others);  day 2 -- [#7972](https://github.com/sagemath/sage/issues/7972),  [#5107](https://github.com/sagemath/sage/issues/5107),  [#6428](https://github.com/sagemath/sage/issues/6428),  [#6967](https://github.com/sagemath/sage/issues/6967), [#5994](https://github.com/sagemath/sage/issues/5994), [#3329](https://github.com/sagemath/sage/issues/3329),  [#6960](https://github.com/sagemath/sage/issues/6960), [#5646](https://github.com/sagemath/sage/issues/5646), ;  day 1 -- [#4453](https://github.com/sagemath/sage/issues/4453), [#6920](https://github.com/sagemath/sage/issues/6920), [#6207](https://github.com/sagemath/sage/issues/6207), [#3964](https://github.com/sagemath/sage/issues/3964), [#7485](https://github.com/sagemath/sage/issues/7485), [#6296](https://github.com/sagemath/sage/issues/6296),  [#7959](https://github.com/sagemath/sage/issues/7959), [#4889](https://github.com/sagemath/sage/issues/4889); Wontfix: [#5998](https://github.com/sagemath/sage/issues/5998), [#3248](https://github.com/sagemath/sage/issues/3248), [#7896](https://github.com/sagemath/sage/issues/7896), [#5807](https://github.com/sagemath/sage/issues/5807)
 
-* Nils: #5295, #7961
+* Nils: [#5295](https://github.com/sagemath/sage/issues/5295), [#7961](https://github.com/sagemath/sage/issues/7961)
 
-* Burcin: #4039, #1773, #5014, #7748 (#5650), done: #7957,  #7916, #7822, #7918, #6961, #7876, #6160, #7363, #7955, #7950, #7951, #6465 (#3863), #6559 (#6403)
+* Burcin: [#4039](https://github.com/sagemath/sage/issues/4039), [#1773](https://github.com/sagemath/sage/issues/1773), [#5014](https://github.com/sagemath/sage/issues/5014), [#7748](https://github.com/sagemath/sage/issues/7748) ([#5650](https://github.com/sagemath/sage/issues/5650)), done: [#7957](https://github.com/sagemath/sage/issues/7957),  [#7916](https://github.com/sagemath/sage/issues/7916), [#7822](https://github.com/sagemath/sage/issues/7822), [#7918](https://github.com/sagemath/sage/issues/7918), [#6961](https://github.com/sagemath/sage/issues/6961), [#7876](https://github.com/sagemath/sage/issues/7876), [#6160](https://github.com/sagemath/sage/issues/6160), [#7363](https://github.com/sagemath/sage/issues/7363), [#7955](https://github.com/sagemath/sage/issues/7955), [#7950](https://github.com/sagemath/sage/issues/7950), [#7951](https://github.com/sagemath/sage/issues/7951), [#6465](https://github.com/sagemath/sage/issues/6465) ([#3863](https://github.com/sagemath/sage/issues/3863)), [#6559](https://github.com/sagemath/sage/issues/6559) ([#6403](https://github.com/sagemath/sage/issues/6403))
 
-* Tim: #5786, #6069, #7986
+* Tim: [#5786](https://github.com/sagemath/sage/issues/5786), [#6069](https://github.com/sagemath/sage/issues/6069), [#7986](https://github.com/sagemath/sage/issues/7986)
 
-* wjp: #7794, #3123, #7954 done: #7967 #7959, #3154 -- #7979, #5843, #6625, #7988 -- #8002, #7995, #7993  Wontfix: #3114, #4683, #5186, #6279
+* wjp: [#7794](https://github.com/sagemath/sage/issues/7794), [#3123](https://github.com/sagemath/sage/issues/3123), [#7954](https://github.com/sagemath/sage/issues/7954) done: [#7967](https://github.com/sagemath/sage/issues/7967) [#7959](https://github.com/sagemath/sage/issues/7959), [#3154](https://github.com/sagemath/sage/issues/3154) -- [#7979](https://github.com/sagemath/sage/issues/7979), [#5843](https://github.com/sagemath/sage/issues/5843), [#6625](https://github.com/sagemath/sage/issues/6625), [#7988](https://github.com/sagemath/sage/issues/7988) -- [#8002](https://github.com/sagemath/sage/issues/8002), [#7995](https://github.com/sagemath/sage/issues/7995), [#7993](https://github.com/sagemath/sage/issues/7993)  Wontfix: [#3114](https://github.com/sagemath/sage/issues/3114), [#4683](https://github.com/sagemath/sage/issues/4683), [#5186](https://github.com/sagemath/sage/issues/5186), [#6279](https://github.com/sagemath/sage/issues/6279)
 
-* Arthur: setup NIS, #6737, #4666, #5062, #3517, #6375, #3898
+* Arthur: setup NIS, [#6737](https://github.com/sagemath/sage/issues/6737), [#4666](https://github.com/sagemath/sage/issues/4666), [#5062](https://github.com/sagemath/sage/issues/5062), [#3517](https://github.com/sagemath/sage/issues/3517), [#6375](https://github.com/sagemath/sage/issues/6375), [#3898](https://github.com/sagemath/sage/issues/3898)
 
-* Sebastian: #6942, #6486, #7958, #7949, #3436
+* Sebastian: [#6942](https://github.com/sagemath/sage/issues/6942), [#6486](https://github.com/sagemath/sage/issues/6486), [#7958](https://github.com/sagemath/sage/issues/7958), [#7949](https://github.com/sagemath/sage/issues/7949), [#3436](https://github.com/sagemath/sage/issues/3436)
 
-* Simon: #2607, #3870, #5960
+* Simon: [#2607](https://github.com/sagemath/sage/issues/2607), [#3870](https://github.com/sagemath/sage/issues/3870), [#5960](https://github.com/sagemath/sage/issues/5960)
 
-* Craig: #2480, #3349, #3355, #4643, #4651, #4663, #4664, #4795, #4797, #4968, #5367, #5545, #6020, #6072, #6199, #7095, #7262, #8007
+* Craig: [#2480](https://github.com/sagemath/sage/issues/2480), [#3349](https://github.com/sagemath/sage/issues/3349), [#3355](https://github.com/sagemath/sage/issues/3355), [#4643](https://github.com/sagemath/sage/issues/4643), [#4651](https://github.com/sagemath/sage/issues/4651), [#4663](https://github.com/sagemath/sage/issues/4663), [#4664](https://github.com/sagemath/sage/issues/4664), [#4795](https://github.com/sagemath/sage/issues/4795), [#4797](https://github.com/sagemath/sage/issues/4797), [#4968](https://github.com/sagemath/sage/issues/4968), [#5367](https://github.com/sagemath/sage/issues/5367), [#5545](https://github.com/sagemath/sage/issues/5545), [#6020](https://github.com/sagemath/sage/issues/6020), [#6072](https://github.com/sagemath/sage/issues/6072), [#6199](https://github.com/sagemath/sage/issues/6199), [#7095](https://github.com/sagemath/sage/issues/7095), [#7262](https://github.com/sagemath/sage/issues/7262), [#8007](https://github.com/sagemath/sage/issues/8007)
 
-* Robert Bradshaw: #7016, #3638, #4621, #5005, #5235, #5091, #6515, #2899, #3250, #3400, #7741, #4696, #7932, #3103, #4834, #383, #5005, #5501, #7585 (#7880, #7881, #7883, #7884, #7885), #7748, #3209 (and hopefully a whole swatter full of tiny ones), #7930, #7984, #5739, #7987
+* Robert Bradshaw: [#7016](https://github.com/sagemath/sage/issues/7016), [#3638](https://github.com/sagemath/sage/issues/3638), [#4621](https://github.com/sagemath/sage/issues/4621), [#5005](https://github.com/sagemath/sage/issues/5005), [#5235](https://github.com/sagemath/sage/issues/5235), [#5091](https://github.com/sagemath/sage/issues/5091), [#6515](https://github.com/sagemath/sage/issues/6515), [#2899](https://github.com/sagemath/sage/issues/2899), [#3250](https://github.com/sagemath/sage/issues/3250), [#3400](https://github.com/sagemath/sage/issues/3400), [#7741](https://github.com/sagemath/sage/issues/7741), [#4696](https://github.com/sagemath/sage/issues/4696), [#7932](https://github.com/sagemath/sage/issues/7932), [#3103](https://github.com/sagemath/sage/issues/3103), [#4834](https://github.com/sagemath/sage/issues/4834), [#383](https://github.com/sagemath/sage/issues/383), [#5005](https://github.com/sagemath/sage/issues/5005), [#5501](https://github.com/sagemath/sage/issues/5501), [#7585](https://github.com/sagemath/sage/issues/7585) ([#7880](https://github.com/sagemath/sage/issues/7880), [#7881](https://github.com/sagemath/sage/issues/7881), [#7883](https://github.com/sagemath/sage/issues/7883), [#7884](https://github.com/sagemath/sage/issues/7884), [#7885](https://github.com/sagemath/sage/issues/7885)), [#7748](https://github.com/sagemath/sage/issues/7748), [#3209](https://github.com/sagemath/sage/issues/3209) (and hopefully a whole swatter full of tiny ones), [#7930](https://github.com/sagemath/sage/issues/7930), [#7984](https://github.com/sagemath/sage/issues/7984), [#5739](https://github.com/sagemath/sage/issues/5739), [#7987](https://github.com/sagemath/sage/issues/7987)
 
-* Kevin: #2617, #7859, #5759, #2952, #6465, #4932
+* Kevin: [#2617](https://github.com/sagemath/sage/issues/2617), [#7859](https://github.com/sagemath/sage/issues/7859), [#5759](https://github.com/sagemath/sage/issues/5759), [#2952](https://github.com/sagemath/sage/issues/2952), [#6465](https://github.com/sagemath/sage/issues/6465), [#4932](https://github.com/sagemath/sage/issues/4932)
 
-* Mike: #5075, #5455, #5618, #5982, #7946, #7921, #3140, #4833, #3426, #3745, #5679, #6882, #7448, #2952, #7282, #7321, #7337, #7228, #7690, #7694, #1465, #6936, #3435, #4756, #5131; needs_review: #3401, #598, #3617, #3461, #2109, #2119, #2494, #5739, #2084 positive review: #6411, #797
+* Mike: [#5075](https://github.com/sagemath/sage/issues/5075), [#5455](https://github.com/sagemath/sage/issues/5455), [#5618](https://github.com/sagemath/sage/issues/5618), [#5982](https://github.com/sagemath/sage/issues/5982), [#7946](https://github.com/sagemath/sage/issues/7946), [#7921](https://github.com/sagemath/sage/issues/7921), [#3140](https://github.com/sagemath/sage/issues/3140), [#4833](https://github.com/sagemath/sage/issues/4833), [#3426](https://github.com/sagemath/sage/issues/3426), [#3745](https://github.com/sagemath/sage/issues/3745), [#5679](https://github.com/sagemath/sage/issues/5679), [#6882](https://github.com/sagemath/sage/issues/6882), [#7448](https://github.com/sagemath/sage/issues/7448), [#2952](https://github.com/sagemath/sage/issues/2952), [#7282](https://github.com/sagemath/sage/issues/7282), [#7321](https://github.com/sagemath/sage/issues/7321), [#7337](https://github.com/sagemath/sage/issues/7337), [#7228](https://github.com/sagemath/sage/issues/7228), [#7690](https://github.com/sagemath/sage/issues/7690), [#7694](https://github.com/sagemath/sage/issues/7694), [#1465](https://github.com/sagemath/sage/issues/1465), [#6936](https://github.com/sagemath/sage/issues/6936), [#3435](https://github.com/sagemath/sage/issues/3435), [#4756](https://github.com/sagemath/sage/issues/4756), [#5131](https://github.com/sagemath/sage/issues/5131); needs_review: [#3401](https://github.com/sagemath/sage/issues/3401), [#598](https://github.com/sagemath/sage/issues/598), [#3617](https://github.com/sagemath/sage/issues/3617), [#3461](https://github.com/sagemath/sage/issues/3461), [#2109](https://github.com/sagemath/sage/issues/2109), [#2119](https://github.com/sagemath/sage/issues/2119), [#2494](https://github.com/sagemath/sage/issues/2494), [#5739](https://github.com/sagemath/sage/issues/5739), [#2084](https://github.com/sagemath/sage/issues/2084) positive review: [#6411](https://github.com/sagemath/sage/issues/6411), [#797](https://github.com/sagemath/sage/issues/797)
 
-* Tom Boothby:  #3469;
+* Tom Boothby:  [#3469](https://github.com/sagemath/sage/issues/3469);
 
-* Steph: #1481, #4932: Needs review: #4492
+* Steph: [#1481](https://github.com/sagemath/sage/issues/1481), [#4932](https://github.com/sagemath/sage/issues/4932): Needs review: [#4492](https://github.com/sagemath/sage/issues/4492)
 
-* David Roe: #5547, 
+* David Roe: [#5547](https://github.com/sagemath/sage/issues/5547), 
 
-* Robert Miller: #7575
+* Robert Miller: [#7575](https://github.com/sagemath/sage/issues/7575)
 
-* Kirkby: #3375,
+* Kirkby: [#3375](https://github.com/sagemath/sage/issues/3375),
 
-* John Cremona: #5153, #5065
+* John Cremona: [#5153](https://github.com/sagemath/sage/issues/5153), [#5065](https://github.com/sagemath/sage/issues/5065)
 
-* Bill Cauchois: #4604, #2872
+* Bill Cauchois: [#4604](https://github.com/sagemath/sage/issues/4604), [#2872](https://github.com/sagemath/sage/issues/2872)
 
-* Jason Grout: (review)--- #7650 #7786; (do) #1431, #4039, #7682, #7830, #3870, #5091, #7763, #4980, #6210, #7877, #4689, #7802, #2100, #2189, #4154, #4194, #4342, #4529, #7165, #6878, #7512, #7524, #7641, #7807, #4677, #5553, #6876, #6934, #6942, #1481
+* Jason Grout: (review)--- [#7650](https://github.com/sagemath/sage/issues/7650) [#7786](https://github.com/sagemath/sage/issues/7786); (do) [#1431](https://github.com/sagemath/sage/issues/1431), [#4039](https://github.com/sagemath/sage/issues/4039), [#7682](https://github.com/sagemath/sage/issues/7682), [#7830](https://github.com/sagemath/sage/issues/7830), [#3870](https://github.com/sagemath/sage/issues/3870), [#5091](https://github.com/sagemath/sage/issues/5091), [#7763](https://github.com/sagemath/sage/issues/7763), [#4980](https://github.com/sagemath/sage/issues/4980), [#6210](https://github.com/sagemath/sage/issues/6210), [#7877](https://github.com/sagemath/sage/issues/7877), [#4689](https://github.com/sagemath/sage/issues/4689), [#7802](https://github.com/sagemath/sage/issues/7802), [#2100](https://github.com/sagemath/sage/issues/2100), [#2189](https://github.com/sagemath/sage/issues/2189), [#4154](https://github.com/sagemath/sage/issues/4154), [#4194](https://github.com/sagemath/sage/issues/4194), [#4342](https://github.com/sagemath/sage/issues/4342), [#4529](https://github.com/sagemath/sage/issues/4529), [#7165](https://github.com/sagemath/sage/issues/7165), [#6878](https://github.com/sagemath/sage/issues/6878), [#7512](https://github.com/sagemath/sage/issues/7512), [#7524](https://github.com/sagemath/sage/issues/7524), [#7641](https://github.com/sagemath/sage/issues/7641), [#7807](https://github.com/sagemath/sage/issues/7807), [#4677](https://github.com/sagemath/sage/issues/4677), [#5553](https://github.com/sagemath/sage/issues/5553), [#6876](https://github.com/sagemath/sage/issues/6876), [#6934](https://github.com/sagemath/sage/issues/6934), [#6942](https://github.com/sagemath/sage/issues/6942), [#1481](https://github.com/sagemath/sage/issues/1481)
 
-  day 2: #7989, #7981 (fixes #7524), #7991, #6936, helped with #7872
+  day 2: [#7989](https://github.com/sagemath/sage/issues/7989), [#7981](https://github.com/sagemath/sage/issues/7981) (fixes [#7524](https://github.com/sagemath/sage/issues/7524)), [#7991](https://github.com/sagemath/sage/issues/7991), [#6936](https://github.com/sagemath/sage/issues/6936), helped with [#7872](https://github.com/sagemath/sage/issues/7872)
 
-  day 3: worked on #3211, ended up posting a patch for #8008; then took a break by fixing these in real-time as they came up on the mailing list: #8004 (which also fixed #7807), #8009; then fixed a bunch of small documentation things like #7877, #7802, #4689; found #3870 invalid
+  day 3: worked on [#3211](https://github.com/sagemath/sage/issues/3211), ended up posting a patch for [#8008](https://github.com/sagemath/sage/issues/8008); then took a break by fixing these in real-time as they came up on the mailing list: [#8004](https://github.com/sagemath/sage/issues/8004) (which also fixed [#7807](https://github.com/sagemath/sage/issues/7807)), [#8009](https://github.com/sagemath/sage/issues/8009); then fixed a bunch of small documentation things like [#7877](https://github.com/sagemath/sage/issues/7877), [#7802](https://github.com/sagemath/sage/issues/7802), [#4689](https://github.com/sagemath/sage/issues/4689); found [#3870](https://github.com/sagemath/sage/issues/3870) invalid
 
-* Rob Beezer: #7340, #7555, #4756
+* Rob Beezer: [#7340](https://github.com/sagemath/sage/issues/7340), [#7555](https://github.com/sagemath/sage/issues/7555), [#4756](https://github.com/sagemath/sage/issues/4756)
 
 * Enhancements:
   
-  #6810, #3791, #4484, #4970, #6598, #6682, #6220, #7334, #2034, #5425, #5426, #7589, #6955, #298, #4834, #7927
+  [#6810](https://github.com/sagemath/sage/issues/6810), [#3791](https://github.com/sagemath/sage/issues/3791), [#4484](https://github.com/sagemath/sage/issues/4484), [#4970](https://github.com/sagemath/sage/issues/4970), [#6598](https://github.com/sagemath/sage/issues/6598), [#6682](https://github.com/sagemath/sage/issues/6682), [#6220](https://github.com/sagemath/sage/issues/6220), [#7334](https://github.com/sagemath/sage/issues/7334), [#2034](https://github.com/sagemath/sage/issues/2034), [#5425](https://github.com/sagemath/sage/issues/5425), [#5426](https://github.com/sagemath/sage/issues/5426), [#7589](https://github.com/sagemath/sage/issues/7589), [#6955](https://github.com/sagemath/sage/issues/6955), [#298](https://github.com/sagemath/sage/issues/298), [#4834](https://github.com/sagemath/sage/issues/4834), [#7927](https://github.com/sagemath/sage/issues/7927)
 
 * Fixed / Invalid:
 
-  #4950, #5322, #7764, #2899
+  [#4950](https://github.com/sagemath/sage/issues/4950), [#5322](https://github.com/sagemath/sage/issues/5322), [#7764](https://github.com/sagemath/sage/issues/7764), [#2899](https://github.com/sagemath/sage/issues/2899)
 
 ## Now Available
 
 If you've tried a ticket and don't want to work on it anymore, drop it in here so other people know it's open. (The first bunch of these are leftover from SD12!)
 
- #3517, #3426, #3543, #1534, #5153 (for Cremona), #6279, #128 (this code is a mess. It needs urgent love from someone with authority and knowledge of constructor conventions), #7496, #6810
+ [#3517](https://github.com/sagemath/sage/issues/3517), [#3426](https://github.com/sagemath/sage/issues/3426), [#3543](https://github.com/sagemath/sage/issues/3543), [#1534](https://github.com/sagemath/sage/issues/1534), [#5153](https://github.com/sagemath/sage/issues/5153) (for Cremona), [#6279](https://github.com/sagemath/sage/issues/6279), [#128](https://github.com/sagemath/sage/issues/128) (this code is a mess. It needs urgent love from someone with authority and knowledge of constructor conventions), [#7496](https://github.com/sagemath/sage/issues/7496), [#6810](https://github.com/sagemath/sage/issues/6810)
 
-#7377 (Maxima/ECL interface -- lots of help needed and received. Great progress has been made. More is needed.)
+[#7377](https://github.com/sagemath/sage/issues/7377) (Maxima/ECL interface -- lots of help needed and received. Great progress has been made. More is needed.)
 
 ## Review Hit List
 
-#7981, #7434, #7848, #6368
+[#7981](https://github.com/sagemath/sage/issues/7981), [#7434](https://github.com/sagemath/sage/issues/7434), [#7848](https://github.com/sagemath/sage/issues/7848), [#6368](https://github.com/sagemath/sage/issues/6368)
 
 ## Bugs slain (without review)
 When you succeed in destroying a bug, move it here.
 
-#1281, #1870, #4621, #3154, #5295, #2872, #383, #6920, #6207, #3964, #3638,
-#7741, #5501, #7955, #7957, #7916, #6296, #7969, #3436, #7958, #7950,
-#7951, #7017, #7972,  #5107, #6428, #6625, #6967, #5994, #6960, #5646, #6914,
-#6182, #7535, #7984, #7987, #7822, #6961, #7876, #6465, #6515, #6486, #6559, #7993, #7995, #7018, #7313
+[#1281](https://github.com/sagemath/sage/issues/1281), [#1870](https://github.com/sagemath/sage/issues/1870), [#4621](https://github.com/sagemath/sage/issues/4621), [#3154](https://github.com/sagemath/sage/issues/3154), [#5295](https://github.com/sagemath/sage/issues/5295), [#2872](https://github.com/sagemath/sage/issues/2872), [#383](https://github.com/sagemath/sage/issues/383), [#6920](https://github.com/sagemath/sage/issues/6920), [#6207](https://github.com/sagemath/sage/issues/6207), [#3964](https://github.com/sagemath/sage/issues/3964), [#3638](https://github.com/sagemath/sage/issues/3638),
+[#7741](https://github.com/sagemath/sage/issues/7741), [#5501](https://github.com/sagemath/sage/issues/5501), [#7955](https://github.com/sagemath/sage/issues/7955), [#7957](https://github.com/sagemath/sage/issues/7957), [#7916](https://github.com/sagemath/sage/issues/7916), [#6296](https://github.com/sagemath/sage/issues/6296), [#7969](https://github.com/sagemath/sage/issues/7969), [#3436](https://github.com/sagemath/sage/issues/3436), [#7958](https://github.com/sagemath/sage/issues/7958), [#7950](https://github.com/sagemath/sage/issues/7950),
+[#7951](https://github.com/sagemath/sage/issues/7951), [#7017](https://github.com/sagemath/sage/issues/7017), [#7972](https://github.com/sagemath/sage/issues/7972),  [#5107](https://github.com/sagemath/sage/issues/5107), [#6428](https://github.com/sagemath/sage/issues/6428), [#6625](https://github.com/sagemath/sage/issues/6625), [#6967](https://github.com/sagemath/sage/issues/6967), [#5994](https://github.com/sagemath/sage/issues/5994), [#6960](https://github.com/sagemath/sage/issues/6960), [#5646](https://github.com/sagemath/sage/issues/5646), [#6914](https://github.com/sagemath/sage/issues/6914),
+[#6182](https://github.com/sagemath/sage/issues/6182), [#7535](https://github.com/sagemath/sage/issues/7535), [#7984](https://github.com/sagemath/sage/issues/7984), [#7987](https://github.com/sagemath/sage/issues/7987), [#7822](https://github.com/sagemath/sage/issues/7822), [#6961](https://github.com/sagemath/sage/issues/6961), [#7876](https://github.com/sagemath/sage/issues/7876), [#6465](https://github.com/sagemath/sage/issues/6465), [#6515](https://github.com/sagemath/sage/issues/6515), [#6486](https://github.com/sagemath/sage/issues/6486), [#6559](https://github.com/sagemath/sage/issues/6559), [#7993](https://github.com/sagemath/sage/issues/7993), [#7995](https://github.com/sagemath/sage/issues/7995), [#7018](https://github.com/sagemath/sage/issues/7018), [#7313](https://github.com/sagemath/sage/issues/7313)
 
 Notebook bugs to be reviewed (in order):
 
-#7962-link-worksheets-zip-file.patch
+[#7962](https://github.com/sagemath/sage/issues/7962)-link-worksheets-zip-file.patch
 
-#7969-escaped-backslash.patch
+[#7969](https://github.com/sagemath/sage/issues/7969)-escaped-backslash.patch
 
-#4217-html-system-formatting.patch
+[#4217](https://github.com/sagemath/sage/issues/4217)-html-system-formatting.patch
 
-#3083-print-documentation.patch
+[#3083](https://github.com/sagemath/sage/issues/3083)-print-documentation.patch
 
-#5177-delete-cell-dirs.patch
+[#5177](https://github.com/sagemath/sage/issues/5177)-delete-cell-dirs.patch
 
-#5712-interrupt-notification.patch
+[#5712](https://github.com/sagemath/sage/issues/5712)-interrupt-notification.patch
 
-#3154_escaping_quotes.2.patch
+[#3154](https://github.com/sagemath/sage/issues/3154)_escaping_quotes.2.patch
 
-#6182-double-quotes-ws.patch
+[#6182](https://github.com/sagemath/sage/issues/6182)-double-quotes-ws.patch
 
-#6069-missing-published-worksheet.patch
+[#6069](https://github.com/sagemath/sage/issues/6069)-missing-published-worksheet.patch
 
-#5263-publish-url.patch
+[#5263](https://github.com/sagemath/sage/issues/5263)-publish-url.patch
 
-#7631 Republish name change
+[#7631](https://github.com/sagemath/sage/issues/7631) Republish name change
 
-#6353-cookies-diff-ports.patch
+[#6353](https://github.com/sagemath/sage/issues/6353)-cookies-diff-ports.patch
 
-#4450-cursor-wrap-last-cell.patch
+[#4450](https://github.com/sagemath/sage/issues/4450)-cursor-wrap-last-cell.patch
 
-#7631-republish-name.patch
+[#7631](https://github.com/sagemath/sage/issues/7631)-republish-name.patch
 
-#8000-utf-8-coding-directive.patch
+[#8000](https://github.com/sagemath/sage/issues/8000)-utf-8-coding-directive.patch
 
-#7506-notebook_object-documentation.patch
+[#7506](https://github.com/sagemath/sage/issues/7506)-notebook_object-documentation.patch
 
 ## Bugs thought slain, but now need work
 
-* #7954: wjp and wstein
+* [#7954](https://github.com/sagemath/sage/issues/7954): wjp and wstein
 
-* #6094
+* [#6094](https://github.com/sagemath/sage/issues/6094)
 
 
 ## Confirmed Kills
 
 When you review a slain bug, move it down here behind the patch author's name.
 
-Bill Cauchois: #4604, #7985
+Bill Cauchois: [#4604](https://github.com/sagemath/sage/issues/4604), [#7985](https://github.com/sagemath/sage/issues/7985)
 
-Mike Hansen: #797, #6411
+Mike Hansen: [#797](https://github.com/sagemath/sage/issues/797), [#6411](https://github.com/sagemath/sage/issues/6411)
 
-Nils Bruin: #7961
+Nils Bruin: [#7961](https://github.com/sagemath/sage/issues/7961)
 
-Burcin Erocal: #7152, #7582
+Burcin Erocal: [#7152](https://github.com/sagemath/sage/issues/7152), [#7582](https://github.com/sagemath/sage/issues/7582)
 
-Willem Jan Palenstijn: #7967, #7959, #7988, #6625, #8002
+Willem Jan Palenstijn: [#7967](https://github.com/sagemath/sage/issues/7967), [#7959](https://github.com/sagemath/sage/issues/7959), [#7988](https://github.com/sagemath/sage/issues/7988), [#6625](https://github.com/sagemath/sage/issues/6625), [#8002](https://github.com/sagemath/sage/issues/8002)
 
-Tim Dumol: #2779, #7435, #7752, #6475, #4450, #5675, #7249, #7963, #7207, #7535
+Tim Dumol: [#2779](https://github.com/sagemath/sage/issues/2779), [#7435](https://github.com/sagemath/sage/issues/7435), [#7752](https://github.com/sagemath/sage/issues/7752), [#6475](https://github.com/sagemath/sage/issues/6475), [#4450](https://github.com/sagemath/sage/issues/4450), [#5675](https://github.com/sagemath/sage/issues/5675), [#7249](https://github.com/sagemath/sage/issues/7249), [#7963](https://github.com/sagemath/sage/issues/7963), [#7207](https://github.com/sagemath/sage/issues/7207), [#7535](https://github.com/sagemath/sage/issues/7535)
 
-Kevin Stueve: #4670, #5496
+Kevin Stueve: [#4670](https://github.com/sagemath/sage/issues/4670), [#5496](https://github.com/sagemath/sage/issues/5496)
 
-Robert Bradshaw: #3400
+Robert Bradshaw: [#3400](https://github.com/sagemath/sage/issues/3400)
 
-William Stein:  #5666
+William Stein:  [#5666](https://github.com/sagemath/sage/issues/5666)
 
-Robert Miller: #7941
+Robert Miller: [#7941](https://github.com/sagemath/sage/issues/7941)
 
-Alex Leone: #7996, #7848, #7434, #7801
+Alex Leone: [#7996](https://github.com/sagemath/sage/issues/7996), [#7848](https://github.com/sagemath/sage/issues/7848), [#7434](https://github.com/sagemath/sage/issues/7434), [#7801](https://github.com/sagemath/sage/issues/7801)
 
-Sebastian Pancratz: #7949, #3436
+Sebastian Pancratz: [#7949](https://github.com/sagemath/sage/issues/7949), [#3436](https://github.com/sagemath/sage/issues/3436)
 
-John Cremona: #7532
+John Cremona: [#7532](https://github.com/sagemath/sage/issues/7532)
 
 ## Assists
 
 Put stuff you positively reviewed here.
 
-Tim Dumol: #4604, #7961, #7663, #7648, #7967, #7666, #7863, #7937, #7996, #7848, #7434, #7801, #7532
+Tim Dumol: [#4604](https://github.com/sagemath/sage/issues/4604), [#7961](https://github.com/sagemath/sage/issues/7961), [#7663](https://github.com/sagemath/sage/issues/7663), [#7648](https://github.com/sagemath/sage/issues/7648), [#7967](https://github.com/sagemath/sage/issues/7967), [#7666](https://github.com/sagemath/sage/issues/7666), [#7863](https://github.com/sagemath/sage/issues/7863), [#7937](https://github.com/sagemath/sage/issues/7937), [#7996](https://github.com/sagemath/sage/issues/7996), [#7848](https://github.com/sagemath/sage/issues/7848), [#7434](https://github.com/sagemath/sage/issues/7434), [#7801](https://github.com/sagemath/sage/issues/7801), [#7532](https://github.com/sagemath/sage/issues/7532)
 
-Jason Grout: #797
+Jason Grout: [#797](https://github.com/sagemath/sage/issues/797)
 
-Willem Jan Palenstijn: #7152, #7582, #6411, #2779, #7985
+Willem Jan Palenstijn: [#7152](https://github.com/sagemath/sage/issues/7152), [#7582](https://github.com/sagemath/sage/issues/7582), [#6411](https://github.com/sagemath/sage/issues/6411), [#2779](https://github.com/sagemath/sage/issues/2779), [#7985](https://github.com/sagemath/sage/issues/7985)
 
-Sebastian Pancratz: #4670, #5496
+Sebastian Pancratz: [#4670](https://github.com/sagemath/sage/issues/4670), [#5496](https://github.com/sagemath/sage/issues/5496)
 
-Rob Beezer: #3400,  #5666, #7941, #8002
+Rob Beezer: [#3400](https://github.com/sagemath/sage/issues/3400),  [#5666](https://github.com/sagemath/sage/issues/5666), [#7941](https://github.com/sagemath/sage/issues/7941), [#8002](https://github.com/sagemath/sage/issues/8002)
 
-William Stein: #7959
+William Stein: [#7959](https://github.com/sagemath/sage/issues/7959)
 
-Alex Leone: #7435, #7752, #6475, #4450, #5675, #7963, #7207
+Alex Leone: [#7435](https://github.com/sagemath/sage/issues/7435), [#7752](https://github.com/sagemath/sage/issues/7752), [#6475](https://github.com/sagemath/sage/issues/6475), [#4450](https://github.com/sagemath/sage/issues/4450), [#5675](https://github.com/sagemath/sage/issues/5675), [#7963](https://github.com/sagemath/sage/issues/7963), [#7207](https://github.com/sagemath/sage/issues/7207)
 
-Tom Boothby: #7949, #3436, #4509
+Tom Boothby: [#7949](https://github.com/sagemath/sage/issues/7949), [#3436](https://github.com/sagemath/sage/issues/3436), [#4509](https://github.com/sagemath/sage/issues/4509)
 
-Robert Bradshaw: #7921
+Robert Bradshaw: [#7921](https://github.com/sagemath/sage/issues/7921)
 
-John Palmieri: #7532, #7535
+John Palmieri: [#7532](https://github.com/sagemath/sage/issues/7532), [#7535](https://github.com/sagemath/sage/issues/7535)
 
 ## DOA
 
 When a bug is invalid, copy it here.
 
-#536, #537, #5186, #3114, #4631, #4960, #5005, #5206, #3248, #5998, #4683, #6601, #5302, #5206, #1439, #2174, #5400, #5773, #5835, #5801, #6812, #3329, #5786, #7971, #2158, #6305, #6477, #3777, #2065, #7624, #6683, #3986, #3769, #7624, #6650, #6918, #6477, #2518
+[#536](https://github.com/sagemath/sage/issues/536), [#537](https://github.com/sagemath/sage/issues/537), [#5186](https://github.com/sagemath/sage/issues/5186), [#3114](https://github.com/sagemath/sage/issues/3114), [#4631](https://github.com/sagemath/sage/issues/4631), [#4960](https://github.com/sagemath/sage/issues/4960), [#5005](https://github.com/sagemath/sage/issues/5005), [#5206](https://github.com/sagemath/sage/issues/5206), [#3248](https://github.com/sagemath/sage/issues/3248), [#5998](https://github.com/sagemath/sage/issues/5998), [#4683](https://github.com/sagemath/sage/issues/4683), [#6601](https://github.com/sagemath/sage/issues/6601), [#5302](https://github.com/sagemath/sage/issues/5302), [#5206](https://github.com/sagemath/sage/issues/5206), [#1439](https://github.com/sagemath/sage/issues/1439), [#2174](https://github.com/sagemath/sage/issues/2174), [#5400](https://github.com/sagemath/sage/issues/5400), [#5773](https://github.com/sagemath/sage/issues/5773), [#5835](https://github.com/sagemath/sage/issues/5835), [#5801](https://github.com/sagemath/sage/issues/5801), [#6812](https://github.com/sagemath/sage/issues/6812), [#3329](https://github.com/sagemath/sage/issues/3329), [#5786](https://github.com/sagemath/sage/issues/5786), [#7971](https://github.com/sagemath/sage/issues/7971), [#2158](https://github.com/sagemath/sage/issues/2158), [#6305](https://github.com/sagemath/sage/issues/6305), [#6477](https://github.com/sagemath/sage/issues/6477), [#3777](https://github.com/sagemath/sage/issues/3777), [#2065](https://github.com/sagemath/sage/issues/2065), [#7624](https://github.com/sagemath/sage/issues/7624), [#6683](https://github.com/sagemath/sage/issues/6683), [#3986](https://github.com/sagemath/sage/issues/3986), [#3769](https://github.com/sagemath/sage/issues/3769), [#7624](https://github.com/sagemath/sage/issues/7624), [#6650](https://github.com/sagemath/sage/issues/6650), [#6918](https://github.com/sagemath/sage/issues/6918), [#6477](https://github.com/sagemath/sage/issues/6477), [#2518](https://github.com/sagemath/sage/issues/2518)
 
 Maybe invalid
 
-#5626
+[#5626](https://github.com/sagemath/sage/issues/5626)
 
 ## wontfix
 
-#6413, #5065
+[#6413](https://github.com/sagemath/sage/issues/6413), [#5065](https://github.com/sagemath/sage/issues/5065)

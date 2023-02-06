@@ -2,7 +2,7 @@
 
 Per [Wikipedia](https://en.wikipedia.org/wiki/Upstream_(software_development)), in software development, "upstream" refers to a direction toward the original authors or maintainers of software.
 
-See [Surveying the mathematical software landscape](https://trac.sagemath.org/wiki/WikiStart#Surveyingthemathematicalsoftwarelandscape)
+See [Surveying the mathematical software landscape](https://github.com/sagemath/trac_to_gh/wiki/WikiStart#Surveying-the-mathematical-software-landscape)
 
 ## Upstream projects
 
@@ -16,7 +16,7 @@ See [Surveying the mathematical software landscape](https://trac.sagemath.org/wi
 
 ## Upgrading and updating upstream packages
 
-* See task ticket #33774
+* See task ticket [#33774](https://github.com/sagemath/sage/issues/33774)
 * The Fedora people have a useful tool to track upstream version changes: https://release-monitoring.org/
 * [repology: sagemath_develop](https://repology.org/projects/?search=&maintainer=&category=&inrepo=sagemath_develop&notinrepo=&repos=&families=&repos_newest=&families_newest=&outdated=on) has much broader coverage.
 
