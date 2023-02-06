@@ -271,7 +271,20 @@ sage: a = T.an_element(); a
 Tensor field of type (1,1) on the 2-dimensional differentiable manifold M
 sage: a.display()
 2 ∂/∂x⊗dx
+sage: T is M.tensor_field_module((1, 1))
+True
 ``` 
+
+```
+sage: XM.tensor_power(3)
+Free module T^(3,0)(M) of type-(3,0) tensors fields on the 2-dimensional differentiable manifold M
+sage: XM.tensor_power(3) is M.tensor_field_module((3,0))
+True
+sage: T.tensor_power(2)
+Free module T^(2,2)(M) of type-(2,2) tensors fields on the 2-dimensional differentiable manifold M
+sage: T.tensor_power(2) is M.tensor_field_module((2, 2))
+True
+```
 
 ## New packages and package upgrades
 
