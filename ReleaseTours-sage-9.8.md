@@ -256,9 +256,10 @@ A 1-dimensional polyhedron in QQ^2 defined as the convex hull of 1 vertex and 1 
 
 ## Manifolds
 
-* Tensor products of modules of tensor fields have been implemented via the new methods `tensor_product` and `tensor_power`; for instance:
+* Tensor products of modules of tensor fields have been implemented via the new methods `tensor_product` and `tensor_power` ([#34589](https://trac.sagemath.org/ticket/34589)); for instance:
 
-```age: M = Manifold(2, 'M')
+```
+sage: M = Manifold(2, 'M')
 sage: X.<x,y> = M.chart()
 sage: XM = M.vector_field_module(); XM
 Free module X(M) of vector fields on the 2-dimensional differentiable manifold M
