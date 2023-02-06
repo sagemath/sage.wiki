@@ -77,7 +77,7 @@ sage: phi_e_T02(a)
 ### Solving polynomial systems using msolve
 
 A new interface to the [msolve](https://msolve.lip6.fr/) library (now available as an optional package) provides efficient tools for solving large polynomial systems.
-#31664, #33734, #34519
+[#31664](https://github.com/sagemath/sage/issues/31664), [#33734](https://github.com/sagemath/sage/issues/33734), [#34519](https://github.com/sagemath/sage/issues/34519)
 
 In particular:
 
@@ -88,7 +88,7 @@ In particular:
 
 ### Lazy power series ring
 
-The lazy power series ring has now been replaced by what was previously known as the lazy Taylor series ring. #32367
+The lazy power series ring has now been replaced by what was previously known as the lazy Taylor series ring. [#32367](https://github.com/sagemath/sage/issues/32367)
 This now supports multiple variables with many other features that are also available for lazy Laurent series.
 
 ```
@@ -106,7 +106,7 @@ d + d^2 + 2*d^3 + 4*d^4 + 9*d^5 + 21*d^6 + O(a,b,c,d)^7
 sage: [c.lc() for c in U(d,d,d,d)[:15]]  # The Motzkin numbers
 [1, 1, 2, 4, 9, 21, 51, 127, 323, 835, 2188, 5798, 15511, 41835]
 ```
-The ability to compute a (infinite) q-Pochhammer $(z; q)_{\infty}$ has been added: #34381
+The ability to compute a (infinite) q-Pochhammer $(z; q)_{\infty}$ has been added: [#34381](https://github.com/sagemath/sage/issues/34381)
 
 ```
 sage: q = ZZ['q'].fraction_field().gen()
@@ -122,11 +122,11 @@ sage: L.q_pochhammer(q)
 sage: L.q_pochhammer(q) / (z*q^3).q_pochhammer(q)
 1 + (-q^2 - q - 1)*z + (q^3 + q^2 + q)*z^2 - q^3*z^3 + O(z^7)
 ```
-Taking powers in the lazy series rings is now (much) faster. ##34350
+Taking powers in the lazy series rings is now (much) faster. #[#34350](https://github.com/sagemath/sage/issues/34350)
 
 ### Free resolution
 
-Free resolutions of modules over polynomial rings are directly accessible from the module. #34379
+Free resolutions of modules over polynomial rings are directly accessible from the module. [#34379](https://github.com/sagemath/sage/issues/34379)
 
 ```
 sage: S.<x,y,z,w> = PolynomialRing(QQ)
@@ -144,12 +144,12 @@ S(0) <-- S(-2)⊕S(-2)⊕S(-2) <-- S(-3)⊕S(-3) <-- 0
 
 ### Miscellaneous
 
-* Tensor products of commutative algebras now know they are commutative. #34453
+* Tensor products of commutative algebras now know they are commutative. [#34453](https://github.com/sagemath/sage/issues/34453)
 
 ## Algebra
 
-* Fixed a multiplication bug in the exterior algebra. #34707
-* We can construct the ring of `q`-commuting polynomials: #34412
+* Fixed a multiplication bug in the exterior algebra. [#34707](https://github.com/sagemath/sage/issues/34707)
+* We can construct the ring of `q`-commuting polynomials: [#34412](https://github.com/sagemath/sage/issues/34412)
 
 ```
 sage: q = ZZ['q'].fraction_field().gen()
@@ -180,25 +180,25 @@ sage: z * y
 q^3*y*z
 ```
 
-* All tensor products of modules now must implement a `tensor_factors()` method. #34393
-* Minimal polynomials are now computed using NTL's `MinPolyMod()` in important special cases. #34906
-* All finite fields now implement `.to_integer()` and `.from_integer()` methods, generalizing the (now deprecated) `.fetch_int()` and `.integer_representation()` methods. #33941
-* `BinaryQF` and `QuadraticForm` objects can now be initialized from a polynomial. #34863
-* A generic `ProductTree` class is now available in `sage.rings.generic`. #34791
+* All tensor products of modules now must implement a `tensor_factors()` method. [#34393](https://github.com/sagemath/sage/issues/34393)
+* Minimal polynomials are now computed using NTL's `MinPolyMod()` in important special cases. [#34906](https://github.com/sagemath/sage/issues/34906)
+* All finite fields now implement `.to_integer()` and `.from_integer()` methods, generalizing the (now deprecated) `.fetch_int()` and `.integer_representation()` methods. [#33941](https://github.com/sagemath/sage/issues/33941)
+* `BinaryQF` and `QuadraticForm` objects can now be initialized from a polynomial. [#34863](https://github.com/sagemath/sage/issues/34863)
+* A generic `ProductTree` class is now available in `sage.rings.generic`. [#34791](https://github.com/sagemath/sage/issues/34791)
 
 ## Combinatorics
 
-More constructions of Hadamard matrices, general and skew, were added. #34807
+More constructions of Hadamard matrices, general and skew, were added. [#34807](https://github.com/sagemath/sage/issues/34807)
 
 Sage now is able to construct a Hadamard matrix for all orders 4n < 668.
 (668 is the first order for which the existence of a Hadamard matrix is open.)
 
-A similar effort for skew Hadamard matrices is underway. #34848
+A similar effort for skew Hadamard matrices is underway. [#34848](https://github.com/sagemath/sage/issues/34848)
 
 
 ## Polyhedral geometry
 
-The `Polyhedron` constructor offers a new option `backend='number_field'`. #34479
+The `Polyhedron` constructor offers a new option `backend='number_field'`. [#34479](https://github.com/sagemath/sage/issues/34479)
 
 It accepts any input data that Sage can convert to a common real embedded algebraic number field.
 The new backend uses this embedded number field internally for the polyhedral representation conversion,
@@ -222,7 +222,7 @@ sage: P.vertices()
 ```
 The same was previously only possible with `backend='normaliz'`. The new backend does not require the installation of an optional package; but note that `backend='normaliz'` is much faster than `backend='number_field'`.
 
-The `Polyhedron` constructor now can also convert from convex polyhedra represented by some other classes. #14222
+The `Polyhedron` constructor now can also convert from convex polyhedra represented by some other classes. [#14222](https://github.com/sagemath/sage/issues/14222)
 
 For example:
 
@@ -245,14 +245,14 @@ A 1-dimensional polyhedron in QQ^2 defined as the convex hull of 1 vertex and 1 
 
 ## Number theory
 
-* `CRT_list()` now uses a binary tree instead of folding the input from one side, which can be much faster. #34512
+* `CRT_list()` now uses a binary tree instead of folding the input from one side, which can be much faster. [#34512](https://github.com/sagemath/sage/issues/34512)
 
 ## Elliptic curves
 
-* Frobenius isogenies (in particular, endomorphisms) are now available as `EllipticCurveHom` objects. #33915
-* Scalar multiplications are now available as `EllipticCurveHom` objects. #32826
-* Isomorphisms are now sorted in such a way that identity and negation morphisms come first. #34728
-* The extent of copying cached orders through isogenies has been extended. #34732
+* Frobenius isogenies (in particular, endomorphisms) are now available as `EllipticCurveHom` objects. [#33915](https://github.com/sagemath/sage/issues/33915)
+* Scalar multiplications are now available as `EllipticCurveHom` objects. [#32826](https://github.com/sagemath/sage/issues/32826)
+* Isomorphisms are now sorted in such a way that identity and negation morphisms come first. [#34728](https://github.com/sagemath/sage/issues/34728)
+* The extent of copying cached orders through isogenies has been extended. [#34732](https://github.com/sagemath/sage/issues/34732)
 
 ## Manifolds
 
@@ -294,12 +294,12 @@ True
 [SCIP](https://www.scipopt.org/), one of the fastest non-commercial solvers for mixed integer programming (MIP) and mixed integer nonlinear programming (MINLP), was relicensed from a non-free academic license to a permissive open source license (Apache 2.0) on the occasion of the [20th anniversary](https://www.scipopt.org/20years/) of the SCIP project in December 2022.
 
 Sage now provides up-to-date packages from the SCIP Optimization Suite: 
-- [SoPlex](https://soplex.zib.de/) 6.0.x, a high performance LP solver using the revised simplex method, with special support for computing high-precision solutions and for the exact solution of LPs with rational input data. #34742
-- [SCIP](https://github.com/scipopt/scip) 8.0.x, the mixed integer (linear and nonlinear) programming solver and constraint programming framework. #31329
-- [PaPILO](https://github.com/scipopt/papilo), providing parallel presolve routines for (mixed integer) linear programming problems, including support for exact rational arithmetic. #34726
+- [SoPlex](https://soplex.zib.de/) 6.0.x, a high performance LP solver using the revised simplex method, with special support for computing high-precision solutions and for the exact solution of LPs with rational input data. [#34742](https://github.com/sagemath/sage/issues/34742)
+- [SCIP](https://github.com/scipopt/scip) 8.0.x, the mixed integer (linear and nonlinear) programming solver and constraint programming framework. [#31329](https://github.com/sagemath/sage/issues/31329)
+- [PaPILO](https://github.com/scipopt/papilo), providing parallel presolve routines for (mixed integer) linear programming problems, including support for exact rational arithmetic. [#34726](https://github.com/sagemath/sage/issues/34726)
 In addition, Sage provides:
-- [SCIP-SDP](http://www.opt.tu-darmstadt.de/scipsdp/), an extension of SCIP for solving mixed integer semidefinite programs. A new optional package provides the SDP solver [DSDP](http://www.mcs.anl.gov/hs/software/DSDP/). #34749
-- [https://github.com/scipopt/PySCIPOpt](https://github.com/scipopt/PySCIPOpt), a Cython interface to the SCIP library. #21003
+- [SCIP-SDP](http://www.opt.tu-darmstadt.de/scipsdp/), an extension of SCIP for solving mixed integer semidefinite programs. A new optional package provides the SDP solver [DSDP](http://www.mcs.anl.gov/hs/software/DSDP/). [#34749](https://github.com/sagemath/sage/issues/34749)
+- [https://github.com/scipopt/PySCIPOpt](https://github.com/scipopt/PySCIPOpt), a Cython interface to the SCIP library. [#21003](https://github.com/sagemath/sage/issues/21003)
 
 A new `MixedIntegerLinearProgram` backend using PySCIPOpt provides access to the solver. Use the keyword argument `solver="SCIP"`. This keyword argument can also be passed to various methods that use `MixedIntegerLinearProgram` internally.
 
@@ -311,37 +311,37 @@ sage: g.pathwidth(solver='SCIP')
 
 ### msolve: polynomial system solver
 
-The new optional package [msolve](https://github.com/algebraic-solving/msolve) is an open source C library implementing computer algebra algorithms for solving polynomial systems (with rational coefficients or coefficients in a prime field) using Gröbner bases. `msolve` has been initiated in 2019 and is mainly authored by Jérémy Berthomieu, Christian Eder, and Mohab Safey El Din. The optional package provides version 0.4.4 of `msolve`. #31664, #34519	
+The new optional package [msolve](https://github.com/algebraic-solving/msolve) is an open source C library implementing computer algebra algorithms for solving polynomial systems (with rational coefficients or coefficients in a prime field) using Gröbner bases. `msolve` has been initiated in 2019 and is mainly authored by Jérémy Berthomieu, Christian Eder, and Mohab Safey El Din. The optional package provides version 0.4.4 of `msolve`. [#31664](https://github.com/sagemath/sage/issues/31664), [#34519](https://github.com/sagemath/sage/issues/34519)	
 
 ### Kissat SAT Solver
 
-The new optional package [kissat](http://fmv.jku.at/kissat/) provides an additional SAT solver. #34909, #34911
+The new optional package [kissat](http://fmv.jku.at/kissat/) provides an additional SAT solver. [#34909](https://github.com/sagemath/sage/issues/34909), [#34911](https://github.com/sagemath/sage/issues/34911)
 
 ### Python 3.11
 
-Python has been upgraded to 3.11.1. The Python 3.11 series brings [many improvements](https://docs.python.org/3/whatsnew/3.11.html), including [fine-grained error locations in tracebacks](https://docs.python.org/3/whatsnew/3.11.html#pep-657-fine-grained-error-locations-in-tracebacks) and major speed improvements over Python 3.10. Sage continues to support system Python 3.8.x, 3.9.x, 3.10.x, and now also supports system Python 3.11.x.  #34271, #33842
+Python has been upgraded to 3.11.1. The Python 3.11 series brings [many improvements](https://docs.python.org/3/whatsnew/3.11.html), including [fine-grained error locations in tracebacks](https://docs.python.org/3/whatsnew/3.11.html#pep-657-fine-grained-error-locations-in-tracebacks) and major speed improvements over Python 3.10. Sage continues to support system Python 3.8.x, 3.9.x, 3.10.x, and now also supports system Python 3.11.x.  [#34271](https://github.com/sagemath/sage/issues/34271), [#33842](https://github.com/sagemath/sage/issues/33842)
 
 ### Other package upgrades
 
-PARI has been upgraded to version 2.15.2. #34537
+PARI has been upgraded to version 2.15.2. [#34537](https://github.com/sagemath/sage/issues/34537)
 
-[Normaliz](https://www.normaliz.uni-osnabrueck.de/), the package for computations in affine monoids, vector configurations, lattice polytopes, and rational cones, has been upgraded to version 3.9.4, which brings new algorithms and many improvements ([release notes](https://github.com/Normaliz/Normaliz/releases)). For computations with algebraic polyhedra, Normaliz uses [e-antic](https://github.com/flatsurf/e-antic/), a library for real embedded number fields, which has been upgraded to the 1.x series. The new version of e-antic has been refactored and now depends on [ANTIC](https://github.com/wbhart/antic), an algebraic number theory library. #31588
+[Normaliz](https://www.normaliz.uni-osnabrueck.de/), the package for computations in affine monoids, vector configurations, lattice polytopes, and rational cones, has been upgraded to version 3.9.4, which brings new algorithms and many improvements ([release notes](https://github.com/Normaliz/Normaliz/releases)). For computations with algebraic polyhedra, Normaliz uses [e-antic](https://github.com/flatsurf/e-antic/), a library for real embedded number fields, which has been upgraded to the 1.x series. The new version of e-antic has been refactored and now depends on [ANTIC](https://github.com/wbhart/antic), an algebraic number theory library. [#31588](https://github.com/sagemath/sage/issues/31588)
 
-[TOPCOM](https://www.wm.uni-bayreuth.de/de/team/rambau_joerg/TOPCOM/index.html), the package for computing triangulations of point configurations and oriented matroids, has been upgraded to 1.1.2. #31531
+[TOPCOM](https://www.wm.uni-bayreuth.de/de/team/rambau_joerg/TOPCOM/index.html), the package for computing triangulations of point configurations and oriented matroids, has been upgraded to 1.1.2. [#31531](https://github.com/sagemath/sage/issues/31531)
 
-[NumPy](https://numpy.org/) has been updated from 1.22.x to 1.23.5 ([release notes for 1.23](https://numpy.org/devdocs/release/1.23.0-notes.html)). #34110, #34658	
+[NumPy](https://numpy.org/) has been updated from 1.22.x to 1.23.5 ([release notes for 1.23](https://numpy.org/devdocs/release/1.23.0-notes.html)). [#34110](https://github.com/sagemath/sage/issues/34110), [#34658](https://github.com/sagemath/sage/issues/34658)	
 
-[SciPy](https://scipy.org/) has been updated from 1.8.1 to 1.9.3 ([release notes for 1.9](https://scipy.github.io/devdocs/release.1.9.0.html)). #34081, #34658
+[SciPy](https://scipy.org/) has been updated from 1.8.1 to 1.9.3 ([release notes for 1.9](https://scipy.github.io/devdocs/release.1.9.0.html)). [#34081](https://github.com/sagemath/sage/issues/34081), [#34658](https://github.com/sagemath/sage/issues/34658)
 
-[SymPy](https://www.sympy.org/en/index.html) has been updated to 1.11.1 ([release notes for 1.11](https://github.com/sympy/sympy/wiki/release-notes-for-1.11)). #34118
+[SymPy](https://www.sympy.org/en/index.html) has been updated to 1.11.1 ([release notes for 1.11](https://github.com/sympy/sympy/wiki/release-notes-for-1.11)). [#34118](https://github.com/sagemath/sage/issues/34118)
 
-Updated igraph, python_igraph to 0.10.x. #34491, #34498, #34680
+Updated igraph, python_igraph to 0.10.x. [#34491](https://github.com/sagemath/sage/issues/34491), [#34498](https://github.com/sagemath/sage/issues/34498), [#34680](https://github.com/sagemath/sage/issues/34680)
 
-Matplotlib has been updated to 3.6. #34796
+Matplotlib has been updated to 3.6. [#34796](https://github.com/sagemath/sage/issues/34796)
 
-The `rpy2` package has been upgraded to version 3.4.5. It provides an interface to a suitable system installation of [R](https://www.r-project.org/), versions 3.5 or newer. Sage 9.8 no longer offers a package for installing R itself from source. #34268
+The `rpy2` package has been upgraded to version 3.4.5. It provides an interface to a suitable system installation of [R](https://www.r-project.org/), versions 3.5 or newer. Sage 9.8 no longer offers a package for installing R itself from source. [#34268](https://github.com/sagemath/sage/issues/34268)
 
-`Sphinx` has been upgraded from 4.4.x to 5.2.3. #34615
+`Sphinx` has been upgraded from 4.4.x to 5.2.3. [#34615](https://github.com/sagemath/sage/issues/34615)
 
 For a list of all packages and their versions, see
 * https://repology.org/projects/?inrepo=sagemath_develop
@@ -351,7 +351,7 @@ For a list of all packages and their versions, see
 
 ### `tox -e docker-...-incremental`
 
-This does an incremental build of Sage on top of a prebuilt image published at ghcr.io (​https://github.com/orgs/sagemath/packages?tab=packages). #34228
+This does an incremental build of Sage on top of a prebuilt image published at ghcr.io (​https://github.com/orgs/sagemath/packages?tab=packages). [#34228](https://github.com/sagemath/sage/issues/34228)
 
 For example:
 
@@ -361,7 +361,7 @@ $ tox -e docker-fedora-31-standard-incremental
 
 ### `./configure --enable-wheels`
 
-This new option ensures that `venv/var/lib/sage/wheels/` contains up-to-date wheels for all Python packages, including **sagemath-standard** (the Sage library). #32874
+This new option ensures that `venv/var/lib/sage/wheels/` contains up-to-date wheels for all Python packages, including **sagemath-standard** (the Sage library). [#32874](https://github.com/sagemath/sage/issues/32874)
 
 The option can be used with or without `--disable-editable`, so there are now 4 modes of installation:
 
@@ -377,7 +377,7 @@ The option can be used with or without `--disable-editable`, so there are now 4 
 
 When Sage is installed from source, it will make use of various system packages; in particular, it will link to shared libraries provided by the system. Indiscriminate upgrades of system packages can break a Sage installation.
 
-This can always be fixed by a full rebuild (`make distclean && make build`), but this time-consuming step can often be avoided by just reinstalling a few packages. The new command `make -j list-broken-packages` assists with this. #34203
+This can always be fixed by a full rebuild (`make distclean && make build`), but this time-consuming step can often be avoided by just reinstalling a few packages. The new command `make -j list-broken-packages` assists with this. [#34203](https://github.com/sagemath/sage/issues/34203)
 
 ```
 $ make -j list-broken-packages
@@ -405,7 +405,7 @@ sys	4m0.796s
 
 ### Support for GCC < 8 dropped; C++17 features now available
 
-Sage 9.8 now requires GCC >= 8 (or a recent version of clang). This enables upgrades of various packages to versions that require C++17 language or library features. Developers can now also use C++17 features in the Sage library (this requires use of the directive `# distutils: extra_compile_args = -std=c++17`). #34266
+Sage 9.8 now requires GCC >= 8 (or a recent version of clang). This enables upgrades of various packages to versions that require C++17 language or library features. Developers can now also use C++17 features in the Sage library (this requires use of the directive `# distutils: extra_compile_args = -std=c++17`). [#34266](https://github.com/sagemath/sage/issues/34266)
 
 Users of older Linux distributions (in particular, `ubuntu-xenial`
 or older, `debian-stretch` or older, `linuxmint-18` or older, `fedora-28` or older)
@@ -418,7 +418,7 @@ and then use `./configure CC=gcc-8 CXX=g++-8 FC=gfortran-8`
 or similar. See [SAGE_ROOT/build/pkgs/](https://github.com/sagemath/sage/tree/develop/build/pkgs)_gcc8, _gcc9, ... for  distribution-specific information.
 
 Users on `ubuntu` can also install a modern compiler
-toolchain [using the ubuntu-toolchain-r ppa](https://askubuntu.com/questions/1140183/install-gcc-9-on-ubuntu-18-04/1149383#1149383).
+toolchain [using the ubuntu-toolchain-r ppa](https://askubuntu.com/questions/1140183/install-gcc-9-on-ubuntu-18-04/1149383[#11493](https://github.com/sagemath/sage/issues/11493)83).
 On `ubuntu-trusty`, also the package `binutils-2.26` is required;
 after installing it, make it available using `export PATH="/usr/lib/binutils-2.26/bin:$PATH"`.  
 
@@ -429,7 +429,7 @@ On other old distributions, if an upgrade to a newer distribution is not possibl
 
 ### Native support for Apple Silicon (M1/M2)
 
-Sage 9.8 ships a copy of GCC 12.x with Apple Silicon support, so it can now be built from source on macOS systems without Homebrew. #33816
+Sage 9.8 ships a copy of GCC 12.x with Apple Silicon support, so it can now be built from source on macOS systems without Homebrew. [#33816](https://github.com/sagemath/sage/issues/33816)
 
 
 ## Availability of Sage 9.8 and installation help
@@ -466,10 +466,10 @@ You can also [build Sage on top of conda-forge](https://doc.sagemath.org/html/en
 
 **Known issues and workarounds:**
 
-* If your system [singular](https://doc.sagemath.org/html/en/reference/spkg/singular.html#spkg-singular) package is very new (>= 4.3.1p3), then sagelib will fail to build. Workaround: Use `./configure --without-system-singular`. #34851
+* If your system [singular](https://doc.sagemath.org/html/en/reference/spkg/singular.html#spkg-singular) package is very new (>= 4.3.1p3), then sagelib will fail to build. Workaround: Use `./configure --without-system-singular`. [#34851](https://github.com/sagemath/sage/issues/34851)
 
 **Sage 9.8 does not support Cygwin; use Windows Subsystem for Linux instead.** 
-Because of unresolved problems with standard packages GIAC (#34269), ECL (#34127), Maxima (#30796), and the rebasing facility (#34223), Sage 9.8 does not support Cygwin. Users on Windows 10 and 11 can migrate to using [WSL as described in our installation guide](https://doc.sagemath.org/html/en/installation//index.html#windows). A convenient way to use such an installation of Sage is via VS Code's WSL remote. #34301, #30484
+Because of unresolved problems with standard packages GIAC ([#34269](https://github.com/sagemath/sage/issues/34269)), ECL ([#34127](https://github.com/sagemath/sage/issues/34127)), Maxima ([#30796](https://github.com/sagemath/sage/issues/30796)), and the rebasing facility ([#34223](https://github.com/sagemath/sage/issues/34223)), Sage 9.8 does not support Cygwin. Users on Windows 10 and 11 can migrate to using [WSL as described in our installation guide](https://doc.sagemath.org/html/en/installation//index.html#windows). A convenient way to use such an installation of Sage is via VS Code's WSL remote. [#34301](https://github.com/sagemath/sage/issues/34301), [#30484](https://github.com/sagemath/sage/issues/30484)
 
 
 ## More details
