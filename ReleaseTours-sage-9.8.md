@@ -106,7 +106,7 @@ d + d^2 + 2*d^3 + 4*d^4 + 9*d^5 + 21*d^6 + O(a,b,c,d)^7
 sage: [c.lc() for c in U(d,d,d,d)[:15]]  # The Motzkin numbers
 [1, 1, 2, 4, 9, 21, 51, 127, 323, 835, 2188, 5798, 15511, 41835]
 ```
-The ability to compute a (infinite) q-Pochhammer `(z; q)_{\infty}` has been added: #34381
+The ability to compute a (infinite) q-Pochhammer $(z; q)_{\infty}$ has been added: #34381
 
 ```
 sage: q = ZZ['q'].fraction_field().gen()
