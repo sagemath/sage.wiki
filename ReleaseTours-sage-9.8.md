@@ -6,7 +6,7 @@ Current development cycle (2022–2023)
 
 ### Submodules of tensor modules with prescribed symmetries
 
-The method `FiniteRankFreeModule.tensor_module` now accepts optional arguments `sym`, `antisym`; if given, a submodule of the tensor module spanned by the tensors with these prescribed symmetries is created.  [https://github.com/sagemath/sage/issues/30229](#30229)
+The method `FiniteRankFreeModule.tensor_module` now accepts optional arguments `sym`, `antisym`; if given, a submodule of the tensor module spanned by the tensors with these prescribed symmetries is created.  [#30229](https://github.com/sagemath/sage/issues/30229)
 
 The new methods `symmetric_power` and `dual_symmetric_power` provide two important special cases. 
 
