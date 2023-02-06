@@ -13,7 +13,7 @@ Related: #29143 - Add to tox.ini 32-bit linux environments and other architectur
 > make ptestlong Total time for all tests: 31805.4 seconds
 >    cpu time: 40221.9 seconds
 >   cumulative wall time: 50534.2 seconds
-> A lot of random(?) time outs and segmentation faults
+> A lot of random(?) time outs and segmentation faults.
 
 In a few days I will build sage on a Raspberry Pi 4B with 4 GB running on a USB-ssd
 
