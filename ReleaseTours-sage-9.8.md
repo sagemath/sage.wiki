@@ -12,9 +12,9 @@ The new methods `symmetric_power` and `dual_symmetric_power` provide two importa
 
 ### Free module isomorphisms corresponding to fixed standard bases of tensor modules
 
-Standard bases of tensor modules (and of their new submodules) are now explicit objects.  The `basis` method now works for tensor modules, not just the base module, and returns an instance of a new class `TensorFreeSubmoduleBasis_sym`, which represents the standard basis of a tensor module associated with a basis of the base module. #30229
+Standard bases of tensor modules (and of their new submodules) are now explicit objects.  The `basis` method now works for tensor modules, not just the base module, and returns an instance of a new class `TensorFreeSubmoduleBasis_sym`, which represents the standard basis of a tensor module associated with a basis of the base module. [#30229](https://github.com/sagemath/sage/issues/30229))
 
-The method [FiniteRankFreeModule.isomorphism_with_fixed_basis](https://doc.sagemath.org/html/en/reference/tensor_free_modules/sage/tensor/modules/finite_rank_free_module.html?highlight=isomorphism_with#sage.tensor.modules.finite_rank_free_module.FiniteRankFreeModule.isomorphism_with_fixed_basis) now also works for tensor modules (and their submodules). #34427
+The method [FiniteRankFreeModule.isomorphism_with_fixed_basis](https://doc.sagemath.org/html/en/reference/tensor_free_modules/sage/tensor/modules/finite_rank_free_module.html?highlight=isomorphism_with#sage.tensor.modules.finite_rank_free_module.FiniteRankFreeModule.isomorphism_with_fixed_basis) now also works for tensor modules (and their submodules). [#34427](https://github.com/sagemath/sage/issues/34427)
 
 For example, we can now send (1,1)-tensors to matrices:
 
@@ -256,6 +256,7 @@ A 1-dimensional polyhedron in QQ^2 defined as the convex hull of 1 vertex and 1 
 
 ## Manifolds
 
+* Many improvements in the algebraic part, cf. examples involving `FiniteRankFreeModule` in the _Linear algebra_ section
 * Tensor products of modules of tensor fields have been implemented via the new methods `tensor_product` and `tensor_power` ([#34589](https://github.com/sagemath/sage/issues/34589)); for example:
 
 ```
