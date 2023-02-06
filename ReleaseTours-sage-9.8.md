@@ -254,6 +254,8 @@ A 1-dimensional polyhedron in QQ^2 defined as the convex hull of 1 vertex and 1 
 * Isomorphisms are now sorted in such a way that identity and negation morphisms come first. #34728
 * The extent of copying cached orders through isogenies has been extended. #34732
 
+## Manifolds
+
 ## New packages and package upgrades
 
 ### SCIP Optimization Suite 8.0
