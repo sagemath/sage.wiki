@@ -256,7 +256,7 @@ A 1-dimensional polyhedron in QQ^2 defined as the convex hull of 1 vertex and 1 
 
 ## Manifolds
 
-* Tensor products of modules of tensor fields have been implemented via the new methods `tensor_product` and `tensor_power` ([#34589](https://trac.sagemath.org/ticket/34589)); for instance:
+* Tensor products of modules of tensor fields have been implemented via the new methods `tensor_product` and `tensor_power` ([#34589](https://github.com/sagemath/sage/issues/34589)); for example:
 
 ```
 sage: M = Manifold(2, 'M')
