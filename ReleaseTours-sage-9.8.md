@@ -122,7 +122,7 @@ sage: L.q_pochhammer(q)
 sage: L.q_pochhammer(q) / (z*q^3).q_pochhammer(q)
 1 + (-q^2 - q - 1)*z + (q^3 + q^2 + q)*z^2 - q^3*z^3 + O(z^7)
 ```
-Taking powers in the lazy series rings is now (much) faster. #[#34350](https://github.com/sagemath/sage/issues/34350)
+Taking powers in the lazy series rings is now (much) faster. [#34350](https://github.com/sagemath/sage/issues/34350)
 
 ### Free resolution
 
