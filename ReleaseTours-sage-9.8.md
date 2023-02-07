@@ -281,10 +281,15 @@ sage: XM.tensor_power(3)
 Free module T^(3,0)(M) of type-(3,0) tensors fields on the 2-dimensional differentiable manifold M
 sage: XM.tensor_power(3) is M.tensor_field_module((3,0))
 True
-sage: T.tensor_power(2)
+sage: T2 = T.tensor_power(2); T2
 Free module T^(2,2)(M) of type-(2,2) tensors fields on the 2-dimensional differentiable manifold M
-sage: T.tensor_power(2) is M.tensor_field_module((2, 2))
+sage: T2 is M.tensor_field_module((2, 2))
 True
+sage: T2.tensor_factors()
+[Free module X(M) of vector fields on the 2-dimensional differentiable manifold M,
+ Free module X(M) of vector fields on the 2-dimensional differentiable manifold M,
+ Free module Omega^1(M) of 1-forms on the 2-dimensional differentiable manifold M,
+ Free module Omega^1(M) of 1-forms on the 2-dimensional differentiable manifold M]
 ```
 
 ## New packages and package upgrades
