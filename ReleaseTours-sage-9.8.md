@@ -292,6 +292,9 @@ sage: T2.tensor_factors()
  Free module Omega^1(M) of 1-forms on the 2-dimensional differentiable manifold M]
 ```
 
+* Internal code improvements have been performed, see the [changelog](https://sagemanifolds.obspm.fr/changelog.html) for more details.
+
+
 ## New packages and package upgrades
 
 ### SCIP Optimization Suite 8.0
