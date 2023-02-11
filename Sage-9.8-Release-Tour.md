@@ -482,7 +482,7 @@ Because of unresolved problems with standard packages GIAC ([#34269](https://git
 
 ## More details
 
-* [Trac tickets with milestone 9.8](https://trac.sagemath.org/query?milestone=sage-9.8&groupdesc=1&group=status&max=1500&col=id&col=summary&col=author&col=reviewer&col=time&col=changetime&col=component&col=keywords&order=component)
+* [Github issues/PRs with milestone 9.8](https://github.com/sagemath/sage/milestone/151?closed=1)
 
 * [Diff from 9.7](https://github.com/sagemath/sage/compare/9.7...develop#files_bucket)
 
