@@ -361,16 +361,24 @@ For a list of all packages and their versions, see
 
 [Sage development has moved to GitHub.](https://groups.google.com/g/sage-devel/c/jrYmRl4WSxM) 
 After over 17 years (2005–2023) of development coordinated on our Trac server, our development
-workflow now uses [issues/PRs in our main GitHub repository sagemath/sage](https://github.com/sagemath/sage/issues).
+workflow now uses [issues/PRs in our main GitHub repository sagemath/sage](https://github.com/sagemath/sage/issues). [#30363](https://github.com/sagemath/sage/issues/30363)
 
-35000 Trac tickets have been migrated [using our custom script](https://github.com/sagemath/trac-to-github) 
+35,000 Trac tickets have been migrated [using our custom script](https://github.com/sagemath/trac-to-github) 
 that created a migration archive suitable for importing to GitHub. This preserves the valuable discussions that 
 are a part of the rich history of the project.
 
 Our development guide is still in need of updating to reflect this change, but we have prepared
 a [transition guide from Trac to GitHub](https://github.com/sagemath/trac-to-github/blob/master/docs/Migration-Trac-to-Github.md).
 
-### `tox -e docker-...-incremental`
+The migration has been a long time in the making, and many developers have contributed to making it happen.
+- Since the Sage 9.2 development cycle (2020), we [use GitHub Actions to build Docker images for development releases and make them available on GitHub Packages (ghcr.io)](https://github.com/sagemath/sage/wiki/Sage-9.6-Release-Tour#pre-built-docker-containers-on-ghcrio).
+- Since the Sage 9.3 development cycle (2020), we [use GitHub Actions to provide a linting workflow](https://github.com/sagemath/sage/wiki/Sage-9.6-Release-Tour#linting-workflow-pycodestyle-relint) using pycodestyle and other tools. 
+- Since the Sage 9.6 development cycle (2022), we [use GitHub Actions to run an incremental build-and-test workflow](https://github.com/sagemath/sage/wiki/Sage-9.6-Release-Tour#incremental-build-and-test) and a [documentation build-and-deploy workflow](https://github.com/sagemath/sage/wiki/Sage-9.6-Release-Tour#documentation-build), both based on our Docker images on ghcr.io. 
+- Badges pointing to the new GH Actions workflows were added to Trac tickets; developers could note that these new checks were more robust than the existing infrastructure, the distributed Sage patchbot, and only very minor features were missing. [#33457](https://github.com/sagemath/sage/issues/33457)
+- A discussion of a possible migration to GitHub took place on sage-devel in September 2022, which led to a vote that approved a proposed migration plan in October 2022.
+
+
+### Faster portability testing with `tox -e docker-...-incremental`
 
 This does an incremental build of Sage on top of a prebuilt image published at ghcr.io (​https://github.com/orgs/sagemath/packages?tab=packages). [#34228](https://github.com/sagemath/sage/issues/34228)
 
@@ -380,7 +388,7 @@ For example:
 $ tox -e docker-fedora-31-standard-incremental
 ```
 
-### `./configure --enable-wheels`
+### Wheels for venvs: `./configure --enable-wheels`
 
 This new option ensures that `venv/var/lib/sage/wheels/` contains up-to-date wheels for all Python packages, including **sagemath-standard** (the Sage library). [#32874](https://github.com/sagemath/sage/issues/32874)
 
