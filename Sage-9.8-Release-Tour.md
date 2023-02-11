@@ -352,7 +352,7 @@ The `rpy2` package has been upgraded to version 3.4.5. It provides an interface 
 `Sphinx` has been upgraded from 4.4.x to 5.2.3. [#34615](https://github.com/sagemath/sage/issues/34615)
 
 For a list of all packages and their versions, see
-* https://repology.org/projects/?inrepo=sagemath_develop
+* https://repology.org/projects/?inrepo=sagemath_stable
 
 
 ## New tools for developers
@@ -494,6 +494,7 @@ You can also [build Sage on top of conda-forge](https://doc.sagemath.org/html/en
 **Known issues and workarounds:**
 
 * If your system [singular](https://doc.sagemath.org/html/en/reference/spkg/singular.html#spkg-singular) package is very new (>= 4.3.1p3), then sagelib will fail to build. Workaround: Use `./configure --without-system-singular`. [#34851](https://github.com/sagemath/sage/issues/34851)
+* On 32-bit platforms, the combination of Python 3.11 with GCC 12 leads to errors in handling large integers. Workaround: Use Python 3.10.x or a different compiler version. [#34997](https://github.com/sagemath/sage/pull/34997)
 
 **Sage 9.8 does not support Cygwin; use Windows Subsystem for Linux instead.** 
 Because of unresolved problems with standard packages GIAC ([#34269](https://github.com/sagemath/sage/issues/34269)), ECL ([#34127](https://github.com/sagemath/sage/issues/34127)), Maxima ([#30796](https://github.com/sagemath/sage/issues/30796)), and the rebasing facility ([#34223](https://github.com/sagemath/sage/issues/34223)), Sage 9.8 does not support Cygwin. Users on Windows 10 and 11 can migrate to using [WSL as described in our installation guide](https://doc.sagemath.org/html/en/installation//index.html#windows). A convenient way to use such an installation of Sage is via VS Code's WSL remote. [#34301](https://github.com/sagemath/sage/issues/34301), [#30484](https://github.com/sagemath/sage/issues/30484)
