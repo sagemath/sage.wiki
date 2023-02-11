@@ -363,7 +363,7 @@ For a list of all packages and their versions, see
 After over 17 years (2005–2023) of development coordinated on our Trac server, our development
 workflow now uses [issues/PRs in our main GitHub repository sagemath/sage](https://github.com/sagemath/sage/issues). [#30363](https://github.com/sagemath/sage/issues/30363)
 
-35,000 Trac tickets have been migrated [using our custom script](https://github.com/sagemath/trac-to-github) 
+All 35,000 Trac tickets have been migrated [using our custom script](https://github.com/sagemath/trac-to-github) 
 that created a migration archive suitable for importing to GitHub. This preserves the valuable discussions that 
 are a part of the rich history of the project.
 
@@ -376,6 +376,8 @@ The migration has been a long time in the making, and many developers have contr
 - Since the Sage 9.6 development cycle (2022), we [use GitHub Actions to run an incremental build-and-test workflow](https://github.com/sagemath/sage/wiki/Sage-9.6-Release-Tour#incremental-build-and-test) and a [documentation build-and-deploy workflow](https://github.com/sagemath/sage/wiki/Sage-9.6-Release-Tour#documentation-build), both based on our Docker images on ghcr.io. 
 - Badges pointing to the new GH Actions workflows were added to Trac tickets; developers could note that these new checks were more robust than the existing infrastructure, the distributed Sage patchbot, and only very minor features were missing. [#33457](https://github.com/sagemath/sage/issues/33457)
 - A discussion of a possible migration to GitHub took place on sage-devel in September 2022, which led to a vote that approved a proposed migration plan in October 2022.
+- From September 2022 to February 2023, we [developed and refined](https://github.com/sagemath/trac-to-github/commits/master) our migration script, based on [Stefan Vigerske's 2019 version of an existing Trac migration script](https://github.com/svigerske/trac-to-github).
+- The switchover from Trac to GitHub took place from January 30 to February 5, 2023, and development on GitHub was tried out and made functional during [Sage Days 117](https://wiki.sagemath.org/days117) in the following week. [Talk video](https://www.youtube.com/watch?v=p3-W43ijTUg)
 
 
 ### Faster portability testing with `tox -e docker-...-incremental`
