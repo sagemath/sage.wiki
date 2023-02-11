@@ -1,6 +1,6 @@
 # Sage 9.8 Release Tour
 
-Current development cycle (2022–2023)
+Sage 9.8 was released on February 11, 2023.
 
 ## Linear algebra
 
@@ -442,8 +442,6 @@ Sage 9.8 ships a copy of GCC 12.x with Apple Silicon support, so it can now be b
 
 ## Availability of Sage 9.8 and installation help
 
-The first development release, 9.8.beta0, was tagged on 2022-09-25. The first release candidate, 9.8.rc0, was tagged on 2023-01-29.
-
 ### Sources
 
 The Sage source code is available in the [sage git repository](https://github.com/sagemath/sage/tree/develop).
@@ -484,6 +482,6 @@ Because of unresolved problems with standard packages GIAC ([#34269](https://git
 
 * [Github issues/PRs with milestone 9.8](https://github.com/sagemath/sage/milestone/151?closed=1)
 
-* [Diff from 9.7](https://github.com/sagemath/sage/compare/9.7...develop#files_bucket)
+* [Diff from 9.7](https://github.com/sagemath/sage/compare/9.7...9.8#files_bucket)
 
 
