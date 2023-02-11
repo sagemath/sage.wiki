@@ -357,6 +357,19 @@ For a list of all packages and their versions, see
 
 ## New tools for developers
 
+### Sage development has moved from Trac to GitHub
+
+[Sage development has moved to GitHub.](https://groups.google.com/g/sage-devel/c/jrYmRl4WSxM) 
+After over 17 years (2005–2023) of development coordinated on our Trac server, our development
+workflow now uses [issues/PRs in our main GitHub repository sagemath/sage](https://github.com/sagemath/sage/issues).
+
+35000 Trac tickets have been migrated [using our custom script](https://github.com/sagemath/trac-to-github) 
+that created a migration archive suitable for importing to GitHub. This preserves the valuable discussions that 
+are a part of the rich history of the project.
+
+Our development guide is still in need of updating to reflect this change, but we have prepared
+a [transition guide from Trac to GitHub](https://github.com/sagemath/trac-to-github/blob/master/docs/Migration-Trac-to-Github.md).
+
 ### `tox -e docker-...-incremental`
 
 This does an incremental build of Sage on top of a prebuilt image published at ghcr.io (​https://github.com/orgs/sagemath/packages?tab=packages). [#34228](https://github.com/sagemath/sage/issues/34228)
