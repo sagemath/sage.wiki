@@ -771,7 +771,7 @@ See [README.md](https://github.com/sagemath/sage/blob/9.6/README.md) in the sour
 
 ## More details
 
-* [Trac tickets with milestone 9.6](https://trac.sagemath.org/query?milestone=sage-9.6&groupdesc=1&group=status&max=1500&col=id&col=summary&col=author&col=reviewer&col=time&col=changetime&col=component&col=keywords&order=component)
+* [Github issues with milestone 9.6](https://github.com/sagemath/sage/milestone/149?closed=1)
 
 * [Diff from 9.5](https://github.com/sagemath/sage/compare/9.5...9.6#files_bucket)
 
