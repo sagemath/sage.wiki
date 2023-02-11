@@ -180,7 +180,7 @@ The new command `./sage -tox -e rst -- FILES-OR-DIRECTORIES-TO-CHECK...` checks 
 
 This is faster than rebuilding the documentation and also checks the docstrings of [private functions](https://doc.sagemath.org/html/en/developer/coding_basics.html#private-functions) (functions whose names start with an underscore). 
 
-The new check also runs automatically for each ticket as part of the [Lint workflow](https://trac.sagemath.org/wiki/ReleaseTours/sage-9.6#BuildsandchecksofticketbranchesonGitHubActions).
+The new check also runs automatically for each ticket as part of the [Lint workflow](https://github.com/sagemath/sage/wiki/Sage-9.6-Release-Tour#builds-and-checks-of-ticket-branches-on-github-actions).
 
 ### Doctesting with `sage -t --optional='sage,!FEATURE'`
 
@@ -198,11 +198,11 @@ The new command `make pypi-wheels` builds wheels for the modularized distributio
 
 A build error indicates that a change introduces a modularization regression, which needs to be fixed before the ticket can be merged.
 
-This new check also runs automatically on GitHub Actions as part of the [Build&Test workflow](https://github.com/sagemath/trac_to_gh/wiki/ReleaseTours-sage-9.6#Incremental-build-and-test).
+This new check also runs automatically on GitHub Actions as part of the [Build&Test workflow](https://github.com/sagemath/sage/wiki/Sage-9.6-Release-Tour#incremental-build-and-test).
 
 ### Gitpod now based on conda-forge, provides a Docker client
 
-We have updated our [Gitpod configuration](https://github.com/sagemath/trac_to_gh/wiki/ReleaseTours-sage-9.6#Sage-development-in-the-cloud-with-Gitpod) to use conda-forge instead of a large pre-built Docker image. Starting a Gitpod instance is much faster now. It also provides `docker` now and works correctly in forked repositories. [#33739](https://github.com/sagemath/sage/issues/33739), [#34255](https://github.com/sagemath/sage/issues/34255), [#34270](https://github.com/sagemath/sage/issues/34270)
+We have updated our [Gitpod configuration](https://github.com/sagemath/sage/wiki/Sage-9.6-Release-Tour#sage-development-in-the-cloud-with-gitpod) to use conda-forge instead of a large pre-built Docker image. Starting a Gitpod instance is much faster now. It also provides `docker` now and works correctly in forked repositories. [#33739](https://github.com/sagemath/sage/issues/33739), [#34255](https://github.com/sagemath/sage/issues/34255), [#34270](https://github.com/sagemath/sage/issues/34270)
 
 ## Modularization changes
 
@@ -339,7 +339,7 @@ Visit [sage-support](https://groups.google.com/forum/#!forum/sage-support) for i
 
 ## More details
 
-* [Trac tickets with milestone 9.7](https://trac.sagemath.org/query?milestone=sage-9.7&groupdesc=1&group=status&max=1500&col=id&col=summary&col=author&col=reviewer&col=time&col=changetime&col=component&col=keywords&order=component)
+* [Github issues with milestone 9.7](https://github.com/sagemath/sage/milestone/150?closed=1)
 
 * [Diff from 9.6](https://github.com/sagemath/sage/compare/9.6...9.7#files_bucket)
 
