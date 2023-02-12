@@ -10,7 +10,8 @@ Let's create pages filled with useful and current information for Sage developme
 
 ## Sage Days
 
-- [Sage Days 50](Sage-Days-40.5)
+- [Sage Days 52](Sage-Days-52)
+- [Sage Days 51](Sage-Days-51)
 - [Sage Days 40.5](Sage-Days-40.5)
 - [Sage Days 32 Wishlist](Sage-Days-32-Wishlist)
 - [Sage Days 19 Bugs](Sage-Days-19-Bugs)
