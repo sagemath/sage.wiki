@@ -1,7 +1,11 @@
-We have a new wiki!
+# Welcome to Sage Wiki!
 
 Let's create pages filled with useful and current information for Sage development activities.
 
 [Provisional workflow on GitHub](https://github.com/sagemath/trac-to-github/blob/master/docs/Migration-Trac-to-Github.md)
 
+# Release Tours
+
 [Sage 9.8 Release Tour](Sage-9.8-Release-Tour)
+
+# Sage Days
