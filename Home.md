@@ -10,7 +10,9 @@ Let's create pages filled with useful and current information for Sage developme
 
 ## Sage Days
 
+- Sage Days 32: [Sage Days 32 Wishlist](Sage-Days-32-Wishlist)
 - Sage Days 19: [Sage Days 19 Bugs](Sage-Days-19-Bugs)
 - Sage Days 12: [Sage Days 12 Bugs](Sage-Days-12-Bugs)
+
 
 # Archive
