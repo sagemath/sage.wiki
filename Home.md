@@ -9,6 +9,7 @@ Let's create pages filled with useful and current information for Sage developme
 - [Sage 9.8 Release Tour](Sage-9.8-Release-Tour)
 - [Sage 9.7 Release Tour](Sage-9.7-Release-Tour)
 - [Sage 9.6 Release Tour](Sage-9.6-Release-Tour)
+- See https://wiki.sagemath.org/ReleaseTours for previous versions up to Sage 9.6.
 
 ## Sage Days
 
