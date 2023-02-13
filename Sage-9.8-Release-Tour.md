@@ -1,5 +1,3 @@
-# Sage 9.8 Release Tour
-
 Sage 9.8 was released on February 11, 2023.
 
 A total of 80 people were involved as authors or reviewers of code contributions to Sage 9.8.
