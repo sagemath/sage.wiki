@@ -1,5 +1,3 @@
-# Sage 9.7 Release Tour
-
 Sage 9.7 was released on September 19, 2022.
 
 A total of 92 people were involved as authors or reviewers of code contributions to Sage 9.7.
