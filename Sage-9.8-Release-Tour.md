@@ -513,4 +513,5 @@ Because of unresolved problems with standard packages GIAC ([#34269](https://git
 
 * [Diff from 9.7](https://github.com/sagemath/sage/compare/9.7...9.8#files_bucket)
 
+* [Changelog for Sage 9.8](https://www.sagemath.org/changelogs/sage-9.8.txt)
 
