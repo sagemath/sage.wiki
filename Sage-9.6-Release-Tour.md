@@ -1,5 +1,3 @@
-# Sage 9.6 Release Tour
-
 Sage 9.6 was released on May 15, 2022.
 
 A total of 83 people were involved as authors
