@@ -21,7 +21,7 @@ The method [FiniteRankFreeModule.isomorphism_with_fixed_basis](https://doc.sagem
 
 For example, we can now send (1,1)-tensors to matrices:
 
-```
+```py
 sage: V = FiniteRankFreeModule(QQ, 3, start_index=1); V
 3-dimensional vector space over the Rational Field
 sage: basis = e = V.basis("e"); basis
@@ -46,7 +46,7 @@ sage: phi_e_T11(t)
 ```
 Or we can send symmetric bilinear forms to matrices:
 
-```
+```py
 sage: V = FiniteRankFreeModule(QQ, 3, start_index=1); V
 3-dimensional vector space over the Rational Field
 sage: basis = e = V.basis("e"); basis
@@ -94,7 +94,7 @@ In particular:
 The lazy power series ring has now been replaced by what was previously known as the lazy Taylor series ring. [#32367](https://github.com/sagemath/sage/issues/32367)
 This now supports multiple variables with many other features that are also available for lazy Laurent series.
 
-```
+```py
 sage: R.<a,b,c,d> = LazyPowerSeriesRing(QQ)
 sage: (1 - c + d) / (1 + a*b)
 1 + (-c+d) + (-a*b) + (a*b*c-a*b*d) + a^2*b^2 + (-a^2*b^2*c+a^2*b^2*d) + (-a^3*b^3) + O(a,b,c,d)^7
@@ -111,7 +111,7 @@ sage: [c.lc() for c in U(d,d,d,d)[:15]]  # The Motzkin numbers
 ```
 The ability to compute a (infinite) q-Pochhammer $(z; q)_{\infty}$ has been added: [#34381](https://github.com/sagemath/sage/issues/34381)
 
-```
+```py
 sage: q = ZZ['q'].fraction_field().gen()
 sage: P.<x,y> = LazyPowerSeriesRing(q.parent())
 sage: x.q_pochhammer(q)
@@ -131,7 +131,7 @@ Taking powers in the lazy series rings is now (much) faster. [#34350](https://gi
 
 Free resolutions of modules over polynomial rings are directly accessible from the module. [#34379](https://github.com/sagemath/sage/issues/34379)
 
-```
+```py
 sage: S.<x,y,z,w> = PolynomialRing(QQ)
 sage: I = S.ideal([y*w - z^2, -x*w + y*z, x*z - y^2])
 sage: from sage.homology.free_resolution import FreeResolution
@@ -154,7 +154,7 @@ S(0) <-- S(-2)⊕S(-2)⊕S(-2) <-- S(-3)⊕S(-3) <-- 0
 * Fixed a multiplication bug in the exterior algebra. [#34707](https://github.com/sagemath/sage/issues/34707)
 * We can construct the ring of `q`-commuting polynomials: [#34412](https://github.com/sagemath/sage/issues/34412)
 
-```
+```py
 sage: q = ZZ['q'].fraction_field().gen()
 sage: R.<x,y> = algebras.qCommutingPolynomials(q)
 sage: x * y
@@ -167,7 +167,7 @@ True
 ```
 These can also be constructed with respect to any skew-symmetric matrix:
 
-```
+```py
 sage: B = matrix([[0,1,2],[-1,0,3],[-2,-3,0]])
 sage: B
 [ 0  1  2]
@@ -207,7 +207,7 @@ It accepts any input data that Sage can convert to a common real embedded algebr
 The new backend uses this embedded number field internally for the polyhedral representation conversion,
 but the results are converted back to the (common) base ring of the input.
 
-```
+```py
 sage: polytopes.icosahedron(exact=True, backend='number_field')
 A 3-dimensional polyhedron
  in (Number Field in sqrt5 with defining polynomial x^2 - 5
@@ -229,7 +229,7 @@ The `Polyhedron` constructor now can also convert from convex polyhedra represen
 
 For example:
 
-```
+```py
 sage: quadrant = Cone([(1,0), (0,1)])
 sage: Polyhedron(quadrant)
 A 2-dimensional polyhedron in ZZ^2 defined as the convex hull of 1 vertex and 2 rays
@@ -262,7 +262,7 @@ A 1-dimensional polyhedron in QQ^2 defined as the convex hull of 1 vertex and 1 
 * New features in the algebraic part, cf. examples involving `FiniteRankFreeModule` in the _Linear algebra_ section
 * Tensor products of modules of tensor fields have been implemented via the new methods `tensor_product` and `tensor_power` ([#34589](https://github.com/sagemath/sage/issues/34589)); for example:
 
-```
+```py
 sage: M = Manifold(2, 'M')
 sage: X.<x,y> = M.chart()
 sage: XM = M.vector_field_module(); XM
@@ -279,7 +279,7 @@ sage: T is M.tensor_field_module((1, 1))
 True
 ``` 
 
-```
+```py
 sage: XM.tensor_power(3)
 Free module T^(3,0)(M) of type-(3,0) tensors fields on the 2-dimensional differentiable manifold M
 sage: XM.tensor_power(3) is M.tensor_field_module((3,0))
@@ -314,7 +314,7 @@ In addition, Sage provides:
 
 A new `MixedIntegerLinearProgram` backend using PySCIPOpt provides access to the solver. Use the keyword argument `solver="SCIP"`. This keyword argument can also be passed to various methods that use `MixedIntegerLinearProgram` internally.
 
-```
+```py
 sage: g = graphs.PetersenGraph()
 sage: g.pathwidth(solver='SCIP')
 5
@@ -389,7 +389,7 @@ This does an incremental build of Sage on top of a prebuilt image published at g
 
 For example:
 
-```
+```sh
 $ tox -e docker-fedora-31-standard-incremental
 ```
 
@@ -413,7 +413,7 @@ When Sage is installed from source, it will make use of various system packages;
 
 This can always be fixed by a full rebuild (`make distclean && make build`), but this time-consuming step can often be avoided by just reinstalling a few packages. The new command `make -j list-broken-packages` assists with this. [#34203](https://github.com/sagemath/sage/issues/34203)
 
-```
+```sh
 $ make -j list-broken-packages
 make --no-print-directory auditwheel_or_delocate-no-deps
 ...
