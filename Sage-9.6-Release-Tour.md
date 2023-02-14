@@ -14,17 +14,17 @@ in this version.
 
 After `./sage -i jupyterlab_widgets`, you can run it using 
 
-```
+```sh
 ./sage -n jupyterlab
 ```
 Also two new interface variants are provided: 
 
-```
+```sh
 ./sage -n nbclassic
 ```
 and
 
-```
+```sh
 ./sage -n retrolab
 ```
 
@@ -34,7 +34,7 @@ Users of Sage in [JupyterLab](https://jupyter.org/) got used to expressions disp
 
 If you belong to the minority preferring centered displays, you can set your preference by
 
-```
+```py
 dm = get_display_manager()   
 dm.preferences.align_latex = 'center'  # or 'left'
 ```
@@ -56,7 +56,7 @@ The `TikzPicture` module which was developed in the [slabbe](https://pypi.org/pr
 
 First example shows that it takes any tikz picture string as input:
 
-```
+```py
 sage: from sage.misc.latex_standalone import TikzPicture
 sage: s = '\\begin{tikzpicture}\n\\draw[->,green,very thick](0,0) -- (1,1);\\end{tikzpicture}'
 sage: t = TikzPicture(s)
@@ -74,7 +74,7 @@ Of course, conversion to pdf format necessitates `pdflatex` or `lualatex`. If `l
 
 One can provide a local filename to save to, or convert the image to other formats (using pdftocairo or imagemagick external packages):
 
-```
+```py
 sage: path_to_file = t.pdf('file.pdf')  # when providing a filename, it just saves 
                                         # the file locally, does not open in a viewer
 sage: path_to_file = t.png() # conversion to png
@@ -84,7 +84,7 @@ sage: path_to_file = t.tex() # print the tex source to a file
 
 Another example with graphs where additional usepackage are necessary to compile the image correctly:
 
-```
+```py
 sage: from sage.misc.latex_standalone import TikzPicture
 sage: g = graphs.PetersenGraph()
 sage: t = TikzPicture(latex(g), standalone_config=["border=4mm"], usepackage=['tkz-graph'])
@@ -112,7 +112,7 @@ sage: _ = t.pdf()               # or t.png() or t.svg()
 ```
 ![](https://wiki.sagemath.org/ReleaseTours/sage-9.6?action=AttachFile&do=get&target=tikz_graph.png)
 
-```
+```py
 sage: from sage.misc.latex_standalone import TikzPicture
 sage: V = [[1,0,1],[1,0,0],[1,1,0],[0,0,-1],[0,1,0],[-1,0,0],[0,1,1],[0,0,1],[0,-1,0]]
 sage: P = Polyhedron(vertices=V).polar()
@@ -124,7 +124,7 @@ sage: _ = t.pdf()               # or t.png() or t.svg()
 
 The module also contains a class `Standalone`, from which the class `TikzPicture` inherits:
 
-```
+```py
 sage: from sage.misc.latex_standalone import Standalone
 sage: s = Standalone('Hello World', usepackage=['amsmath'], standalone_config=['beamer=true','border=1mm'])
 sage: s        # in Jupyter, rich representation will show the image instead
@@ -141,7 +141,7 @@ sage: _ = s.pdf()               # or s.png() or s.svg()
 
 Another example using `Standalone` with a tableau:
 
-```
+```py
 sage: P = Permutations(10)
 sage: p = P.random_element()
 sage: p
@@ -175,19 +175,19 @@ The complex plotting package [phase_mag_plot](https://github.com/davidlowryduda/
 
 To use a colormap, one can pass in a string as in
 
-```
+```py
 sage: complex_plot((x - 5)*sqrt(x), (-10, 10), (-10, 10), cmap='twilight')
 ```
 ![](https://wiki.sagemath.org/ReleaseTours/sage-9.6?action=AttachFile&do=get&target=cmap_twilight.png)
 
 Contouring or tiling are enabled through keyword options. To look smooth, it's typically necessary to plot the function on additional points through the use of `plot_points`. This looks like
 
-```
+```py
 sage: complex_plot((x - 5)*sqrt(x), (-10, 10), (-10, 10), cmap='twilight', plot_points=500, contoured=True)
 ```
 ![](https://wiki.sagemath.org/ReleaseTours/sage-9.6?action=AttachFile&do=get&target=cmap_twilight_contour.png)
 
-```
+```py
 sage: complex_plot((x - 5)*sqrt(x), (-10, 10), (-10, 10), cmap='twilight', plot_points=500, tiled=True)
 ```
 ![](https://wiki.sagemath.org/ReleaseTours/sage-9.6?action=AttachFile&do=get&target=cmap_twilight_tiled.png)
@@ -200,7 +200,7 @@ The new classes `Matrix_numpy_integer_dense` and `Vector_numpy_integer_dense` im
 
 As a first application, several methods of `GenericGraph` that return matrices, such as `adjacency_matrix`, now accept keyword arguments that can select the matrix implementation. [#33377](https://github.com/sagemath/sage/issues/33377), [#33387](https://github.com/sagemath/sage/issues/33387), [#33388](https://github.com/sagemath/sage/issues/33388), [#33389](https://github.com/sagemath/sage/issues/33389)
 
-```
+```py
 sage: graphs.PathGraph(5).adjacency_matrix(sparse=False, implementation='numpy')
 [0 1 0 0 0]
 [1 0 1 0 0]
@@ -225,7 +225,7 @@ SymPy has been upgraded to version 1.10.1 ([release notes](https://github.com/sy
 
 Sage 9.6 defines a new class `ImageSet`. [#32121](https://github.com/sagemath/sage/issues/32121)
 
-```
+```py
 sage: ImageSet(sin, RealSet.open(0, pi/4))
 Image of (0, 1/4*pi) by The map sin from (0, 1/4*pi)
 sage: _.an_element()
@@ -248,7 +248,7 @@ sage: _.an_element()
 
 The new class mirrors and translates to [SymPy's ImageSet](https://docs.sympy.org/latest/modules/sets.html#imageset):
 
-```
+```py
 sage: from sage.sets.image_set import ImageSet
 sage: S = ImageSet(sin, RealSet.open(0, pi/4)); S
 Image of (0, 1/4*pi) by The map sin from (0, 1/4*pi)
@@ -273,14 +273,14 @@ Various issues regarding spherical harmonics have been fixed ([#33117](https://g
 Condon-Shortley phase has been added, so that Sage's spherical harmonics now agree with those of
 Wikipedia, SymPy, SciPy and Mathematica. For instance
 
-```
+```py
 sage: theta, phi = var('theta phi')
 sage: spherical_harmonic(1, 1, theta, phi)
 -1/4*sqrt(3)*sqrt(2)*e^(I*phi)*sin(theta)/sqrt(pi)
 ```
 This clearly agrees with SymPy's spherical harmonics: 
 
-```
+```py
 sage: from sympy import Ynm
 sage: Ynm(1, 1, theta, phi).expand(func=True) 
 -sqrt(6)*exp(I*phi)*sin(theta)/(4*sqrt(pi))
@@ -307,7 +307,7 @@ The fixed subset of a polytope under the action of a group element may also be c
 As an example, consider the action of the symmetric group S3 on the 2-dimensional permutahedron in 3-dimensional space, given by permuting the three basis vectors.
 As shown by Ardila, Supina, and Vindas Meléndez, the corresponding H*-series is polynomial and effective:
 
-```
+```py
 sage: p3 = polytopes.permutahedron(3, backend = 'normaliz')      
 sage: G = p3.restricted_automorphism_group(output='permutation') 
 sage: reflection12 = G([(0,2),(1,4),(3,5)])                      
@@ -337,7 +337,7 @@ The `structure` parameter of the `Manifold` constructor has new, more convenient
 
 When parameters such as `diff_degree` or `metric_name` are given, the implied structure is selected:
 
-```
+```py
 sage: M = Manifold(3, 'M', diff_degree=0); M
 3-dimensional topological manifold M
 sage: M = Manifold(3, 'M', diff_degree=2); M
@@ -352,7 +352,7 @@ Symplectic structures have been added to Sage ([#30362](https://github.com/sagem
 
 The standard symplectic vector space can be obtained as follows:
 
-```
+```py
 sage: M.<q, p> = manifolds.StandardSymplecticSpace(2, symplectic_name='omega')
 sage: omega = M.symplectic_form()
 saga: omega.display()
@@ -361,7 +361,7 @@ omega = -dq∧dp
 
 To use an existing `2`-form as a symplectic form use the new `wrap` method.
 
-```
+```py
 sage: from sage.manifolds.differentiable.symplectic_form import SymplecticForm
 sage: M = manifolds.Sphere(2, coordinates='stereographic')
 sage: vol_form = M.induced_metric().volume_form()
@@ -383,7 +383,7 @@ Currently, the following operations from symplectic geometry are supported:
 Real projective spaces have been added to the manifold catalog ([#33221](https://github.com/sagemath/sage/issues/33221)).
 For example, one can construct the real projective plane.
 
-```
+```py
 sage: RP2 = manifolds.RealProjectiveSpace(); RP2
 2-dimensional topological manifold RP2
 sage: latex(RP2)
@@ -394,7 +394,7 @@ There are three charts. Considering an immersion in three-dimensional Euclidean 
 the chart corresponds to a choice of one (out of three possible) coordinates to be always nonzero.
 The coordinates listed are the two other coordinates assuming that the nonzero coordinate is always one.
 
-```
+```py
 sage: C0, C1, C2 = RP2.top_charts()
 sage: p = RP2.point((2,0), chart = C0)
 sage: q = RP2.point((0,3), chart = C0)
@@ -414,7 +414,7 @@ The point `q` looks like `(1,0,3)` in ambient Euclidean space, so
 it is not in the domain of the chart `C1`. It also has the form
 `(1/3,0,1)` when considered in the chart `C2`. 
 
-```
+```py
 sage: q in C1.domain()
 False
 sage: q in C2.domain()
@@ -430,7 +430,7 @@ by normalizing the appropriate chart. So for example, the point
 `(1/3, 2/3, 1)`, which is reflected by defining `r` to be a point in the
 default chart `C0`.
 
-```
+```py
 sage: r = RP2.point((2,3))
 sage: r in C0.domain() and r in C1.domain() and r in C2.domain()
 True
@@ -461,7 +461,7 @@ lrcalc, Anders Buch's Littlewood-Richardson Calculator, has been upgraded to the
 
 Sage 9.6 allows the construction of finitely presented modules over graded algebras, even algebras which are infinite and/or noncommutative like the mod *p* Steenrod algebra. Some homological algebra is implemented in general, and more tools are implemented specifically for modules over the Steenrod algebra ([#32505](https://github.com/sagemath/sage/issues/32505), [#30680](https://github.com/sagemath/sage/issues/30680)).
 
-```
+```py
 sage: from sage.modules.fp_graded.module import FPModule
 sage: E.<x,y> = ExteriorAlgebra(QQ)
 # M has one generator g in degree 0 and two relations, x*g and y*g.
@@ -599,7 +599,7 @@ The new special method `LazyImport.__instancecheck__` now just returns `False` i
 
 This provides a convenient pattern for writing modularized code when [creating an abstract base class for "isinstance" testing](https://wiki.sagemath.org/ReleaseTours/sage-9.5#Abstract_base_classes_for_.22isinstance.22_testing) is not justified.
 
-```
+```py
 sage: from sage.schemes.generic.scheme import Scheme
 sage: sZZ = Scheme(ZZ)
 sage: lazy_import('xxxx_does_not_exist', 'Pluffe')
@@ -623,7 +623,7 @@ Our portability CI on GitHub Actions builds [Docker images](https://github.com/o
 
 Since 9.6.beta1, the image version corresponding to the latest development release receives the additional Docker tag `dev`, see for example the Docker image for [ubuntu-impish-standard](https://github.com/sagemath/sage/pkgs/container/sage%2Fsage-docker-ubuntu-impish-standard-with-targets-optional). Thus, for example, the following command will work:
 
-```
+```sh
 $ docker run -it ghcr.io/sagemath/sage/sage-docker-ubuntu-impish-standard-with-targets-optional:dev bash
 ```
 
