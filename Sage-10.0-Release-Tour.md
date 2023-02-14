@@ -2,7 +2,7 @@ Current development cycle (2023)
 
 ## Availability of Sage 10.0 and installation help
 
-The first beta of the Sage 10.0 development cycle, 10.0.beta0, was released on 2023-11-12.
+The first beta of the Sage 10.0 development cycle, 10.0.beta0, was released on 2023-2-12.
 
 ### Sources
 
