@@ -55,7 +55,7 @@ The method [affine_hull_projection](https://doc.sagemath.org/html/en/reference/d
 * General implementation of modules over an integral domain [#33868](https://github.com/sagemath/sage/issues/33868).
 * (Graded) Finite free resolutions of modules over multivariate polynomials can be computed via Singular [#33950](https://github.com/sagemath/sage/issues/33950).
 
-```
+```py
 sage: from sage.homology.free_resolution import FreeResolution 
 sage: R.<x,y,z,w> = QQ[]
 sage: I = R.ideal([y*z - x*w, y^3 - x^2*z, x*z^2 - y^2*w, z^3 - y*w^2])
@@ -92,7 +92,7 @@ S(0) <-- S(-2)⊕S(-2)⊕S(-2) <-- S(-3)⊕S(-3) <-- 0
 
 Free modules of finite rank, which are used to represent the sets of tensor fields on parallelizable manifolds, have been endowed with a `tensor_product` method ([#31276](https://github.com/sagemath/sage/issues/31276)):
 
-```
+```py
 sage: M = Manifold(2, 'M')
 sage: X.<x,y> = M.chart()  # makes M parallelizable
 sage: XM = M.vector_field_module(); XM
@@ -107,7 +107,7 @@ True
 
 Bases of free modules of finite rank now inherit from [AbstractFamily](https://doc.sagemath.org/html/en/reference/sets/sage/sets/family.html#sage.sets.family.AbstractFamily), so that they are endowed with methods `keys`, `values` and `items` ([#30300](https://github.com/sagemath/sage/issues/30300)). In particular, this regards vector frames on manifolds:
 
-```
+```py
 sage: M = Manifold(2, 'M')
 sage: X.<x,y> = M.chart()
 sage: f = X.frame(); f
