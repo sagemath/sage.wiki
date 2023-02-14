@@ -316,7 +316,7 @@ A new `MixedIntegerLinearProgram` backend using PySCIPOpt provides access to the
 
 ```py
 sage: g = graphs.PetersenGraph()
-sage: g.pathwidth(solver='SCIP')
+sage: g.pathwidth(algorithm='MILP', solver='SCIP')
 5
 ```
 
