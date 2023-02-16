@@ -12,7 +12,7 @@ Useful and current information for Sage development activities.
 - [Closed issues created by me](https://github.com/sagemath/sage/issues?q=is:issue+is:closed+author:@me) `is:issue is:closed author:@me`
 - [Open issues that involve me](https://github.com/sagemath/sage/issues?q=is:issue+is:open+involves:@me) `is:issue is:open involves:@me`
 
-## Pull Requests
+## [Pull Requests](https://github.com/sagemath/sage/pulls)
 
 - [Blockers](https://github.com/sagemath/sage/pulls?q=is:pr+is:open+label:"p:+blocker+/+1") `is:pr is:open label:"p: blocker / 1"`
 - [**PRs that need review**](https://github.com/sagemath/sage/pulls?q=is:pr+is:open+label:"s:+needs+review"+sort:created-desc) `is:pr is:open label:"s: needs review" sort:created-desc`
