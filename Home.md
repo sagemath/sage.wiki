@@ -1,8 +1,20 @@
 # Welcome to Sage Wiki!
 
-Let's create pages filled with useful and current information for Sage development activities.
+Useful and current information for Sage development activities.
 
 [Provisional workflow on GitHub](https://github.com/sagemath/trac-to-github/blob/master/docs/Migration-Trac-to-Github.md)
+
+## Issues
+
+- [Blockers](https://github.com/sagemath/sage/issues?q=is:issue+is:open++label:"p:+blocker+/+1") filtered by `is:issue is:open  label:"p: blocker / 1"`
+- [Bug reports](https://github.com/sagemath/sage/issues?q=is:issue+is:open+label:"t:+bug") filtered by `is:issue is:open label:"t: bug"`
+
+## Pull Requests
+
+- [Blockers](https://github.com/sagemath/sage/pulls?q=is:open+is:pr+label:"p:+blocker+/+1") filtered by `is:open is:pr label:"p: blocker / 1"`
+- [Open PRs that need review](https://github.com/sagemath/sage/pulls?q=is:pr+is:open+label:"s:+needs+review"+sort:created-desc) filtered by `is:pr is:open label:"s: needs review" sort:created-desc`
+- [Open PRs with positive review](https://github.com/sagemath/sage/pulls?q=is:pr+is:open+label:"s:+positive+review") filtered by `is:pr is:open label:"s: positive review"`
+- [Closed PRs with positive review](https://github.com/sagemath/sage/pulls?q=is:pr+is:closed+is:merged) filtered by `is:pr is:closed is:merged`
 
 ## Release Tours
 
