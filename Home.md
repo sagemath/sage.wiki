@@ -33,7 +33,7 @@ For custom search, see [Searching issues and pull requests](https://docs.github.
 - [Sage 9.8 Release Tour](Sage-9.8-Release-Tour)
 - [Sage 9.7 Release Tour](Sage-9.7-Release-Tour)
 - [Sage 9.6 Release Tour](Sage-9.6-Release-Tour)
-- See https://wiki.sagemath.org/ReleaseTours for previous versions up to Sage 9.5.
+- [Release Tours for Sage versions up to 9.5](https://wiki.sagemath.org/ReleaseTours)
 
 ## Sage Days
 
