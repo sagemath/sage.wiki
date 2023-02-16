@@ -25,6 +25,8 @@ Useful and current information for Sage development activities.
 - [PRs that involve me](https://github.com/sagemath/sage/issues?q=is:pr+is:open+involves:@me) <!-- is:pr is:open involves:@me -->
 - [Closed PRs created by me](https://github.com/sagemath/sage/pulls?q=is:pr+is:closed+author:@me) <!-- is:pr is:closed author:@me -->
 
+For custom search, see [Searching issues and pull requests](https://docs.github.com/en/search-github/searching-on-github/searching-issues-and-pull-requests).
+
 ## Release Tours
 
 - [Sage 10.0 Release Tour (needs work)](Sage-10.0-Release-Tour) 
