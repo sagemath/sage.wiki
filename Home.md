@@ -22,7 +22,7 @@ Useful and current information for Sage development activities.
 - [Closed PRs not merged (after resolution)](https://github.com/sagemath/sage/pulls?q=is:pr+is:closed+is:unmerged) filtered by `is:pr is:closed is:unmerged`
 - [Open PRs created by me](https://github.com/sagemath/sage/pulls?q=is:is:pr+is:open+author:@me) filtered by `is:pr is:open author:@me `
 - [Closed PRs created by me](https://github.com/sagemath/sage/pulls?q=is:is:pr+is:closed+author:@me) filtered by `is:pr is:closed author:@me`
-- [Open PRs that involve me](https://github.com/sagemath/sage/issues?q=is:pr+is:open+involves:@me) filtered by `is:pr is:open involves:@me`
+- [Open PRs that involve me](https://github.com/sagemath/sage/issues?q=is:open,pr+involves:@me) filtered by `is:open,pr involves:@me`
 
 ## Release Tours
 
