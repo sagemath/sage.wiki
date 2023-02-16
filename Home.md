@@ -20,7 +20,8 @@ Useful and current information for Sage development activities.
 - [Open PRs with resolution](https://github.com/sagemath/sage/pulls?q=is:pr+is:open+label:"r:+invalid","r:+duplicate","r:+wontfix") `is:pr is:open label:"r: invalid","r: duplicate","r: wontfix"`
 - [Closed PRs merged (after positive review)](https://github.com/sagemath/sage/pulls?q=is:pr+is:closed+is:merged) `is:pr is:closed is:merged`
 - [Closed PRs not merged (after resolution)](https://github.com/sagemath/sage/pulls?q=is:pr+is:closed+is:unmerged) `is:pr is:closed is:unmerged`
-- [Open PRs created by me](https://github.com/sagemath/sage/pulls?q=is:pr+is:open+author:@me) `is:pr is:open author:@me `
+- [Open PRs created by me](https://github.com/sagemath/sage/pulls?q=is:pr+is:open+author:@me) `is:pr is:open author:@me`
+- [**Open PRs created by me that needs work**](https://github.com/sagemath/sage/pulls?q=is:pr+is:open+label:"s:+needs+work"+author:@me) `is:pr is:open label:"s: needs work" author:@me`
 - [Closed PRs created by me](https://github.com/sagemath/sage/pulls?q=is:pr+is:closed+author:@me) `is:pr is:closed author:@me`
 - [Open PRs that involve me](https://github.com/sagemath/sage/issues?q=is:pr+is:open+involves:@me) `is:pr is:open involves:@me`
 
