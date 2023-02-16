@@ -14,7 +14,7 @@ Useful and current information for Sage development activities.
 ## Pull Requests
 
 - [Blockers](https://github.com/sagemath/sage/pulls?q=is:pr+is:open+label:"p:+blocker+/+1") filtered by `is:pr is:open label:"p: blocker / 1"`
-- [Open PRs that need review](https://github.com/sagemath/sage/pulls?q=is:pr+is:open+label:"s:+needs+review"+sort:created-desc) filtered by `is:pr is:open label:"s: needs review" sort:created-desc`
+- [PRs that need review](https://github.com/sagemath/sage/pulls?q=is:pr+is:open+label:"s:+needs+review"+sort:created-desc) filtered by `is:pr is:open label:"s: needs review" sort:created-desc`
 - [Open PRs with positive review](https://github.com/sagemath/sage/pulls?q=is:pr+is:open+label:"s:+positive+review") filtered by `is:pr is:open label:"s: positive review"`
 - [Closed PRs with positive review](https://github.com/sagemath/sage/pulls?q=is:pr+is:closed+is:merged) filtered by `is:pr is:closed is:merged`
 - [Open PRs created by me](https://github.com/sagemath/sage/pulls/@me) filtered by `is:open is:pr author:@me `
