@@ -8,7 +8,7 @@ Useful and current information for Sage development activities.
 
 - [Blockers](https://github.com/sagemath/sage/issues?q=is:issue+is:open++label:"p:+blocker+/+1") filtered by `is:issue is:open label:"p: blocker / 1"`
 - [**Bug reports**](https://github.com/sagemath/sage/issues?q=is:issue+is:open+label:"t:+bug") filtered by `is:issue is:open label:"t: bug"`
-- [Open issues created by me](https://github.com/sagemath/sage/issues?q=is:issue+is:open+author:@me) filtered by `is:open is:issue author:@me`
+- [Open issues created by me](https://github.com/sagemath/sage/issues?q=is:issue+is:open+author:@me) filtered by `is:issue is:open author:@me`
 - [Closed issues created by me](https://github.com/sagemath/sage/issues?q=is:issue+is:closed+author:@me) filtered by `is:issue is:closed author:@me`
 - [Open issues that involve me](https://github.com/sagemath/sage/issues?q=is:issue+is:open+involves:@me) filtered by `is:issue is:open involves:@me`
 
