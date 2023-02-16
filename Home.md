@@ -4,7 +4,7 @@ Useful and current information for Sage development activities.
 
 [Provisional workflow on GitHub](https://github.com/sagemath/trac-to-github/blob/master/docs/Migration-Trac-to-Github.md)
 
-## Issues
+## [Issues](https://github.com/sagemath/sage/issues)
 
 - [Blockers](https://github.com/sagemath/sage/issues?q=is:issue+is:open++label:"p:+blocker+/+1") `is:issue is:open label:"p: blocker / 1"`
 - [**Bug reports**](https://github.com/sagemath/sage/issues?q=is:issue+is:open+label:"t:+bug") `is:issue is:open label:"t: bug"`
