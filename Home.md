@@ -10,7 +10,7 @@ Useful and current information for Sage development activities.
 - [**Bug reports**](https://github.com/sagemath/sage/issues?q=is:issue+is:open+label:"t:+bug") filtered by `is:issue is:open label:"t: bug"`
 - [Open issues created by me](https://github.com/sagemath/sage/issues/created_by/@me) filtered by `is:open is:issue author:@me`
 - [Closed issues created by me](https://github.com/sagemath/sage/issues?q=is:closed+is:issue+author:@me) filtered by `is:closed is:issue author:@me`
-- [All issues that involve me](https://github.com/sagemath/sage/issues?q=is:issue+is:open+involves:@me) filtered by `is:issue is:open involves:@me`
+- [Open issues that involve me](https://github.com/sagemath/sage/issues?q=is:issue+is:open+involves:@me) filtered by `is:issue is:open involves:@me`
 
 ## Pull Requests
 
@@ -22,7 +22,7 @@ Useful and current information for Sage development activities.
 - [Closed PRs not merged (with resolution)](https://github.com/sagemath/sage/pulls?q=is:pr+is:closed+is:unmerged) filtered by `is:pr is:closed is:unmerged`
 - [Open PRs created by me](https://github.com/sagemath/sage/pulls/@me) filtered by `is:open is:pr author:@me `
 - [Closed PRs created by me](https://github.com/sagemath/sage/pulls?q=is:closed+is:pr+author:@me) filtered by `is:closed is:pr author:@me`
-- [All PRs that involve me](https://github.com/sagemath/sage/issues?q=is:pr+is:open+involves:@me) filtered by `is:pr is:open involves:@me`
+- [Open PRs that involve me](https://github.com/sagemath/sage/issues?q=is:pr+is:open+involves:@me) filtered by `is:pr is:open involves:@me`
 
 ## Release Tours
 
