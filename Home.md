@@ -8,7 +8,7 @@ Useful and current information for Sage development activities.
 
 - [Blockers](https://github.com/sagemath/sage/issues?q=is:issue+is:open++label:"p:+blocker+/+1") <!-- is:issue is:open label:"p: blocker / 1" -->
 - [**Bug reports**](https://github.com/sagemath/sage/issues?q=is:issue+is:open+label:"t:+bug") :two_hearts: <!-- is:issue is:open label:"t: bug" -->
-- [**Issues converted from my trac tickets that need work**](https://github.com/sagemath/sage/issues?q=is:issue+is:open+labe:"s:+needs+work"+author:@me) :two_hearts: <!-- is:issue is:open label:"s: needs work" author:@me  -->
+- [**Issues converted from my trac tickets that need work**](https://github.com/sagemath/sage/issues?q=is:issue+is:open+label:"s:+needs+work"+author:@me) :two_hearts: <!-- is:issue is:open label:"s: needs work" author:@me  -->
 - [Issues created by me](https://github.com/sagemath/sage/issues?q=is:issue+is:open+author:@me) <!-- is:issue is:open author:@me -->
 - [Issues that involve me](https://github.com/sagemath/sage/issues?q=is:issue+is:open+involves:@me) <!-- is:issue is:open involves:@me -->
 - [Closed issues created by me](https://github.com/sagemath/sage/issues?q=is:issue+is:closed+author:@me) <!-- is:issue is:closed author:@me -->
