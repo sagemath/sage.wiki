@@ -1,5 +1,16 @@
 Current development cycle (2023)
 
+## Graphics
+
+### Camera positioning for 3D graphics
+
+Now the camera is positioned so that the line from the camera to the center of the bounding sphere of the 3D graphics objects makes an angle of 60 degrees with x-axis and an angle of 30 degrees with z-axis and the field of view of the camera looking at the center has an angle of 45 degrees.In short, 3D graphics looks nice even while you rotate it! #34822  Test it with
+
+```py
+var('x,y,z')
+implicit_plot3d((sqrt(x*x+y*y)-3)^2 + z*z - 1, (x,-4,4), (y,-4,4), (z,-1,1))
+```
+
 ## Package upgrades
 
 For a list of all packages and their versions, see
