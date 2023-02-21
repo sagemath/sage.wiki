@@ -1,0 +1,4 @@
+:toc:
+
+[Issues / Pull requests](https://github.com/sagemath/sage/wiki#issues)
+https://github.com/sagemath/sage/wiki#issues[Issues / Pull request searches]
