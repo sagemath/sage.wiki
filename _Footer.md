@@ -4,4 +4,4 @@
 | [Authors](https://github.com/sagemath/sage/blob/develop/AUTHORS.md)
 | [Contributing](https://github.com/sagemath/sage/blob/develop/CONTRIBUTING.md) 
 | [Code of Conduct](https://github.com/sagemath/sage/blob/develop/CODE_OF_CONDUCT.md)
-| [Copyright :copyright: 2023 Sage Developer Community](https://github.com/sagemath/sage/blob/develop/COPYING.txt) 
+| [Copyright](https://github.com/sagemath/sage/blob/develop/COPYING.txt)  :copyright: 2023 Sage Developer Community
