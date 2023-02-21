@@ -1,1 +1,2 @@
-[Issues / Pull requests](https://github.com/sagemath/sage/wiki#issues)
+- [Issues](https://github.com/sagemath/sage/wiki#issues)
+- [Pull requests](https://github.com/sagemath/sage/wiki#pull-requests)
