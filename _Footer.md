@@ -1,1 +1,1 @@
-Copyright :copyright: 2023 Sage Developer Community
+[Contributing](https://github.com/sagemath/sage/blob/develop/CONTRIBUTING.md) | Copyright :copyright: 2023 Sage Developer Community
