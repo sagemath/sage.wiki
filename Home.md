@@ -1,4 +1,4 @@
-# Welcome to Sage Wiki!
+# Welcome to Sage Wiki
 
 Useful and current information for Sage development activities. Feel the pulse!
 
