@@ -17,7 +17,7 @@ Useful and current information for Sage development activities. Feel the pulse!
 
 - [Blockers](https://github.com/sagemath/sage/pulls?q=is:pr+is:open+label:"p:+blocker+/+1") <!-- is:pr is:open label:"p: blocker / 1" -->
 - [**PRs that need review**](https://github.com/sagemath/sage/pulls?q=is:pr+is:open+label:"s:+needs+review"+sort:created-desc) :two_hearts:  <!-- is:pr is:open label:"s: needs review" sort:created-desc -->
-- [PRs with positive review](https://github.com/sagemath/sage/pulls?q=is:pr+is:open+label:"s:+positive+review") <!-- is:pr is:open label:"s: positive review" -->
+- [PRs with positive review (most recent first)](https://github.com/sagemath/sage/pulls?q=is:pr+is:open+label:"s:+positive+review"+sort:updated-desc) <!-- is:pr is:open label:"s: positive review" sort:updated-desc -->
 - [Closed PRs merged (after positive review)](https://github.com/sagemath/sage/pulls?q=is:pr+is:closed+is:merged) <!-- is:pr is:closed is:merged -->
 - [Closed PRs not merged](https://github.com/sagemath/sage/pulls?q=is:pr+is:closed+is:unmerged) <!-- is:pr is:closed is:unmerged --> 
 - [**PRs created by me**](https://github.com/sagemath/sage/pulls?q=is:pr+is:open+author:@me) :two_hearts: <!-- is:pr is:open author:@me -->
