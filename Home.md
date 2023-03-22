@@ -27,10 +27,10 @@ Useful and current information for Sage development activities. Feel the pulse!
 
 For custom search, see [Searching issues and pull requests](https://docs.github.com/en/search-github/searching-on-github/searching-issues-and-pull-requests).
 
-## [Documentation (develop branch)](https://sagemath-tobias.netlify.app/)
+## [Documentation (develop)](https://sagemath-tobias.netlify.app/)
 
 - [Reference Manual](https://sagemath-tobias.netlify.app/reference/index.html)
-- [Developer Manual](https://sagemath-tobias.netlify.app/developer/index.html)
+- [Developer's Guide](https://sagemath-tobias.netlify.app/developer/index.html)
 - [Installation Guide](https://sagemath-tobias.netlify.app/installation/index.html)
 
 ## Release Tours
