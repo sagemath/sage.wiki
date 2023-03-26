@@ -16,7 +16,9 @@ implicit_plot3d((sqrt(x*x+y*y)-3)^2 + z*z - 1, (x,-4,4), (y,-4,4), (z,-1,1))
 
 [CVXPY](https://www.cvxpy.org/) is an open source Python-embedded modeling language for [disciplined convex optimization](https://dcp.stanford.edu/) and extensions. It is under active development and includes well-maintained [interfaces to a wide range of solver backends](https://www.cvxpy.org/tutorial/advanced/index.html#choosing-a-solver). CVXPY also supports [differentiable programming](https://www.cvxpy.org/tutorial/advanced/index.html#sensitivity-analysis-and-gradients).
 
-It is now available in Sage as the optional package `cvxpy`. There is a new backend (middle-end?) for the `MixedIntegerLinearProgram` class, activated using the keyword `solver="CVXPY"`. To have CVXPY use a specific solver backend, you can use the following keywords:
+It is now available in Sage as the optional package `cvxpy`. There is a new backend (middle-end?) for the `MixedIntegerLinearProgram` class, activated using the keyword `solver="CVXPY"`. [#34251](https://github.com/sagemath/sage/issues/34251)
+
+To have CVXPY use a specific solver backend, you can use the following keywords:
 - `solver="CVXPY/CBC"`, to use [COIN-OR CBC](https://github.com/coin-or/Cbc) (this requires installation of the additional optional package `cylp`),
 - `solver="CVXPY/ECOS"`, to use [ECOS](https://www.embotech.com/ECOS),
 - `solver="CVXPY/OSQP"`, to use [OSQP](https://osqp.org/),
