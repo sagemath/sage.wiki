@@ -37,6 +37,10 @@ SciPy has been upgraded from 1.9.x to 1.10.1. [#35082](https://github.com/sagema
 
 polymake has been upgraded to 4.9. [#35085](https://github.com/sagemath/sage/pull/35085)
 
+msolve has been upgraded to 0.4.9. [#35159](https://github.com/sagemath/sage/pull/35159)
+
+Normaliz has been upgraded to 3.10.0. [#35140](https://github.com/sagemath/sage/pull/35140)
+
 For a list of all packages and their versions, see
 * https://repology.org/projects/?inrepo=sagemath_develop
 
