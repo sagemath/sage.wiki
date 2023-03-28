@@ -54,6 +54,9 @@ The current beta is 10.0.beta6, released on 2023-03-26.
 
 The Sage source code is available in the [sage git repository](https://github.com/sagemath/sage/tree/develop).
 
+### Known problems and workarounds
+
+* If your system [openblas](https://doc.sagemath.org/html/en/reference/spkg/openblas.html#spkg-openblas) package is very new (0.3.22), then `scipy.linalg` and Sage are defective. Workaround: Use `./configure --without-system-openblas`. [#35371](https://github.com/sagemath/sage/pull/35371)
 
 ## More details
 
