@@ -33,9 +33,9 @@ This is a replacement for the similar functionality of the CBC backend provided 
 
 GAP has been upgraded to 4.12.2. [#35093](https://github.com/sagemath/sage/pull/35093)
 
-SciPy has been upgraded from 1.9.x to 1.10.1. [#35082](https://github.com/sagemath/sage/pull/35082)
+SciPy has been upgraded from 1.9.x to 1.10.1 ([Release notes 1.10](https://docs.scipy.org/doc/scipy/release.1.10.0.html)). [#35082](https://github.com/sagemath/sage/pull/35082)
 
-polymake has been upgraded to 4.9. [#35085](https://github.com/sagemath/sage/pull/35085)
+polymake has been upgraded to 4.9 ([Release notes 4.8](https://polymake.org/doku.php/news/release_4_8), [4.9](https://polymake.org/doku.php/news/release_4_9)). [#35085](https://github.com/sagemath/sage/pull/35085)
 
 msolve has been upgraded to 0.4.9. [#35159](https://github.com/sagemath/sage/pull/35159)
 
