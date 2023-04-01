@@ -48,7 +48,7 @@ For a list of all packages and their versions, see
 ## Availability of Sage 10.0 and installation help
 
 The first beta of the Sage 10.0 development cycle, 10.0.beta0, was released on 2023-02-12. 
-The current beta is 10.0.beta6, released on 2023-03-26.
+The current beta is 10.0.beta7, released on 2023-04-01.
 
 ### Sources
 
