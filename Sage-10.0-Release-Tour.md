@@ -29,6 +29,56 @@ To have CVXPY use a specific solver backend, you can use the following keywords:
 When `cylp` is installed, the `MixedIntegerLinearProgram` backend `"CVXPY/CBC"` becomes the default, replacing `"GLPK"` (unless Gurobi or CPLEX are available via the optional packages `sage_numerical_backends_gurobi`, `sage_numerical_backends_cplex`, which take precedence).
 This is a replacement for the similar functionality of the CBC backend provided by the optional package `sage_numerical_backend_coin`, which is going to be removed soon.
 
+## Combinatorics
+
+### A bijectionist's toolkit
+
+This toolbox allows to list all possible bijections $S: A\to B$ between two finite sets $A$ and $B$ of the same cardinality under various constraints, or all possible 'statistics', i.e., functions $s: A\to Z$ to some other set $Z$ which are equidistributed with a given statistic $\tau: B\to Z$.  For example, suppose we are looking for a bijection between Dyck paths and binary trees that sends concatenation of paths to attaching the second binary tree as a right child of the rightmost node of the first binary tree.  Then we could proceed as follows:
+```
+    sage: N = 4
+    sage: A = [dyck_word for n in range(1, N) for dyck_word in DyckWords(n)]
+    sage: B = [binary_tree for n in range(1, N) for binary_tree in BinaryTrees(n)]
+    sage: concat_path = lambda D1, D2: DyckWord(list(D1) + list(D2))
+    sage: concat_tree = lambda B1, B2: concat_path(B1.to_dyck_word(),
+    ....:                                          B2.to_dyck_word()).to_binary_tree()
+    sage: bij = Bijectionist(A, B)
+    sage: bij.set_intertwining_relations((2, concat_path, concat_tree))
+    sage: for D in sorted(bij.minimal_subdistributions_iterator(), key=lambda x: (len(x[0][0]), x)):
+    ....:     ascii_art(D)
+    ( [ /\ ], [ o ] )
+    (           [ o   ] )
+    (           [  \  ] )
+    ( [ /\/\ ], [   o ] )
+    (           [   o ] )
+    ( [  /\  ]  [  /  ] )
+    ( [ /  \ ], [ o   ] )
+    (             [ o     ] )
+    (             [  \    ] )
+    (             [   o   ] )
+    (             [    \  ] )
+    ( [ /\/\/\ ], [     o ] )
+    (             [ o   ] )
+    (             [  \  ] )
+    (             [   o ] )
+    ( [    /\  ]  [  /  ] )
+    ( [ /\/  \ ], [ o   ] )
+    (             [   o   ] )
+    ( [  /\    ]  [  / \  ] )
+    ( [ /  \/\ ], [ o   o ] )
+    (                     [   o,     o ] )
+    (                     [  /      /  ] )
+    ( [           /\   ]  [ o      o   ] )
+    ( [  /\/\    /  \  ]  [  \    /    ] )
+    ( [ /    \, /    \ ], [   o  o     ] )
+```
+This package is particularly useful as a partner of FindStat:
+```
+    sage: findmap(list(bij.minimal_subdistributions_iterator()))
+    0: Mp00034 (quality [100])
+    1: Mp00061oMp00023 (quality [100])
+    2: Mp00018oMp00140 (quality [100])
+```
+
 ## Package upgrades
 
 GAP has been upgraded to 4.12.2. [#35093](https://github.com/sagemath/sage/pull/35093)
