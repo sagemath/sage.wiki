@@ -6,7 +6,7 @@ Current development cycle (2023)
 
 Now the camera is positioned such that the line from the camera to the center of the bounding sphere of the 3D graphics objects makes an angle of 60 degrees with x-axis and an angle of 30 degrees with z-axis and the field of view of the camera looking at the center has an angle of 45 degrees. Thus 3D graphics does not get out of the bounding box while you rotate it, anymore! [#34822](https://github.com/sagemath/sage/issues/34822) 
 
-For example, try to rotate this
+For an example, try to rotate this
 ```py
 var('x,y,z')
 implicit_plot3d((sqrt(x*x+y*y)-3)^2 + z*z - 1, (x,-4,4), (y,-4,4), (z,-1,1))
