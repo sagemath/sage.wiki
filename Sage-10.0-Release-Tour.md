@@ -119,9 +119,14 @@ Many more packages have been changed from ordinary packages to implicit namespac
 [#35105](https://github.com/sagemath/sage/pull/35105)
 [#35106](https://github.com/sagemath/sage/pull/35106)
 [#35107](https://github.com/sagemath/sage/pull/35107)
+[#35119](https://github.com/sagemath/sage/pull/35119)
 [#35322](https://github.com/sagemath/sage/pull/35322)
 [#35366](https://github.com/sagemath/sage/pull/35366)
 [#35372](https://github.com/sagemath/sage/pull/35372)
+
+The functions `is_Algebra`, `is_CommutativeAlgebra`, `is_FiniteField`, as well as `is_Polynomial`, `is_MPolynomial`, `is_NumberFieldElement` have been deprecated; new abstract base classes are available for equivalent `isinstance` tests. [#35076](https://github.com/sagemath/sage/pull/35076) [#35100](https://github.com/sagemath/sage/pull/35100) [#35253](https://github.com/sagemath/sage/pull/35253) [#35240](https://github.com/sagemath/sage/pull/35240)
+
+Several new [`Feature`s](https://sagemath-tobias.netlify.app/reference/misc/sage/features.html) have been defined: Some indicate the presence of some standard packages in the Sage distribution, which may be missing in modularized deployments. Others [indicate the presence of portions of the Sage library](https://sagemath-tobias.netlify.app/reference/misc/sage/features/sagemath.html).  They can be used for [conditionalizing doctests via `# optional` directives](https://sagemath-tobias.netlify.app/developer/packaging_sage_library.html#preparing-doctests). [#35136](https://github.com/sagemath/sage/pull/35136) [#35237](https://github.com/sagemath/sage/pull/35237) [#35266](https://github.com/sagemath/sage/pull/35266) [#35267](https://github.com/sagemath/sage/pull/35267) [#35314](https://github.com/sagemath/sage/pull/35314)
 
 ## Availability of Sage 10.0 and installation help
 
