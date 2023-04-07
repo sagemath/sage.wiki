@@ -6,7 +6,7 @@ The built [HTML documentation of the current development version](https://sagema
 
 Here are short cuts to: [Reference Manual](https://sagemath-tobias.netlify.app/reference/index.html) &nbsp;&bull;&nbsp; [Developer's Guide](https://sagemath-tobias.netlify.app/developer/index.html) &nbsp;&bull;&nbsp; [Installation Guide](https://sagemath-tobias.netlify.app/installation/index.html)
 
-Code blocks in the HTML documentation now have a copy button in the top right corner, thanks to [executablebooks/sphinx-copybutton](https://github.com/executablebooks/sphinx-copybutton). It is configured so that it strips away prompts, comments, and output from doctests, making it more convenient to try out an example.
+Code blocks in the HTML documentation now have a copy button in the top right corner, thanks to [executablebooks/sphinx-copybutton](https://github.com/executablebooks/sphinx-copybutton). It is configured so that it strips away prompts, comments, and output from doctests, making it more convenient to try out an example. [#35304](https://github.com/sagemath/sage/pull/35304)
 
 ## Graphics
 
@@ -103,10 +103,25 @@ For a list of all packages and their versions, see
 * https://repology.org/projects/?inrepo=sagemath_develop
 
 
-## New developer tools, modularization
+## New developer tools, modularization, deprecations
 
-Linter rules now enforce that library code does not use 
+A linter rule (`sage --tox -e relint`) now enforces that Sage library code [should not use imports from `sage.PAC.KAGE.all` modules](https://sagemath-tobias.netlify.app/developer/packaging_sage_library.html#module-level-runtime-dependencies) when `sage.PAC.KAGE` is an [implicit namespace package](https://sagemath-tobias.netlify.app/developer/packaging_sage_library.html#ordinary-packages-vs-implicit-namespace-packages).
 
+A new tool for developers is available that assists with updating imports in the source code: `sage --fiximports` edits Python sources in a single file, directory, or in the whole source tree, replacing `sage.PAC.KAGE.all` imports by imports from the specific source module. [#34945](https://github.com/sagemath/sage/issues/34945)
+
+Many more packages have been changed from ordinary packages to implicit namespace packages, and the corresponding imports from `.all` modules have been replaced accordingly. 
+[#35110](https://github.com/sagemath/sage/pull/35110)
+[#35012](https://github.com/sagemath/sage/pull/35012)
+[#35033](https://github.com/sagemath/sage/pull/35033)
+[#35090](https://github.com/sagemath/sage/pull/35090)
+[#35098](https://github.com/sagemath/sage/pull/35098)
+[#35099](https://github.com/sagemath/sage/pull/35099)
+[#35105](https://github.com/sagemath/sage/pull/35105)
+[#35106](https://github.com/sagemath/sage/pull/35106)
+[#35107](https://github.com/sagemath/sage/pull/35107)
+[#35322](https://github.com/sagemath/sage/pull/35322)
+[#35366](https://github.com/sagemath/sage/pull/35366)
+[#35372](https://github.com/sagemath/sage/pull/35372)
 
 ## Availability of Sage 10.0 and installation help
 
