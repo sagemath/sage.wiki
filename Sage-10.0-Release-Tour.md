@@ -105,7 +105,9 @@ For a list of all packages and their versions, see
 
 ## New developer tools, modularization, deprecations
 
-A linter rule (`sage --tox -e relint`) now enforces that Sage library code [should not use imports from `sage.PAC.KAGE.all` modules](https://sagemath-tobias.netlify.app/developer/packaging_sage_library.html#module-level-runtime-dependencies) when `sage.PAC.KAGE` is an [implicit namespace package](https://sagemath-tobias.netlify.app/developer/packaging_sage_library.html#ordinary-packages-vs-implicit-namespace-packages).
+The new command `sage --tox -e cython-lint -- FILES...` checks Cython source files for common mistakes and style violations. [#35385](https://github.com/sagemath/sage/pull/35385)
+
+A linter rule (`sage --tox -e relint -- FILES...`) now enforces that Sage library code [should not use imports from `sage.PAC.KAGE.all` modules](https://sagemath-tobias.netlify.app/developer/packaging_sage_library.html#module-level-runtime-dependencies) when `sage.PAC.KAGE` is an [implicit namespace package](https://sagemath-tobias.netlify.app/developer/packaging_sage_library.html#ordinary-packages-vs-implicit-namespace-packages).
 
 A new tool for developers is available that assists with updating imports in the source code: `sage --fiximports` edits Python sources in a single file, directory, or in the whole source tree, replacing `sage.PAC.KAGE.all` imports by imports from the specific source module. [#34945](https://github.com/sagemath/sage/issues/34945)
 
@@ -128,7 +130,7 @@ The functions `is_Algebra`, `is_CommutativeAlgebra`, `is_FiniteField`, as well a
 
 Several new [`Feature`s](https://sagemath-tobias.netlify.app/reference/misc/sage/features.html) have been defined: Some indicate the presence of some standard packages in the Sage distribution, which may be missing in modularized deployments. Others [indicate the presence of portions of the Sage library](https://sagemath-tobias.netlify.app/reference/misc/sage/features/sagemath.html).  They can be used for [conditionalizing doctests via `# optional` directives](https://sagemath-tobias.netlify.app/developer/packaging_sage_library.html#preparing-doctests). [#35136](https://github.com/sagemath/sage/pull/35136) [#35237](https://github.com/sagemath/sage/pull/35237) [#35266](https://github.com/sagemath/sage/pull/35266) [#35267](https://github.com/sagemath/sage/pull/35267) [#35314](https://github.com/sagemath/sage/pull/35314)
 
-Sage 10.0 continues to support Python versions 3.8–3.11. Developers who need newer features for typing annotations can now [use the backport package ``typing_extensions``](https://sagemath-tobias.netlify.app/developer/coding_in_python.html#python-language-standard) in the Sage library. [#35203](https://github.com/sagemath/sage/pull/35203).
+Sage 10.0 continues to support Python versions 3.8–3.11. Developers who need newer features for typing annotations can now [use the backport package ``typing_extensions``](https://sagemath-tobias.netlify.app/developer/coding_in_python.html#python-language-standard) in the Sage library. [#35203](https://github.com/sagemath/sage/pull/35203)
 
 ## Availability of Sage 10.0 and installation help
 
