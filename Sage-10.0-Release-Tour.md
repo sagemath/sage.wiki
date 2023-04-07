@@ -1,5 +1,13 @@
 Current development cycle (2023)
 
+## Documentation
+
+The built [HTML documentation of the current development version](https://sagemath-tobias.netlify.app/) is now available with a stable URL.
+
+Here are short cuts to: [Reference Manual](https://sagemath-tobias.netlify.app/reference/index.html) &nbsp;&bull;&nbsp; [Developer's Guide](https://sagemath-tobias.netlify.app/developer/index.html) &nbsp;&bull;&nbsp; [Installation Guide](https://sagemath-tobias.netlify.app/installation/index.html)
+
+Code blocks in the HTML documentation now have a copy button in the top right corner, thanks to [executablebooks/sphinx-copybutton](https://github.com/executablebooks/sphinx-copybutton). It is configured so that it strips away prompts, comments, and output from doctests, making it more convenient to try out an example.
+
 ## Graphics
 
 ### Camera positioning for 3D graphics
@@ -93,6 +101,11 @@ Normaliz has been upgraded to 3.10.0. [#35140](https://github.com/sagemath/sage/
 
 For a list of all packages and their versions, see
 * https://repology.org/projects/?inrepo=sagemath_develop
+
+
+## New developer tools, modularization
+
+Linter rules now enforce that library code does not use 
 
 
 ## Availability of Sage 10.0 and installation help
