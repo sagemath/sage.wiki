@@ -128,6 +128,8 @@ The functions `is_Algebra`, `is_CommutativeAlgebra`, `is_FiniteField`, as well a
 
 Several new [`Feature`s](https://sagemath-tobias.netlify.app/reference/misc/sage/features.html) have been defined: Some indicate the presence of some standard packages in the Sage distribution, which may be missing in modularized deployments. Others [indicate the presence of portions of the Sage library](https://sagemath-tobias.netlify.app/reference/misc/sage/features/sagemath.html).  They can be used for [conditionalizing doctests via `# optional` directives](https://sagemath-tobias.netlify.app/developer/packaging_sage_library.html#preparing-doctests). [#35136](https://github.com/sagemath/sage/pull/35136) [#35237](https://github.com/sagemath/sage/pull/35237) [#35266](https://github.com/sagemath/sage/pull/35266) [#35267](https://github.com/sagemath/sage/pull/35267) [#35314](https://github.com/sagemath/sage/pull/35314)
 
+Sage 10.0 continues to support Python versions 3.8–3.11. Developers who need newer features for typing annotations can now [use the backport package ``typing_extensions``](https://sagemath-tobias.netlify.app/developer/coding_in_python.html#python-language-standard) in the Sage library. [#35203](https://github.com/sagemath/sage/pull/35203).
+
 ## Availability of Sage 10.0 and installation help
 
 The first beta of the Sage 10.0 development cycle, 10.0.beta0, was released on 2023-02-12. 
