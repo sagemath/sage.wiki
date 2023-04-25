@@ -99,7 +99,7 @@ sage: [AlternatingSignMatrices(n).cardinality() for n in range(1,8)]
 
 ### Specht modules for diagrams
 
-One construction of irreducble representations for the symmetric group $S_n$ is given by Specht, where for a partition $\lambda$, the irreducible representation $V(\lambda)$ is given in terms of row symmetrizers and column asymmetrizers. This was then generalized for arbitrary diagrams. This provides an implementation of these modules, as well as being able to compute, e.g., their Frobenius character. #35036](https://github.com/sagemath/sage/pull/35036)
+One construction of irreducble representations for the symmetric group $S_n$ is given by Specht, where for a partition $\lambda$, the irreducible representation $V(\lambda)$ is given in terms of row symmetrizers and column asymmetrizers. This was then generalized for arbitrary diagrams. This provides an implementation of these modules, as well as being able to compute, e.g., their Frobenius character. [#35036](https://github.com/sagemath/sage/pull/35036)
 ```
 sage: S = Partition([3,2,1]).specht_module(QQ)
 sage: S.frobenius_image()
