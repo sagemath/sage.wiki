@@ -87,6 +87,52 @@ This package is particularly useful as a partner of FindStat:
     2: Mp00018oMp00140 (quality [100])
 ```
 
+### Plane partition symmetry classes
+
+There are a number of symmetries that can be imposed on plane partitions. Sage can now handle various combinations of the most common symmetries. (#35037)
+```
+sage: [PlanePartitions([2*n,2*n,2*n], symmetry='TSSCPP').cardinality() for n in range(1,8)]
+[1, 2, 7, 42, 429, 7436, 218348]
+sage: [AlternatingSignMatrices(n).cardinality() for n in range(1,8)]
+[1, 2, 7, 42, 429, 7436, 218348]
+```
+
+### Specht modules for diagrams
+
+One construction of irreducble representations for the symmetric group $S_n$ is given by Specht, where for a partition $\lambda$, the irreducible representation $V(\lambda)$ is given in terms of row symmetrizers and column asymmetrizers. This was then generalized for arbitrary diagrams. This provides an implementation of these modules, as well as being able to compute, e.g., their Frobenius character. (#35036)
+```
+sage: S = Partition([3,2,1]).specht_module(QQ)
+sage: S.frobenius_image()
+1/45*p[1, 1, 1, 1, 1, 1] - 1/9*p[3, 1, 1, 1] - 1/9*p[3, 3] + 1/5*p[5, 1]
+sage: s = SymmetricFunctions(QQ).s()
+sage: s(S.frobenius_image())
+s[3, 2, 1]
+
+sage: from sage.combinat.diagram import Diagram
+sage: D = Diagram([(0,0), (1,1), (2,2), (2,3)])
+sage: SM = D.specht_module(QQ)
+sage: s = SymmetricFunctions(QQ).s()
+sage: s(SM.frobenius_image())
+s[2, 1, 1] + s[2, 2] + 2*s[3, 1] + s[4]
+```
+
+### bug fixes
+
+- Skew tableaux are now hashable (#35138).
+- Key polynomials now are a properly implemented graded ring (#35115).
+
+## Algebra
+
+### New algebras
+
+- $q$-commuting Laurent polynomials are defined analogously to the $q$-commuting polynomials and play an important role is quantum cluster algebras (#35054).
+- The integer valued polynomials are the set of polynomials $p$ such that $p(n) \in \mathbb{Z}$ for all $n \in \mathbb{Z}$ (#34988).
+
+### Improvements
+
+- Lazy series will update their approximate order as appropriate when getting coefficients (#35265).
+- The Weyl character ring (and corresponding fusion ring) know they are commutative with faster multiplication for `style='coroots'` (#35186).
+
 ## Package upgrades
 
 GAP has been upgraded to 4.12.2. [#35093](https://github.com/sagemath/sage/pull/35093)
