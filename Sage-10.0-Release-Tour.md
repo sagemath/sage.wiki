@@ -89,7 +89,7 @@ This package is particularly useful as a partner of FindStat:
 
 ### Plane partition symmetry classes
 
-There are a number of symmetries that can be imposed on plane partitions. Sage can now handle various combinations of the most common symmetries. (#35037)
+There are a number of symmetries that can be imposed on plane partitions. Sage can now handle various combinations of the most common symmetries. [#35037](https://github.com/sagemath/sage/pull/35037)
 ```
 sage: [PlanePartitions([2*n,2*n,2*n], symmetry='TSSCPP').cardinality() for n in range(1,8)]
 [1, 2, 7, 42, 429, 7436, 218348]
@@ -99,7 +99,7 @@ sage: [AlternatingSignMatrices(n).cardinality() for n in range(1,8)]
 
 ### Specht modules for diagrams
 
-One construction of irreducble representations for the symmetric group $S_n$ is given by Specht, where for a partition $\lambda$, the irreducible representation $V(\lambda)$ is given in terms of row symmetrizers and column asymmetrizers. This was then generalized for arbitrary diagrams. This provides an implementation of these modules, as well as being able to compute, e.g., their Frobenius character. (#35036)
+One construction of irreducble representations for the symmetric group $S_n$ is given by Specht, where for a partition $\lambda$, the irreducible representation $V(\lambda)$ is given in terms of row symmetrizers and column asymmetrizers. This was then generalized for arbitrary diagrams. This provides an implementation of these modules, as well as being able to compute, e.g., their Frobenius character. #35036](https://github.com/sagemath/sage/pull/35036)
 ```
 sage: S = Partition([3,2,1]).specht_module(QQ)
 sage: S.frobenius_image()
@@ -118,20 +118,20 @@ s[2, 1, 1] + s[2, 2] + 2*s[3, 1] + s[4]
 
 ### bug fixes
 
-- Skew tableaux are now hashable (#35138).
-- Key polynomials now are a properly implemented graded ring (#35115).
+- Skew tableaux are now hashable. [#35138](https://github.com/sagemath/sage/pull/35138)
+- Key polynomials now are a properly implemented graded ring. [#35115](https://github.com/sagemath/sage/pull/35115)
 
 ## Algebra
 
 ### New algebras
 
-- $q$-commuting Laurent polynomials are defined analogously to the $q$-commuting polynomials and play an important role is quantum cluster algebras (#35054).
-- The integer valued polynomials are the set of polynomials $p$ such that $p(n) \in \mathbb{Z}$ for all $n \in \mathbb{Z}$ (#34988).
+- $q$-commuting Laurent polynomials are defined analogously to the $q$-commuting polynomials and play an important role is quantum cluster algebras. [#35054](https://github.com/sagemath/sage/pull/35054)
+- The integer valued polynomials are the set of polynomials $p$ such that $p(n) \in \mathbb{Z}$ for all $n \in \mathbb{Z}$. [#34988](https://github.com/sagemath/sage/pull/34988)
 
 ### Improvements
 
-- Lazy series will update their approximate order as appropriate when getting coefficients (#35265).
-- The Weyl character ring (and corresponding fusion ring) know they are commutative with faster multiplication for `style='coroots'` (#35186).
+- Lazy series will update their approximate order as appropriate when getting coefficients. [#35265](https://github.com/sagemath/sage/pull/35265)
+- The Weyl character ring (and corresponding fusion ring) know they are commutative with faster multiplication for `style='coroots'`. [#35186](https://github.com/sagemath/sage/pull/35186)
 
 ## Package upgrades
 
