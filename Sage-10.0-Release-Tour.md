@@ -42,7 +42,7 @@ This is a replacement for the similar functionality of the CBC backend provided 
 ### A bijectionist's toolkit
 
 This toolbox allows to list all possible bijections $S: A\to B$ between two finite sets $A$ and $B$ of the same cardinality under various constraints, or all possible 'statistics', i.e., functions $s: A\to Z$ to some other set $Z$ which are equidistributed with a given statistic $\tau: B\to Z$.  For example, suppose we are looking for a bijection between Dyck paths and binary trees that sends concatenation of paths to attaching the second binary tree as a right child of the rightmost node of the first binary tree.  Then we could proceed as follows:
-```
+```sage
     sage: N = 4
     sage: A = [dyck_word for n in range(1, N) for dyck_word in DyckWords(n)]
     sage: B = [binary_tree for n in range(1, N) for binary_tree in BinaryTrees(n)]
@@ -100,7 +100,7 @@ sage: [AlternatingSignMatrices(n).cardinality() for n in range(1,8)]
 ### Specht modules for diagrams
 
 One construction of irreducble representations for the symmetric group $S_n$ is given by Specht, where for a partition $\lambda$, the irreducible representation $V(\lambda)$ is given in terms of row symmetrizers and column asymmetrizers. This was then generalized for arbitrary diagrams. This provides an implementation of these modules, as well as being able to compute, e.g., their Frobenius character. [#35036](https://github.com/sagemath/sage/pull/35036)
-```
+```sage
 sage: S = Partition([3,2,1]).specht_module(QQ)
 sage: S.frobenius_image()
 1/45*p[1, 1, 1, 1, 1, 1] - 1/9*p[3, 1, 1, 1] - 1/9*p[3, 3] + 1/5*p[5, 1]
