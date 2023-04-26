@@ -15,9 +15,9 @@ Code blocks in the HTML documentation now have a copy button in the top right co
 Now the camera is positioned such that the line from the camera to the center of the bounding sphere of the 3D graphics objects makes an angle of 60 degrees with x-axis and an angle of 30 degrees with z-axis and the field of view of the camera looking at the center has an angle of 45 degrees. Thus 3D graphics does not get out of the bounding box while you rotate it, anymore! [#34822](https://github.com/sagemath/sage/issues/34822) 
 
 For an example, try to rotate this
-```sage
-var('x,y,z')
-implicit_plot3d((sqrt(x*x+y*y)-3)^2 + z*z - 1, (x,-4,4), (y,-4,4), (z,-1,1))
+```py
+sage: var('x,y,z')
+sage: implicit_plot3d((sqrt(x*x+y*y)-3)^2 + z*z - 1, (x,-4,4), (y,-4,4), (z,-1,1))
 ```
 
 ## Linear programming and extensions
@@ -42,49 +42,49 @@ This is a replacement for the similar functionality of the CBC backend provided 
 ### A bijectionist's toolkit
 
 This toolbox allows to list all possible bijections $S: A\to B$ between two finite sets $A$ and $B$ of the same cardinality under various constraints, or all possible 'statistics', i.e., functions $s: A\to Z$ to some other set $Z$ which are equidistributed with a given statistic $\tau: B\to Z$.  For example, suppose we are looking for a bijection between Dyck paths and binary trees that sends concatenation of paths to attaching the second binary tree as a right child of the rightmost node of the first binary tree.  Then we could proceed as follows:
-```sage
-    sage: N = 4
-    sage: A = [dyck_word for n in range(1, N) for dyck_word in DyckWords(n)]
-    sage: B = [binary_tree for n in range(1, N) for binary_tree in BinaryTrees(n)]
-    sage: concat_path = lambda D1, D2: DyckWord(list(D1) + list(D2))
-    sage: concat_tree = lambda B1, B2: concat_path(B1.to_dyck_word(),
-    ....:                                          B2.to_dyck_word()).to_binary_tree()
-    sage: bij = Bijectionist(A, B)
-    sage: bij.set_intertwining_relations((2, concat_path, concat_tree))
-    sage: for D in sorted(bij.minimal_subdistributions_iterator(), key=lambda x: (len(x[0][0]), x)):
-    ....:     ascii_art(D)
-    ( [ /\ ], [ o ] )
-    (           [ o   ] )
-    (           [  \  ] )
-    ( [ /\/\ ], [   o ] )
-    (           [   o ] )
-    ( [  /\  ]  [  /  ] )
-    ( [ /  \ ], [ o   ] )
-    (             [ o     ] )
-    (             [  \    ] )
-    (             [   o   ] )
-    (             [    \  ] )
-    ( [ /\/\/\ ], [     o ] )
-    (             [ o   ] )
-    (             [  \  ] )
-    (             [   o ] )
-    ( [    /\  ]  [  /  ] )
-    ( [ /\/  \ ], [ o   ] )
-    (             [   o   ] )
-    ( [  /\    ]  [  / \  ] )
-    ( [ /  \/\ ], [ o   o ] )
-    (                     [   o,     o ] )
-    (                     [  /      /  ] )
-    ( [           /\   ]  [ o      o   ] )
-    ( [  /\/\    /  \  ]  [  \    /    ] )
-    ( [ /    \, /    \ ], [   o  o     ] )
+```py
+sage: N = 4
+sage: A = [dyck_word for n in range(1, N) for dyck_word in DyckWords(n)]
+sage: B = [binary_tree for n in range(1, N) for binary_tree in BinaryTrees(n)]
+sage: concat_path = lambda D1, D2: DyckWord(list(D1) + list(D2))
+sage: concat_tree = lambda B1, B2: concat_path(B1.to_dyck_word(),
+....:                                          B2.to_dyck_word()).to_binary_tree()
+sage: bij = Bijectionist(A, B)
+sage: bij.set_intertwining_relations((2, concat_path, concat_tree))
+sage: for D in sorted(bij.minimal_subdistributions_iterator(), key=lambda x: (len(x[0][0]), x)):
+....:     ascii_art(D)
+( [ /\ ], [ o ] )
+(           [ o   ] )
+(           [  \  ] )
+( [ /\/\ ], [   o ] )
+(           [   o ] )
+( [  /\  ]  [  /  ] )
+( [ /  \ ], [ o   ] )
+(             [ o     ] )
+(             [  \    ] )
+(             [   o   ] )
+(             [    \  ] )
+( [ /\/\/\ ], [     o ] )
+(             [ o   ] )
+(             [  \  ] )
+(             [   o ] )
+( [    /\  ]  [  /  ] )
+( [ /\/  \ ], [ o   ] )
+(             [   o   ] )
+( [  /\    ]  [  / \  ] )
+( [ /  \/\ ], [ o   o ] )
+(                     [   o,     o ] )
+(                     [  /      /  ] )
+( [           /\   ]  [ o      o   ] )
+( [  /\/\    /  \  ]  [  \    /    ] )
+( [ /    \, /    \ ], [   o  o     ] )   
 ```
 This package is particularly useful as a partner of FindStat:
-```
-    sage: findmap(list(bij.minimal_subdistributions_iterator()))
-    0: Mp00034 (quality [100])
-    1: Mp00061oMp00023 (quality [100])
-    2: Mp00018oMp00140 (quality [100])
+```py
+sage: findmap(list(bij.minimal_subdistributions_iterator()))
+0: Mp00034 (quality [100])
+1: Mp00061oMp00023 (quality [100])
+2: Mp00018oMp00140 (quality [100])
 ```
 
 ### Plane partition symmetry classes
@@ -100,7 +100,7 @@ sage: [AlternatingSignMatrices(n).cardinality() for n in range(1,8)]
 ### Specht modules for diagrams
 
 One construction of irreducble representations for the symmetric group $S_n$ is given by Specht, where for a partition $\lambda$, the irreducible representation $V(\lambda)$ is given in terms of row symmetrizers and column asymmetrizers. This was then generalized for arbitrary diagrams. This provides an implementation of these modules, as well as being able to compute, e.g., their Frobenius character. [#35036](https://github.com/sagemath/sage/pull/35036)
-```sage
+```py
 sage: S = Partition([3,2,1]).specht_module(QQ)
 sage: S.frobenius_image()
 1/45*p[1, 1, 1, 1, 1, 1] - 1/9*p[3, 1, 1, 1] - 1/9*p[3, 3] + 1/5*p[5, 1]
