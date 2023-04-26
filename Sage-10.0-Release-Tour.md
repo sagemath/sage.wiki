@@ -90,7 +90,7 @@ This package is particularly useful as a partner of FindStat:
 ### Plane partition symmetry classes
 
 There are a number of symmetries that can be imposed on plane partitions. Sage can now handle various combinations of the most common symmetries. [#35037](https://github.com/sagemath/sage/pull/35037)
-```
+```py
 sage: [PlanePartitions([2*n,2*n,2*n], symmetry='TSSCPP').cardinality() for n in range(1,8)]
 [1, 2, 7, 42, 429, 7436, 218348]
 sage: [AlternatingSignMatrices(n).cardinality() for n in range(1,8)]
