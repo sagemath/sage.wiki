@@ -6,7 +6,7 @@ Useful and current information for Sage development activities. Feel the pulse!
 
 ## [Issues](https://github.com/sagemath/sage/issues)
 
-- [Blockers & Criticals](https://github.com/sagemath/sage/issues?q=is:issue+is:open++label:"p:+blocker+/+1","p:+critical+/+2") <!-- is:issue is:open label:"p: blocker / 1" -->
+- [Blockers and criticals](https://github.com/sagemath/sage/issues?q=is:issue+is:open++label:"p:+blocker+/+1","p:+critical+/+2") <!-- is:issue is:open label:"p: blocker / 1" -->
 - [**Bug reports**](https://github.com/sagemath/sage/issues?q=is:issue+is:open+label:"t:+bug") :two_hearts: <!-- is:issue is:open label:"t: bug" -->
 - [Other issues (in the order of recent update)](https://github.com/sagemath/sage/issues?q=is:issue+is:open+-label:"t:+bug"+sort:updated-desc) <!-- is:issue is:open -label:"t: bug" sort:updated-desc -->
 - [**Issues converted from my trac tickets that need work**](https://github.com/sagemath/sage/issues?q=is:issue+is:open+label:"s:+needs+work"+author:@me) :two_hearts: <!-- is:issue is:open label:"s: needs work" author:@me  -->
@@ -16,7 +16,7 @@ Useful and current information for Sage development activities. Feel the pulse!
 
 ## [Pull Requests](https://github.com/sagemath/sage/pulls)
 
-- [Blockers & Criticals](https://github.com/sagemath/sage/pulls?q=is:pr+is:open+label:"p:+blocker+/+1","p:+critical+/+2") <!-- is:pr is:open label:"p: blocker / 1" -->
+- [Blockers and criticals](https://github.com/sagemath/sage/pulls?q=is:pr+is:open+label:"p:+blocker+/+1","p:+critical+/+2") <!-- is:pr is:open label:"p: blocker / 1" -->
 - [**PRs that need review**](https://github.com/sagemath/sage/pulls?q=is:pr+is:open+label:"s:+needs+review"+sort:created-desc) :two_hearts:  <!-- is:pr is:open label:"s: needs review" sort:created-desc -->
 - [PRs with positive review (in the order of recent update)](https://github.com/sagemath/sage/pulls?q=is:pr+is:open+label:"s:+positive+review"+sort:updated-desc) <!-- is:pr is:open label:"s: positive review" sort:updated-desc -->
 - [Closed PRs merged (after positive review)](https://github.com/sagemath/sage/pulls?q=is:pr+is:closed+is:merged) <!-- is:pr is:closed is:merged -->
