@@ -116,7 +116,7 @@ sage: s(SM.frobenius_image())
 s[2, 1, 1] + s[2, 2] + 2*s[3, 1] + s[4]
 ```
 
-### bug fixes
+### Bug fixes
 
 - Skew tableaux are now hashable. [#35138](https://github.com/sagemath/sage/pull/35138)
 - Key polynomials now are a properly implemented graded ring. [#35115](https://github.com/sagemath/sage/pull/35115)
