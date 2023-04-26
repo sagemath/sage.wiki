@@ -29,7 +29,7 @@ For custom search, see [Searching issues and pull requests](https://docs.github.
 
 ## [Documentation](https://sagemath-tobias.netlify.app/)
 
-- [Reference Manual](https://sagemath-tobias.netlify.app/reference/index.html) &nbsp;&bull;&nbsp; [Developer's Guide](https://sagemath-tobias.netlify.app/developer/index.html) &nbsp;&bull;&nbsp; [Installation Guide](https://sagemath-tobias.netlify.app/installation/index.html)
+- [Reference Manual](https://sagemath-tobias.netlify.app/reference/index.html) &nbsp;&bull;&nbsp; [Developer Guide](https://sagemath-tobias.netlify.app/developer/index.html) &nbsp;&bull;&nbsp; [Installation Guide](https://sagemath-tobias.netlify.app/installation/index.html)
 
 ## Release Tours
 
