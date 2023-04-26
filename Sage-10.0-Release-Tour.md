@@ -4,7 +4,7 @@ Release candidate (2023)
 
 The built [HTML documentation of the current development version](https://sagemath-tobias.netlify.app/) is now available with a stable URL.
 
-Here are shortcuts to: [Reference Manual](https://sagemath-tobias.netlify.app/reference/index.html) &nbsp;&bull;&nbsp; [Developer's Guide](https://sagemath-tobias.netlify.app/developer/index.html) &nbsp;&bull;&nbsp; [Installation Guide](https://sagemath-tobias.netlify.app/installation/index.html), which are embedded permanently in the [wiki home](https://github.com/sagemath/sage/wiki#documentation).
+Here are shortcuts to: [Reference Manual](https://sagemath-tobias.netlify.app/reference/index.html) &nbsp;&bull;&nbsp; [Developer Guide](https://sagemath-tobias.netlify.app/developer/index.html) &nbsp;&bull;&nbsp; [Installation Guide](https://sagemath-tobias.netlify.app/installation/index.html), which are embedded permanently in the [wiki home](https://github.com/sagemath/sage/wiki#documentation).
 
 Code blocks in the HTML documentation now have a copy button in the top right corner, thanks to [executablebooks/sphinx-copybutton](https://github.com/executablebooks/sphinx-copybutton). It is configured so that it strips away prompts, comments, and output from doctests, making it more convenient to try out an example. [#35304](https://github.com/sagemath/sage/pull/35304)
 
@@ -15,7 +15,7 @@ Code blocks in the HTML documentation now have a copy button in the top right co
 Now the camera is positioned such that the line from the camera to the center of the bounding sphere of the 3D graphics objects makes an angle of 60 degrees with x-axis and an angle of 30 degrees with z-axis and the field of view of the camera looking at the center has an angle of 45 degrees. Thus 3D graphics does not get out of the bounding box while you rotate it, anymore! [#34822](https://github.com/sagemath/sage/issues/34822) 
 
 For an example, try to rotate this
-```py
+```sage
 var('x,y,z')
 implicit_plot3d((sqrt(x*x+y*y)-3)^2 + z*z - 1, (x,-4,4), (y,-4,4), (z,-1,1))
 ```
