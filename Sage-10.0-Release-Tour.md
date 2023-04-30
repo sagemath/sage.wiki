@@ -181,7 +181,7 @@ Sage 10.0 continues to support Python versions 3.8–3.11. Developers who need n
 ## Availability of Sage 10.0 and installation help
 
 The first beta of the Sage 10.0 development cycle, 10.0.beta0, was released on 2023-02-12. 
-The current development version is 10.0.rc0, released on 2023-04-23.
+The current development version is 10.0.rc1, released on 2023-04-29.
 
 ### Sources
 
