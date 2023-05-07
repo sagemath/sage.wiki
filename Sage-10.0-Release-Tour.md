@@ -181,7 +181,7 @@ Sage 10.0 continues to support Python versions 3.8–3.11. Developers who need n
 ## Availability of Sage 10.0 and installation help
 
 The first beta of the Sage 10.0 development cycle, 10.0.beta0, was released on 2023-02-12. 
-The current development version is 10.0.rc1, released on 2023-04-29.
+The current development version is 10.0.rc2, released on 2023-05-07.
 
 ### Sources
 
@@ -215,9 +215,8 @@ Because of unresolved problems with standard packages GIAC ([#34269](https://git
 
 ### Known problems and workarounds
 
-- Build on archlinux fails. This is fixed by [#35524](https://github.com/sagemath/sage/pull/35524) (needs review).
 - On fedora-38-minimal, archlinux-minimal, opensuse-tumbleweed-minimal, building openblas fails (when not provided by the system). That's [#34899](https://github.com/sagemath/sage/issues/34899) (no solution yet).
-- GCC 13 platforms (e.g., fedora-38), the optional package 4ti2 fails to build. Fixed by [#35570](https://github.com/sagemath/sage/pull/35570).
+- On GCC 13 platforms (e.g., fedora-38), the optional package 4ti2 fails to build. Fixed by [#35570](https://github.com/sagemath/sage/pull/35570).
 
 
 ## More details
