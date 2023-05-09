@@ -4,7 +4,7 @@ Useful and current information for Sage development activities. Feel the pulse!
 
 [Provisional workflow on GitHub](https://github.com/sagemath/trac-to-github/blob/master/docs/Migration-Trac-to-Github.md)
 
-[Preliminary version of the updated developer guide](https://deploy-preview-35460--sagemath-tobias.netlify.app/developer/index.html) in accordance with the provisional workflow.
+[Preliminary version of the developer guide](https://deploy-preview-35460--sagemath-tobias.netlify.app/developer/index.html) updated in accordance with the provisional workflow.
  
 ## [Issues](https://github.com/sagemath/sage/issues)
 
