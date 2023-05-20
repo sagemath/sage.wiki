@@ -1,10 +1,14 @@
-Release candidate (2023)
+Sage 10.0 was released on May 20, 2023.
+
+Here is an overview of some of the main changes in this version.
 
 ## Documentation
 
 The built [HTML documentation of the current development version](https://sagemath-tobias.netlify.app/) is now available with a stable URL.
 
 Here are shortcuts to: [Reference Manual](https://sagemath-tobias.netlify.app/reference/index.html) &nbsp;&bull;&nbsp; [Developer Guide](https://sagemath-tobias.netlify.app/developer/index.html) &nbsp;&bull;&nbsp; [Installation Guide](https://sagemath-tobias.netlify.app/installation/index.html), which are embedded permanently in the [wiki home](https://github.com/sagemath/sage/wiki#documentation).
+
+The developer guide has been updated with the new workflow on GitHub.
 
 Code blocks in the HTML documentation now have a copy button in the top right corner, thanks to [executablebooks/sphinx-copybutton](https://github.com/executablebooks/sphinx-copybutton). It is configured so that it strips away prompts, comments, and output from doctests, making it more convenient to try out an example. [#35304](https://github.com/sagemath/sage/pull/35304)
 
@@ -146,7 +150,7 @@ msolve has been upgraded to 0.4.9. [#35159](https://github.com/sagemath/sage/pul
 Normaliz has been upgraded to 3.10.0. [#35140](https://github.com/sagemath/sage/pull/35140)
 
 For a list of all packages and their versions, see
-* https://repology.org/projects/?inrepo=sagemath_develop
+* https://repology.org/projects/?inrepo=sagemath_stable
 
 
 ## New developer tools, modularization, deprecations
@@ -180,20 +184,18 @@ Sage 10.0 continues to support Python versions 3.8–3.11. Developers who need n
 
 ## Availability of Sage 10.0 and installation help
 
-The first beta of the Sage 10.0 development cycle, 10.0.beta0, was released on 2023-02-12. 
-The current development version is 10.0.rc2, released on 2023-05-07.
-
 ### Sources
 
-The Sage source code is available in the [Sage GitHub repository](https://github.com/sagemath/sage/tree/develop).
+The Sage 10.0 source code is available in the [Sage GitHub repository](https://github.com/sagemath/sage/tree/develop).
 
 Sage builds successfully on the following platforms:
-* **Linux 64-bit** (x86_64) - according to https://github.com/sagemath/sage/actions/runs/4834936696 (10.0.rc1)
+* **Linux 64-bit** (x86_64)
   * ubuntu-{[trusty](https://launchpad.net/ubuntu/trusty)-toolchain-gcc_9,[xenial](https://launchpad.net/ubuntu/xenial)-toolchain-gcc_9, [bionic](https://launchpad.net/ubuntu/bionic)-gcc_8-python3.8, [focal](https://launchpad.net/ubuntu/focal), [jammy](https://launchpad.net/ubuntu/jammy), [kinetic](https://launchpad.net/ubuntu/kinetic), [lunar](https://launchpad.net/ubuntu/lunar)} 
   * debian-{[buster](https://wiki.debian.org/DebianBuster), [bullseye](https://wiki.debian.org/DebianBullseye), [bookworm](https://wiki.debian.org/DebianBookworm), [sid](https://wiki.debian.org/DebianUnstable)}
   * linuxmint-{[19](https://linuxmint.com/rel_tara_cinnamon.php), [19.3](https://linuxmint.com/rel_tricia_cinnamon.php), [20.1](https://www.linuxmint.com/rel_ulyssa_cinnamon_whatsnew.php), [20.2](https://linuxmint.com/rel_uma_cinnamon.php), [21](https://linuxmint.com/rel_vanessa_cinnamon.php), [21.1](https://www.linuxmint.com/rel_vera_cinnamon_whatsnew.php)}
   * fedora-{[29](https://docs.fedoraproject.org/en-US/fedora/f29/release-notes/), [30](https://docs.fedoraproject.org/en-US/fedora/f30/release-notes/), [31](https://docs.fedoraproject.org/en-US/fedora/f31/release-notes/), [32](https://docs.fedoraproject.org/en-US/fedora/f32/release-notes/), [33](https://docs.fedoraproject.org/en-US/fedora/f33/release-notes/), [34](https://docs.fedoraproject.org/en-US/fedora/f34/release-notes/), [35](https://docs.fedoraproject.org/en-US/fedora/f35/release-notes/), [36](https://docs.fedoraproject.org/en-US/fedora/f36/release-notes/), [37](https://docs.fedoraproject.org/en-US/fedora/f37/release-notes/), [38](https://fedoraproject.org/wiki/Releases/38/ChangeSet)}
   * centos-{7-devtoolset-gcc_11, [stream-8](https://www.centos.org/centos-stream/)-python3.9, [stream-9](https://www.centos.org/centos-stream/)-python3.9}
+  * archlinux
   * gentoo
   * opensuse-{[15.3](https://doc.opensuse.org/release-notes/x86_64/openSUSE/Leap/15.3/), [15.4](https://doc.opensuse.org/release-notes/x86_64/openSUSE/Leap/15.4/), [tumbleweed](https://get.opensuse.org/tumbleweed/)}
   * conda-forge
@@ -215,7 +217,7 @@ Because of unresolved problems with standard packages GIAC ([#34269](https://git
 
 ### Known problems and workarounds
 
-- On fedora-38-minimal, archlinux-minimal, opensuse-tumbleweed-minimal, building openblas fails (when not provided by the system). That's [#34899](https://github.com/sagemath/sage/issues/34899) (no solution yet).
+- On fedora-38-minimal, archlinux-minimal, opensuse-tumbleweed-minimal, building openblas fails (when not provided by the system). Fixed by [#35371](https://github.com/sagemath/sage/pull/35371).
 - On GCC 13 platforms (e.g., fedora-38), the optional package 4ti2 fails to build. Fixed by [#35570](https://github.com/sagemath/sage/pull/35570).
 
 
@@ -223,4 +225,4 @@ Because of unresolved problems with standard packages GIAC ([#34269](https://git
 
 * [GitHub issues/PRs with milestone 10.0](https://github.com/sagemath/sage/milestone/152?closed=1)
 
-* [Diff from 9.8](https://github.com/sagemath/sage/compare/9.8...develop#files_bucket)
+* [Diff from 9.8](https://github.com/sagemath/sage/compare/9.8...10.0#files_bucket)
