@@ -185,7 +185,7 @@ The current development version is 10.0.rc2, released on 2023-05-07.
 
 ### Sources
 
-The Sage source code is available in the [Sage Git repository](https://github.com/sagemath/sage/tree/develop).
+The Sage source code is available in the [Sage GitHub repository](https://github.com/sagemath/sage/tree/develop).
 
 Sage builds successfully on the following platforms:
 * **Linux 64-bit** (x86_64) - according to https://github.com/sagemath/sage/actions/runs/4834936696 (10.0.rc1)
@@ -221,6 +221,6 @@ Because of unresolved problems with standard packages GIAC ([#34269](https://git
 
 ## More details
 
-* [Github issues/PRs with milestone 10.0](https://github.com/sagemath/sage/milestone/152?closed=1)
+* [GitHub issues/PRs with milestone 10.0](https://github.com/sagemath/sage/milestone/152?closed=1)
 
 * [Diff from 9.8](https://github.com/sagemath/sage/compare/9.8...develop#files_bucket)
