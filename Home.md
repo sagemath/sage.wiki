@@ -1,6 +1,6 @@
 # Welcome to Sage Wiki
 
-Useful and current information for Sage development activities. Feel the pulse!
+Here we provide current and useful information for Sage development activities. Feel the pulse!
  
 ## [Issues](https://github.com/sagemath/sage/issues)
 
