@@ -31,7 +31,7 @@ For custom search, see [Searching issues and pull requests](https://docs.github.
 
 ## Release Tours
 
-- [Sage 10.0 Release Tour](Sage-10.0-Release-Tour) :construction: 
+- [Sage 10.0 Release Tour](Sage-10.0-Release-Tour) <!-- :construction: -->
 - [Sage 9.8 Release Tour](Sage-9.8-Release-Tour)
 - [Sage 9.7 Release Tour](Sage-9.7-Release-Tour)
 - [Sage 9.6 Release Tour](Sage-9.6-Release-Tour)
