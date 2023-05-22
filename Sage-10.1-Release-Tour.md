@@ -2,11 +2,15 @@ Current development cycle (2023)
 
 ## Package upgrades
 
+OpenBLAS has been upgraded to 0.3.23. #35371
+
+
 For a list of all packages and their versions, see
 * https://repology.org/projects/?inrepo=sagemath_develop
 
 ## New developer tools, modularization, deprecations
 
+The functions `is_SymbolicVariable`, `is_SymbolicEquation` have been deprecated. #35505
 
 ## Availability of Sage 10.1 and installation help
 
