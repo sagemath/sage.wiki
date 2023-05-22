@@ -220,6 +220,16 @@ Because of unresolved problems with standard packages GIAC ([#34269](https://git
 - On fedora-38-minimal, archlinux-minimal, opensuse-tumbleweed-minimal, building openblas fails (when not provided by the system). Fixed by [#35371](https://github.com/sagemath/sage/pull/35371).
 - On GCC 13 platforms (e.g., fedora-38), the optional package 4ti2 fails to build. Fixed by [#35570](https://github.com/sagemath/sage/pull/35570).
 
+### Binaries
+
+* The easiest way to install Sage 10.0 on Linux is through a distribution that provides it, see [repology.org: sagemath](https://repology.org/project/sagemath/versions). As of 2023-05-22, Arch Linux and Gentoo packages are already available.
+
+### Help
+
+See [README.md](https://github.com/sagemath/sage/blob/develop/README.md) in the source distribution for installation instructions.
+
+Visit [sage-support](https://groups.google.com/forum/#!forum/sage-support) for installation help.
+
 
 ## More details
 
