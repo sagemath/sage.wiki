@@ -222,7 +222,7 @@ Because of unresolved problems with standard packages GIAC ([#34269](https://git
 
 ### Binaries
 
-* The easiest way to install Sage 10.0 on Linux is through a distribution that provides it, see [repology.org: sagemath](https://repology.org/project/sagemath/versions). As of 2023-05-22, Arch Linux and Gentoo packages are already available.
+* The easiest way to install Sage 10.0 on Linux is through a distribution that provides it, see [repology.org: sagemath](https://repology.org/project/sagemath/versions). As of 2023-05-24, packages for Arch Linux, Gentoo, and nixpkgs (unstable) are already available.
 
 ### Help
 
