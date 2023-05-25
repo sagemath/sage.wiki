@@ -125,6 +125,10 @@ s[2, 1, 1] + s[2, 2] + 2*s[3, 1] + s[4]
 - Skew tableaux are now hashable. [#35138](https://github.com/sagemath/sage/pull/35138)
 - Key polynomials now are a properly implemented graded ring. [#35115](https://github.com/sagemath/sage/pull/35115)
 
+## Linear Algebra
+
+- Kernels of matrices modulo composite integers can now be computed using [`.left_kernel_matrix()`](https://doc.sagemath.org/html/en/reference/matrices/sage/matrix/matrix2.html#sage.matrix.matrix2.Matrix.left_kernel_matrix) and [`.right_kernel_matrix()`](https://doc.sagemath.org/html/en/reference/matrices/sage/matrix/matrix2.html#sage.matrix.matrix2.Matrix.right_kernel_matrix). [#34862](https://github.com/sagemath/sage/issues/34862)
+
 ## Algebra
 
 ### New algebras
@@ -136,6 +140,16 @@ s[2, 1, 1] + s[2, 2] + 2*s[3, 1] + s[4]
 
 - Lazy series will update their approximate order as appropriate when getting coefficients. [#35265](https://github.com/sagemath/sage/pull/35265)
 - The Weyl character ring (and corresponding fusion ring) know they are commutative with faster multiplication for `style='coroots'`. [#35186](https://github.com/sagemath/sage/pull/35186)
+
+## Elliptic Curves
+
+- Elliptic curves over finite fields now have a [`.twists()`](https://doc.sagemath.org/html/en/reference/arithmetic_curves/sage/schemes/elliptic_curves/ell_finite_field.html#sage.schemes.elliptic_curves.ell_finite_field.EllipticCurve_finite_field.twists) method to enumerate all twists. [#34782](https://github.com/sagemath/sage/issues/34782)
+- Elliptic curves over finite fields now have a [`.torsion_basis()`](https://doc.sagemath.org/html/en/reference/arithmetic_curves/sage/schemes/elliptic_curves/ell_finite_field.html#sage.schemes.elliptic_curves.ell_finite_field.EllipticCurve_finite_field.torsion_basis) method to compute bases of $n$‑torsion subgroups. [#34718](https://github.com/sagemath/sage/issues/34718)
+- Isogenies now support a [`.matrix_on_subgroup()`](https://doc.sagemath.org/html/en/reference/arithmetic_curves/sage/schemes/elliptic_curves/hom.html#sage.schemes.elliptic_curves.hom.EllipticCurveHom.matrix_on_subgroup) method. [#35164](https://github.com/sagemath/sage/pull/35164)
+
+## Group Theory
+
+- `AdditiveAbelianGroupWrapper` now has a static [`from_generators()`](https://doc.sagemath.org/html/en/reference/groups/sage/groups/additive_abelian/additive_abelian_wrapper.html#sage.groups.additive_abelian.additive_abelian_wrapper.AdditiveAbelianGroupWrapper.from_generators) method to construct a group from *not necessarily independent* elements. [#35270](https://github.com/sagemath/sage/pull/35270)
 
 ## Package upgrades
 
