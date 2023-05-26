@@ -257,6 +257,12 @@ A 1-dimensional polyhedron in QQ^2 defined as the convex hull of 1 vertex and 1 
 * Isomorphisms are now sorted in such a way that identity and negation morphisms come first. [#34728](https://github.com/sagemath/sage/issues/34728)
 * The extent of copying cached orders through isogenies has been extended. [#34732](https://github.com/sagemath/sage/issues/34732)
 
+## Knot theory
+
+* More KnotInfo wrappers for polynomial invariants [#33696](https://github.com/sagemath/sage/issues/33969)
+  * [Khovanov polynomial](https://doc.sagemath.org/html/en/reference/knots/sage/knots/knotinfo.html#sage.knots.knotinfo.KnotInfoBase.khovanov_polynomial)
+  * [Conway polynomial](https://doc.sagemath.org/html/en/reference/knots/sage/knots/knotinfo.html#sage.knots.knotinfo.KnotInfoBase.conway_polynomial)
+
 ## Manifolds
 
 * New features in the algebraic part, cf. examples involving `FiniteRankFreeModule` in the _Linear algebra_ section
