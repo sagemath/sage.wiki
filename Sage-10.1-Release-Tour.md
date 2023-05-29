@@ -15,6 +15,7 @@ The functions `is_SymbolicVariable`, `is_SymbolicEquation` have been deprecated.
 ## Availability of Sage 10.1 and installation help
 
 Sage 10.1 has not been released yet. The first beta, 10.1.beta0, was released on 2023-05-22.
+The current beta is 10.1.beta1, released 2023-05-28.
 
 ### Sources
 
