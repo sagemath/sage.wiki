@@ -29,19 +29,18 @@ For custom search, see [Searching issues and pull requests](https://docs.github.
 
 - [Reference Manual](https://sagemath-tobias.netlify.app/reference/index.html) &nbsp;&bull;&nbsp; [Developer Guide](https://sagemath-tobias.netlify.app/developer/index.html) &nbsp;&bull;&nbsp; [Installation Guide](https://sagemath-tobias.netlify.app/installation/index.html)
 
-## Release Tours
+## [Release Tours](https://wiki.sagemath.org/ReleaseTours)
 
-- [Sage 10.0 Release Tour](Sage-10.0-Release-Tour) <!-- :construction: -->
+- [Sage 10.1 Release Tour](Sage-10.1-Release-Tour) :construction:
+- [Sage 10.0 Release Tour](Sage-10.0-Release-Tour)
 - [Sage 9.8 Release Tour](Sage-9.8-Release-Tour)
 - [Sage 9.7 Release Tour](Sage-9.7-Release-Tour)
 - [Sage 9.6 Release Tour](Sage-9.6-Release-Tour)
 - [Release Tours for Sage versions up to 9.5](https://wiki.sagemath.org/ReleaseTours)
 
-## Sage Days
+## Community
 
-- [Sage Days 52](Sage-Days-52)
-- [Sage Days 51](Sage-Days-51)
-- [Sage Days 40.5](Sage-Days-40.5)
-- [Sage Days 32 Wishlist](Sage-Days-32-Wishlist)
-- [Sage Days 19 Bugs](Sage-Days-19-Bugs)
-- [Sage Days 12 Bugs](Sage-Days-12-Bugs)
+- [Past and future workshops](https://wiki.sagemath.org/SageWiki#Past_and_future_Workshops)
+- [Google Summer of Code](https://wiki.sagemath.org/GSoC)
+- [People](https://wiki.sagemath.org/SageWiki#People)
+- [Mailing Lists / Chat Rooms](https://wiki.sagemath.org/SageWiki#Mailing_Lists_.2F_Chat_Rooms)
