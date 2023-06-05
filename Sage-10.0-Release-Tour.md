@@ -151,6 +151,10 @@ s[2, 1, 1] + s[2, 2] + 2*s[3, 1] + s[4]
 
 - `AdditiveAbelianGroupWrapper` now has a static [`from_generators()`](https://doc.sagemath.org/html/en/reference/groups/sage/groups/additive_abelian/additive_abelian_wrapper.html#sage.groups.additive_abelian.additive_abelian_wrapper.AdditiveAbelianGroupWrapper.from_generators) method to construct a group from *not necessarily independent* elements. [#35270](https://github.com/sagemath/sage/pull/35270)
 
+## Drinfeld Modules
+
+- Drinfeld $\mathbb{F}_q[T]$-modules are now implemented, see the [documentation](https://doc.sagemath.org/html/en/reference/drinfeld_modules/index.html) for all the new features. [#35026](https://github.com/sagemath/sage/pull/35026)
+
 ## Package upgrades
 
 GAP has been upgraded to 4.12.2. [#35093](https://github.com/sagemath/sage/pull/35093)
