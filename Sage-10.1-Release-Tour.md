@@ -62,4 +62,4 @@ Visit [sage-support](https://groups.google.com/forum/#!forum/sage-support) for i
 
 * [GitHub issues/PRs with milestone 10.1](https://github.com/sagemath/sage/milestone/153?closed=1)
 
-* [Diff from 10.0](https://github.com/sagemath/sage/compare/9.8...develop#files_bucket)
+* [Diff from 10.0](https://github.com/sagemath/sage/compare/10.0...develop#files_bucket)
