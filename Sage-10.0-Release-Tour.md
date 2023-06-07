@@ -24,6 +24,8 @@ sage: var('x,y,z')
 sage: implicit_plot3d((sqrt(x*x+y*y)-3)^2 + z*z - 1, (x,-4,4), (y,-4,4), (z,-1,1))
 ```
 
+There is an interactive version of the release tour at https://cocalc.com/wstein/support/sage-10.0
+
 ## Linear programming and extensions
 
 [CVXPY](https://www.cvxpy.org/) is an open source Python-embedded modeling language for [disciplined convex optimization](https://dcp.stanford.edu/) and extensions. It is under active development and includes well-maintained [interfaces to a wide range of solver backends](https://www.cvxpy.org/tutorial/advanced/index.html#choosing-a-solver). CVXPY also supports [differentiable programming](https://www.cvxpy.org/tutorial/advanced/index.html#sensitivity-analysis-and-gradients).
