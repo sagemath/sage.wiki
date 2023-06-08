@@ -38,7 +38,7 @@ For custom search, see [Searching issues and pull requests](https://docs.github.
 - [Sage 9.6 Release Tour](Sage-9.6-Release-Tour)
 - [Release Tours for Sage versions up to 9.5](https://wiki.sagemath.org/ReleaseTours)
 
-## [Community](https://github.com/orgs/sagemath/people)
+## [Community](https://www.sagemath.org/development-map.html)
 
 - [Past and future workshops](https://wiki.sagemath.org/SageWiki#Past_and_future_Workshops)
 - [Google Summer of Code](https://wiki.sagemath.org/GSoC)
