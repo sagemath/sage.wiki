@@ -2,7 +2,13 @@ Current development cycle (2023)
 
 ## Package upgrades
 
-OpenBLAS has been upgraded to 0.3.23. #35371
+[NetworkX](https://networkx.org) has been upgraded from 2.8.x to 3.1 ([release notes 3.0](https://networkx.org/documentation/stable/release/release_3.0.html), [3.1](https://networkx.org/documentation/stable/release/release_3.1.html). [#35671](https://github.com/sagemath/sage/pull/35671)
+
+The optional package [igraph](https://igraph.org) and its Python bindings have been upgraded to 0.10.4 ([release notes 0.10.3](https://igraph.org/2022/12/30/igraph-0.10.3-c.html), [0.10.4](https://igraph.org/2023/01/27/igraph-0.10.4-c.html). [#35671](https://github.com/sagemath/sage/pull/35671)
+
+The optional package [SymEngine](https://github.com/symengine/symengine) and its Python bindings have been upgraded to 0.10.x. [#35713](https://github.com/sagemath/sage/pull/35713)
+
+[OpenBLAS](https://github.com/xianyi/OpenBLAS) has been upgraded to 0.3.23. [#35371](https://github.com/sagemath/sage/pull/35371)
 
 
 For a list of all packages and their versions, see
@@ -10,12 +16,12 @@ For a list of all packages and their versions, see
 
 ## New developer tools, modularization, deprecations
 
-The functions `is_SymbolicVariable`, `is_SymbolicEquation` have been deprecated. #35505
+The functions `is_SymbolicVariable`, `is_SymbolicEquation` have been deprecated. [#35505](https://github.com/sagemath/sage/pull/35505)
 
 ## Availability of Sage 10.1 and installation help
 
 Sage 10.1 has not been released yet. The first beta, 10.1.beta0, was released on 2023-05-22.
-The current beta is 10.1.beta2, released 2023-06-03.
+The current beta is 10.1.beta3, released 2023-06-11.
 
 ### Sources
 
