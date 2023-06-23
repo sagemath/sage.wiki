@@ -42,5 +42,5 @@ For custom search, see [Searching issues and pull requests](https://docs.github.
 
 - [Past and future workshops](https://wiki.sagemath.org/SageWiki#Past_and_future_Workshops)
 - [Google Summer of Code](https://wiki.sagemath.org/GSoC)
-- [People](https://wiki.sagemath.org/SageWiki#People)
-- [Mailing Lists / Chat Rooms](https://wiki.sagemath.org/SageWiki#Mailing_Lists_.2F_Chat_Rooms)
+- [Developer homepages](https://wiki.sagemath.org/CategoryHomepage)
+- [Mailing lists / Chat rooms](https://wiki.sagemath.org/SageWiki#Mailing_Lists_.2F_Chat_Rooms)
