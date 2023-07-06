@@ -39,7 +39,7 @@ An example for a PR dropping Python 3.8 can be found at https://github.com/sagem
 - Sage 9.2 (Oct 2020) [restored support for system Python 3.6.x and added support for Python 3.8.x and 3.9.x](https://wiki.sagemath.org/ReleaseTours/sage-9.2#Support_for_Python_3.6.2C_3.8.2C_and_3.9_added). (Thus it conformed to NEP 29 but additionally supported 3.6.)
 - Sage 9.4 (Aug 2021) [dropped support for Python 3.6 again](https://wiki.sagemath.org/ReleaseTours/sage-9.4). 
 At this time, the [EOL of Python 3.6](https://endoflife.date/python) and the [NEP 29 drop of Python 3.7](https://numpy.org/neps/nep-0029-deprecation_policy.html#support-table) were just a few months away (Dec 2021). 
-- We dropped support for Python 3.7 a bit faster, in Sage 9.7 (Sep 2022). 
+- We dropped support for Python 3.7 a bit faster, in Sage 9.7 (Sep 2022). It would have been conforming to NEP 29 to already drop it in [Sage 9.5](https://wiki.sagemath.org/ReleaseTours/sage-9.5) (Jan 2022).
 - [Python 3.8 was released](https://endoflife.date/python) not 1 year after Python 3.7, but rather 1 year and 4 months; likewise for the EOLs. The same drop speed (relative to EOL) that we used for Python 3.7 would mean to drop Python 3.8 in a Sage release with release date in December 2023 or January 2024. (NEP 29 dropped Python 3.8 in Apr 2023.)
 
 ### Factors
@@ -54,8 +54,8 @@ or a combination of these.
 On the other hand, interest in new language/library features of new Python versions has been very limited. 
 
 The following factors have been considered:
-- What is provided as the default Python on various distributions
-- What is available as an installable package on various distributions
+- What is provided as the default Python on various distributions.
+- What is available as an installable package on various distributions.
 
 ### Decision Making
 
@@ -114,7 +114,7 @@ When a new Python version 3.x is on the horizon, developers should:
 
 As with all PRs in the SageMath project, the burden of building a case that the PR is an improvement for SageMath is on the PR author. In the case of PRs that drop support for a Python version or system configuration, usually all participants in a discussion are actually in favor of dropping support at some point the future. The review discussion is regarding the specifics of the timing of it.
 
-It is invalid to suggest that the burden is reversed, for example by demanding that the PR has to be approved because the work has been done already; or that the reviewer first has to build a detailed case against it; or to demand that the PR has to be approved because the discussion of it wastes developer time.
+It is invalid to suggest that the burden is reversed, for example by demanding that the PR has to be approved and merged immediately because the work has been done already; or that the reviewer first has to build a detailed case against it; or to demand that the PR has to be approved because the discussion of it wastes developer time.
 
 # Discussion
 
