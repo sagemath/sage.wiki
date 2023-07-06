@@ -104,6 +104,17 @@ We emphasize that the SageMath project uses the interpretation that NEP 29 only 
 
 The SageMath project is lucky to have dedicated contributors who have the expertise to make well balanced decisions on version support questions.
 
+### What this means in practice
+
+When a new Python version 3.x is on the horizon, developers should:
+- open an issue or draft PR titled "Drop support for Python 3.x" with no milestone set;
+- use this issue / draft PR as a dependency for other issues / PRs;
+- organize the benefits vs. costs of dropping the support on the issue / draft PR;
+- engage in a discussion that weighs the costs vs. benefits, specific to a given point in time / in a planned SageMath release.
+
+As with all PRs in the SageMath project, the burden of building a case that the PR is an improvement for SageMath is on the PR author. In the case of PRs that drop support for a Python version or system configuration, usually all participants in a discussion are actually in favor of dropping support at some point the future. The review discussion is regarding the specifics of the timing of it.
+
+It is invalid to suggest that the burden is reversed, for example by demanding that the PR has to be approved because the work has been done already; or that the reviewer first has to build a detailed case against it; or to demand that the PR has to be approved because the discussion of it wastes developer time.
 
 # Discussion
 
