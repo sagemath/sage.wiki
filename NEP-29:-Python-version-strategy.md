@@ -92,6 +92,8 @@ While we make our best effort to support the latest version of Python, we cannot
 As with every policy, the drop schedule proposed above is not absolutely binding. In particular, someone needs to find the time and motivation to actually create a PR that drops support and this PR needs to go through the usual review process. In exceptional cases, we can deviate from the drop schedule after a discussion on the mailing list.
 
 The NEP 29 schedule is about one release cycle faster than the previous drops (e.g. Python 3.7 support was dropped in Sage 9.7 while according to NEP 29 it would have been Sage 9.6).
+(TBD: I don't think estimate is correct; see timeline above. –mkoeppe)
+
 
 ## Proposed formulation 2 (Matthias)
 
