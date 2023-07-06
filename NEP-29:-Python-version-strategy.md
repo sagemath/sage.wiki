@@ -154,3 +154,8 @@ Moreover, we would give control over the version policy to the version policy of
 
 ## Following the default distribution of major Linux distributions
 The policy could be to support the version of Python that ships by default in the latest Ubuntu LTS or CentOS/RHEL release. However, we would still have to standardize across the community which distribution to follow. By following the versions supported by major Linux distributions, we are giving up technical control of our projects to external organizations that may have different motivations and concerns than we do.
+
+
+# References
+
+Links to previous discussions (TBD)
