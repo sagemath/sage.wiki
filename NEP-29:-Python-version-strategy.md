@@ -6,7 +6,13 @@ This page discusses the specifics adopting [NEP 29](https://numpy.org/neps/nep-0
 
 NEP 29 defines a schedule of supporting versions of Python (and of NumPy/SciPy) that is faster than the end-of-life schedule of the Python project and is intended to be suitable as a standard for the scientific Python community. It is motivated by the fast pace of progress in scientific software development and the desire to be able to use new features of Python (and of NumPy/SciPy) in published projects. 
 
+## Which projects follow NEP 29
+
 NEP 29 is followed by many scientific packages such as SciPy, Matplotlib, IPython, Jupyter, Pandas, scikit, astropy, cuda, cirq, jax, pytorch among others.
+
+TBD: Expand with examples on what "following NEP 29" means for these projects. 
+
+There are not many other documented policies. As said above, most scientific python projects follow NEP 29. Most projects in web development (e.g flask) seem to drop a version once it reaches EOL. Machine learning projects follow a similar EOL policy (e.g. tensorflow) or roughly follow NEP 29 (scikit-learn). Some end-user applications have even stricter version constraints then NEP 29 (e.g. home-assistant only supports the two latest minor releases).
 
 ## What it means for SageMath to "support" a version of Python
 
@@ -20,7 +26,7 @@ As "SageMath" can refer to both [the distribution](https://github.com/sagemath/s
 
 ## What happens when we drop support for a version of Python
 
-Dropping support means here that the relevant Github Actions workflows are removed, `python_requires` in `setup.cfg` is increased and similar changes. After this change, the older system Python will be rejected and sage-the-distribution will install a newer version (or the user can use other means to provide a correct system Python such as conda). 
+Dropping support means here that the relevant Github Actions workflows are removed, `python_requires` in `setup.cfg` is increased and similar changes. After this change, the older system Python will be rejected and sage-the-distribution will install a newer version (or the user can use other means to provide a supported system Python such as conda). 
 
 An example for a PR dropping Python 3.8 can be found at https://github.com/sagemath/sage/pull/35404.
 
@@ -28,24 +34,28 @@ An example for a PR dropping Python 3.8 can be found at https://github.com/sagem
 
 ### Schedule (with comparison to NEP 29)
 
-- The capability of the Sage distribution to use a system- (or user-) provided Python interpreter is relatively new; it was released as part in [Sage 9.1](https://wiki.sagemath.org/ReleaseTours/sage-9.1) (May 2020). 
-Until then, the Sage library had supported exactly one Python minor version, namely the one that the Sage distribution shipped. In an upgrade ticket (such as [#25680](https://github.com/sagemath/sage/issues/25680) for 3.7.x from 3.6.x), the library would be ported to the new version, support for the old version abandoned, and the `python3` package upgraded. Sage 9.1 only supported using the same minor version of Python as was shipped in the distribution, namely 3.7.x.
-- Sage 9.2 (Oct 2020) [restored support for system Python 3.6.x and added support for Python 3.8.x and 3.9.x](https://wiki.sagemath.org/ReleaseTours/sage-9.2#Support_for_Python_3.6.2C_3.8.2C_and_3.9_added).
+- The capability of the Sage distribution to use a system- (or user-) provided Python interpreter is relatively new; it was released as part in [Sage 9.1](https://wiki.sagemath.org/ReleaseTours/sage-9.1). Until then, the Sage library had supported exactly one Python minor version, namely the one that the Sage distribution shipped. In an upgrade ticket (such as [#25680](https://github.com/sagemath/sage/issues/25680) to 3.7.x), the library would be ported to the new version, support for the old version abandoned, and the `python3` package upgraded. 
+- Sage 9.1 (May 2020) only supported using the same minor version, 3.7.x, of Python as was shipped in the Sage distribution. (It did not conform to NEP 29, which only dropped support for 3.6.x in Jun 2020.)
+- Sage 9.2 (Oct 2020) [restored support for system Python 3.6.x and added support for Python 3.8.x and 3.9.x](https://wiki.sagemath.org/ReleaseTours/sage-9.2#Support_for_Python_3.6.2C_3.8.2C_and_3.9_added). (Thus it conformed to NEP 29 but additionally supported 3.6.)
 - Sage 9.4 (Aug 2021) [dropped support for Python 3.6 again](https://wiki.sagemath.org/ReleaseTours/sage-9.4). 
-At this time, the [EOL of Python 3.6](https://endoflife.date/python) was just a few months away (Dec 2021). [This enabled many upgrades] (https://wiki.sagemath.org/ReleaseTours/sage-9.4#NumPy_and_SciPy) (including NumPy and SciPy that had been released in early 2021. The release tour points to a specific motivating feature in SciPy.
+At this time, the [EOL of Python 3.6](https://endoflife.date/python) and the [NEP 29 drop of Python 3.7](https://numpy.org/neps/nep-0029-deprecation_policy.html#support-table) were just a few months away (Dec 2021). 
 - We dropped support for Python 3.7 a bit faster, in Sage 9.7 (Sep 2022). 
-- [Python 3.8 was released](https://endoflife.date/python) not 1 year after Python 3.7, but rather 1 year and 4 months; likewise for the EOLs. The same drop speed (relative to EOL) that we used for Python 3.7 would point to a Sage release with release date in December 2023 or January 2024.
+- [Python 3.8 was released](https://endoflife.date/python) not 1 year after Python 3.7, but rather 1 year and 4 months; likewise for the EOLs. The same drop speed (relative to EOL) that we used for Python 3.7 would mean to drop Python 3.8 in a Sage release with release date in December 2023 or January 2024. (NEP 29 dropped Python 3.8 in Apr 2023.)
 
 ### Factors
 
 The main driver for Python version support changes in SageMath has been the desire to upgrade key upstream packages, either 
-- for needed platform support, 
+- for needed platform support (CPU architecture variants, OS versions, compilers), 
 - for supporting a new Python version, 
-- for interest in new features, or
+- for interest in new features (e.g., the upgrade of SciPy, released in early 2021, in Sage 9.4, was [motivated by a specific feature](https://wiki.sagemath.org/ReleaseTours/sage-9.4#NumPy_and_SciPy)), or
 - for the benefit of downstream packagers of Sage, 
 or a combination of these.
 
 On the other hand, interest in new language/library features of new Python versions has been very limited. 
+
+The following factors have been considered:
+- What is provided as the default Python on various distributions
+- What is available as an installable package on various distributions
 
 ### Decision Making
 
@@ -123,7 +133,6 @@ The SageMath project is lucky to have dedicated contributors who have the expert
 
 # Alternatives
 
-There are not many other documented policies. As said above, most scientific python projects follow NEP 29. Most projects in web development (e.g flask) seem to drop a version once it reaches EOL. Machine learning projects follow a similar EOL policy (e.g. tensorflow) or roughly follow NEP 29 (scikit-learn). Some end-user applications have even stricter version constraints then NEP 29 (e.g. home-assistant only supports the two latest minor releases).
 
 ## Ad-Hoc version support
 Evaluate whether to increase the minimum version of Python supported at the beginning of each release cycle (this is the roughly the current practice). That this is not working very well can be seen in the discussion of https://github.com/sagemath/sage/pull/35404. One of the main issues is that there are no objective evaluations for the negative impact that users will experience by the version support drop versus the positive gains we developer gain for easier maintainability, reduced overhead etc. 
