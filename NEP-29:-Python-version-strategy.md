@@ -1,4 +1,4 @@
-This page discusses the specifics adopting [NEP 29](https://numpy.org/neps/nep-0029-deprecation_policy.html).
+This page discusses the specifics of adopting [NEP 29](https://numpy.org/neps/nep-0029-deprecation_policy.html).
 
 # Undisputed facts
 
