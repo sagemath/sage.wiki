@@ -2,23 +2,32 @@ This page discusses the specifics adopting [NEP 29](https://numpy.org/neps/nep-0
 
 # Undisputed facts
 
-## What is NEP 29
+## What NEP 29 is
 
-The idea of NEP 29 is to define a schedule of supporting versions of Python (and of NumPy/SciPy) that is faster than the end-of-life schedule of the Python project and is suitable as a standard for the scientific Python community. It is motivated by the fast pace of progress in scientific software development and the desire to be able to use new features of Python (and of NumPy/SciPy) in published projects. 
+NEP 29 defines a schedule of supporting versions of Python (and of NumPy/SciPy) that is faster than the end-of-life schedule of the Python project and is intended to be suitable as a standard for the scientific Python community. It is motivated by the fast pace of progress in scientific software development and the desire to be able to use new features of Python (and of NumPy/SciPy) in published projects. 
 
 NEP 29 is followed by many scientific packages such as SciPy, Matplotlib, IPython, Jupyter, Pandas, scikit, astropy, cuda, cirq, jax, pytorch among others.
 
 ## What it means for SageMath to "support" a version of Python
 
+As "SageMath" can refer to both [the distribution](https://github.com/sagemath/sage/tree/develop/build) and [the library](https://github.com/sagemath/sage/tree/develop/src), this may require clarification.
+
+- The Sage distribution supports a version of Python when its `configure` script accepts an existing installation of this version ("system Python") as the base for its virtual environment; currently it accepts 3.8.x–3.11.x. (We can ignore [`sage-bootstrap-python`](https://doc.sagemath.org/html/en/developer/packaging.html#build-and-install-scripts-of-normal-packages), which has a much wider version range.)
+- The Sage distribution ships a version of Python within this range and installs it when no suitable system Python is found, or on request.
+- The Sage library declares its support for a range of Python versions in [`setup.cfg`](https://github.com/sagemath/sage/blob/develop/src/setup.cfg.m4#L30), and all Sage library code works with these versions of Python.
+- As the main purpose of the Sage distribution is to provide a working Sage library, the Sage distribution's Python version range is always a subset of the Sage library's Python version range.
+- In all past practice, both version ranges have been the same.
 
 ## What happens when we drop support for a version of Python
 
-Dropping support means here that the relevant Github Actions workflows are removed, `python_requires` in `setup.cfg` is increased and similar changes. After this change, the older system Python will be rejected and sage-the-distribution will install a newer version (or the user can use other means to provide a correct system Python such as conda). An example for a PR dropping Python 3.8 can be found at https://github.com/sagemath/sage/pull/35404.
+Dropping support means here that the relevant Github Actions workflows are removed, `python_requires` in `setup.cfg` is increased and similar changes. After this change, the older system Python will be rejected and sage-the-distribution will install a newer version (or the user can use other means to provide a correct system Python such as conda). 
+
+An example for a PR dropping Python 3.8 can be found at https://github.com/sagemath/sage/pull/35404.
 
 ## Past and current practice of the SageMath project
 
 
-## List (but not quantification) of costs with keeping support for an older Python version
+## List (but not quantification) of costs of keeping support for an older Python version
 
 
 
@@ -44,8 +53,6 @@ While we make our best effort to support the latest version of Python, we cannot
 As with every policy, the drop schedule proposed above is not absolutely binding. In particular, someone needs to find the time and motivation to actually create a PR that drops support and this PR needs to go through the usual review process. In exceptional cases, we can deviate from the drop schedule after a discussion on the mailing list.
 
 The NEP 29 schedule is about one release cycle faster than the previous drops (e.g. Python 3.7 support was dropped in Sage 9.7 while according to NEP 29 it would have been Sage 9.6).
-
-
 
 ## Proposed formulation 2 (Matthias)
 
