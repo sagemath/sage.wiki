@@ -1,8 +1,15 @@
-This page discusses the advantages and disadvantages of adopting NEP 29.
+This page discusses the specifics adopting [NEP 29](https://numpy.org/neps/nep-0029-deprecation_policy.html).
 
-The proposal is to add the following text to the [developer documentation](https://doc.sagemath.org/html/en/developer/coding_basics.html) as a guideline/policy on which Python versions are supported. 
+# Undisputed facts
 
-# Proposed formulation 1 (Tobias as of 2023-07-06)
+- The idea of NEP 29 is to define a schedule of supporting versions of Python (and of NumPy/SciPy) that is faster than the end-of-life schedule of the Python project and is suitable as a standard for the scientific Python community. It is motivated by the fast pace of progress in scientific software development and the desire to be able to use new features of Python (and of NumPy/SciPy) in published projects. NEP 29 is followed by many scientific packages such as SciPy, Matplotlib, IPython, Jupyter, Pandas, scikit, astropy, cuda, cirq, jax, pytorch among others.
+
+
+# Proposals
+
+There are two proposals of adding text to the [developer documentation](https://doc.sagemath.org/html/en/developer/coding_basics.html) as a policy on which Python versions are supported.
+
+## Proposed formulation 1 (Tobias as of 2023-07-06)
 
 (TBD: Find a short name to describe this policy, instead of using name of the proponent.)
 
@@ -15,7 +22,7 @@ The drop schedule for Python versions is as follows:
 
 While we make our best effort to support the latest version of Python, we cannot guarantee that our software works with the latest version at all times. This is due to the fact that new versions of Python may introduce breaking changes or other issues that we cannot anticipate. By following this policy, we aim to provide our users with a stable and reliable software experience, while also keeping up with the latest developments in the Python ecosystem.
 
-## What this means in practice
+### What this means in practice
 
 As with every policy, the drop schedule proposed above is not absolutely binding. In particular, someone needs to find the time and motivation to actually create a PR that drops support and this PR needs to go through the usual review process. In exceptional cases, we can deviate from the drop schedule after a discussion on the mailing list.
 
@@ -24,7 +31,7 @@ The NEP 29 schedule is about one release cycle faster than the previous drops (e
 Dropping support means here that the relevant Github Actions workflows are removed, `python_requires` in `setup.cfg` is increased and similar changes. After this change, the older system Python will be rejected and sage-the-distribution will install a newer version (or the user can use other means to provide a correct system Python such as conda). An example for a PR dropping Python 3.8 can be found at https://github.com/sagemath/sage/pull/35404.
 
 
-# Proposed formulation 2 (Matthias)
+## Proposed formulation 2 (Matthias)
 
 (TBD: Find a short name to describe this policy, instead of using name of the proponent.)
 
@@ -33,7 +40,9 @@ The SageMath project intends to support at least the following versions of Pytho
 While we make our best effort to support the latest version of Python, we cannot guarantee that Sage works with the latest version of Python at the time of the Python release. This is due to the fact that SageMath is downstream of an unusually large number of packages, and thus our porting efforts are sometimes blocked until an upstream project has completed its porting to the newest Python release.
 
 
-# Advantages
+# Discussion
+
+## Advantages of proposal 1
 
 - The current practice in Sage is to evaluate whether to increase the minimum version of Python supported at the beginning of each release cycle. With regard to such a practice, the NEP 29 policy remarks "As there is no objective threshold to when the minimum version should be dropped, it is easy for these version support discussions to devolve into [bike shedding](https://en.wikipedia.org/wiki/Wikipedia:Avoid_Parkinson%27s_bicycle-shed_effect) and acrimony." Sadly, an example of this can be found in the current discussion of dropping Python 3.8 support in https://github.com/sagemath/sage/pull/35404 with emotions running so high that sage-abuse had to step in. Adopting a version policy would prevent such discussions.
 
