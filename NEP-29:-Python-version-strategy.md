@@ -49,6 +49,7 @@ The main driver for Python version support changes in SageMath has been the desi
 - for supporting a new Python version, 
 - for interest in new features (e.g., the upgrade of SciPy, released in early 2021, in Sage 9.4, was [motivated by a specific feature](https://wiki.sagemath.org/ReleaseTours/sage-9.4#NumPy_and_SciPy)), or
 - for the benefit of downstream packagers of Sage, 
+
 or a combination of these.
 
 On the other hand, interest in new language/library features of new Python versions has been very limited. 
