@@ -45,7 +45,7 @@ So the same drop speed (relative to EOL) that we used for Python 3.7 would point
 
 - To document the SageMath project's intentions to be a member of the scientific Python community.
 
-- As the SageMath project has been opening itself to the wider Python community, setting clear project policies can reduce the risk of abusive conduct in discussions.
+- As the SageMath project has been opening itself to the wider Python community, setting clear project policies can reduce the risk that participants in a discussion engage in abusive conduct.
 
 # Proposals
 
