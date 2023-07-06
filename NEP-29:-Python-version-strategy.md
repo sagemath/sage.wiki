@@ -1,8 +1,10 @@
-This page discusses the advantages and disadvantages of adapting NEP 29.
+This page discusses the advantages and disadvantages of adopting NEP 29.
 
 The proposal is to add the following text to the [developer documentation](https://doc.sagemath.org/html/en/developer/coding_basics.html) as a guideline/policy on which Python versions are supported. 
 
-# Proposed formulation
+# Proposed formulation 1 (Tobias as of 2023-07-06)
+
+(TBD: Find a short name to describe this policy, instead of using name of the proponent.)
 
 We follow the guidelines outlined in [NEP 29](https://numpy.org/neps/nep-0029-deprecation_policy.html) for dropping support for older versions of Python. Specifically, we support all minor versions of Python released 42 months prior to the project, as well as the two latest minor versions. If at the anticipated release date of the next Sage version, a Python version is no longer included in this set, we usually drop support for it early in the release cycle.
 
@@ -13,13 +15,23 @@ The drop schedule for Python versions is as follows:
 
 While we make our best effort to support the latest version of Python, we cannot guarantee that our software works with the latest version at all times. This is due to the fact that new versions of Python may introduce breaking changes or other issues that we cannot anticipate. By following this policy, we aim to provide our users with a stable and reliable software experience, while also keeping up with the latest developments in the Python ecosystem.
 
-# Discussion
+## What this means in practice
 
 As with every policy, the drop schedule proposed above is not absolutely binding. In particular, someone needs to find the time and motivation to actually create a PR that drops support and this PR needs to go through the usual review process. In exceptional cases, we can deviate from the drop schedule after a discussion on the mailing list.
 
 The NEP 29 schedule is about one release cycle faster than the previous drops (e.g. Python 3.7 support was dropped in Sage 9.7 while according to NEP 29 it would have been Sage 9.6).
 
-Dropping support means here that the relevant Github action workflows are removed, `python_requires` in `setup.cfg` is increased and similar changes. After this change, the older system Python will be rejected and sage-the-distribution will install a newer version (or the user can use other means to provide a correct system Python such as conda). An example for a PR dropping Python 3.8 can be found at https://github.com/sagemath/sage/pull/35404.
+Dropping support means here that the relevant Github Actions workflows are removed, `python_requires` in `setup.cfg` is increased and similar changes. After this change, the older system Python will be rejected and sage-the-distribution will install a newer version (or the user can use other means to provide a correct system Python such as conda). An example for a PR dropping Python 3.8 can be found at https://github.com/sagemath/sage/pull/35404.
+
+
+# Proposed formulation 2 (Matthias)
+
+(TBD: Find a short name to describe this policy, instead of using name of the proponent.)
+
+The SageMath project intends to support at least the following versions of Python:  all minor versions of Python released 42 months prior to the project's release, as well as the two latest minor versions. Hence Sage intends to conform to [NEP 29](https://numpy.org/neps/nep-0029-deprecation_policy.html).
+
+While we make our best effort to support the latest version of Python, we cannot guarantee that Sage works with the latest version of Python at the time of the Python release. This is due to the fact that SageMath is downstream of an unusually large number of packages, and thus our porting efforts are sometimes blocked until an upstream project has completed its porting to the newest Python release.
+
 
 # Advantages
 
