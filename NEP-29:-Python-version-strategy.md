@@ -86,9 +86,13 @@ The NEP 29 schedule is about one release cycle faster than the previous drops (e
 
 (TBD: Find a short name to describe this policy, instead of using name of the proponent.)
 
-The SageMath project intends to support at least the following versions of Python:  all minor versions of Python released 42 months prior to the project's release, as well as the two latest minor versions. Hence Sage intends to conform to [NEP 29](https://numpy.org/neps/nep-0029-deprecation_policy.html).
+The SageMath project intends to support at least the following versions of Python:  all minor versions of Python released 42 months prior to the project's release, as well as the two latest minor versions. Hence SageMath intends to conform to [NEP 29](https://numpy.org/neps/nep-0029-deprecation_policy.html).
 
-While we make our best effort to support the latest version of Python, we cannot guarantee that Sage works with the latest version of Python at the time of the Python release. This is due to the fact that SageMath is downstream of an unusually large number of packages, and thus our porting efforts are sometimes blocked until an upstream project has completed its porting to the newest Python release.
+While we make our best effort to support the latest version of Python, we cannot guarantee that SageMath works with the latest version of Python at the time of the Python release. This is due to the fact that SageMath is downstream of an unusually large number of packages, and thus our porting efforts are sometimes blocked until an upstream project has completed its porting to the newest Python release.
+
+We emphasize that the SageMath project uses the interpretation that NEP 29 only defines the minimum supported Python version. As the NEP 29 document contains example language such as "Support for Python 3.9 (initially released in October 2020) is dropped in April 2024" that could be read as prescriptive, the SageMath project clarifies that it is invalid for a developer to demand that we drop support immediately at the stated time.
+
+The SageMath project is lucky to have dedicated contributors who have the expertise to make well balanced decisions on version support questions.
 
 
 # Discussion
