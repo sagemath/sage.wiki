@@ -26,7 +26,7 @@ An example for a PR dropping Python 3.8 can be found at https://github.com/sagem
 
 ## Past and current practice of the SageMath project
 
-### Schedule
+### Schedule (with comparison to NEP 29)
 
 - The capability of the Sage distribution to use a system- (or user-) provided Python interpreter is relatively new; it was released as part in [Sage 9.1](https://wiki.sagemath.org/ReleaseTours/sage-9.1) (May 2020). 
 Until then, the Sage library had supported exactly one Python minor version, namely the one that the Sage distribution shipped. In an upgrade ticket (such as [#25680](https://github.com/sagemath/sage/issues/25680) for 3.7.x from 3.6.x), the library would be ported to the new version, support for the old version abandoned, and the `python3` package upgraded. Sage 9.1 only supported using the same minor version of Python as was shipped in the distribution, namely 3.7.x.
