@@ -13,8 +13,12 @@ NEP 29 is followed by many scientific packages such as SciPy, Matplotlib, IPytho
 
 ## What happens when we drop support for a version of Python
 
+Dropping support means here that the relevant Github Actions workflows are removed, `python_requires` in `setup.cfg` is increased and similar changes. After this change, the older system Python will be rejected and sage-the-distribution will install a newer version (or the user can use other means to provide a correct system Python such as conda). An example for a PR dropping Python 3.8 can be found at https://github.com/sagemath/sage/pull/35404.
 
 ## Past and current practice of the SageMath project
+
+
+## List (but not quantification) of costs with keeping support for an older Python version
 
 
 
@@ -41,7 +45,6 @@ As with every policy, the drop schedule proposed above is not absolutely binding
 
 The NEP 29 schedule is about one release cycle faster than the previous drops (e.g. Python 3.7 support was dropped in Sage 9.7 while according to NEP 29 it would have been Sage 9.6).
 
-Dropping support means here that the relevant Github Actions workflows are removed, `python_requires` in `setup.cfg` is increased and similar changes. After this change, the older system Python will be rejected and sage-the-distribution will install a newer version (or the user can use other means to provide a correct system Python such as conda). An example for a PR dropping Python 3.8 can be found at https://github.com/sagemath/sage/pull/35404.
 
 
 ## Proposed formulation 2 (Matthias)
@@ -59,7 +62,7 @@ While we make our best effort to support the latest version of Python, we cannot
 
 - The current practice in Sage is to evaluate whether to increase the minimum version of Python supported at the beginning of each release cycle. With regard to such a practice, the NEP 29 policy remarks "As there is no objective threshold to when the minimum version should be dropped, it is easy for these version support discussions to devolve into [bike shedding](https://en.wikipedia.org/wiki/Wikipedia:Avoid_Parkinson%27s_bicycle-shed_effect) and acrimony." Sadly, an example of this can be found in the current discussion of dropping Python 3.8 support in https://github.com/sagemath/sage/pull/35404 with emotions running so high that sage-abuse had to step in. Adopting a version policy would prevent such discussions.
 
-- The main idea of NEP 29 is to have a community-wide standard. It is followed by many scientific packages such as Scipy, Matplotlib, IPython, Jupyter, Pandas, scikit, astropy, cuda, cirq, jax, pytorch among others. The adoption of NEP 29 will harmonize Sage's deprecation policy with these other major libraries.
+- The main idea of NEP 29 is to have a community-wide standard. It is followed by many scientific packages (examples listed above). The adoption of NEP 29 will harmonize Sage's deprecation policy with these other major libraries.
 
 - The faster drop schedule will free developer resources (less systems to test) and potentially increase developer productivity as it allows us to use newer language features.
 
@@ -71,7 +74,7 @@ While we make our best effort to support the latest version of Python, we cannot
 
 - The faster drop schedule might be inconvenient for users who rely on older Python versions. To some extend this is remedied by our python install package, and relatively straightforward upgrade paths on most system. One should also note that users relying on other scientific python packages are likely forced to upgrade anyway, since these other packages likely follow NEP 29.
 
-- By following a given policy, we would loose some flexibility. 
+- By following a given policy, we would lose some flexibility. 
 
 - The NEP 29 drop schedule is much faster than the EOL schedule of Python itself or what common Linux distributions provide by default. For example, Python 3.8 is supported until 2024-10, but NEP 29 already drops it 2023-04. On the other hand, adhering to the slow EOL schedule would prevent us to updating dependencies that follow NEP 29 or other faster drop schedules.
 
