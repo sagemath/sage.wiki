@@ -26,13 +26,30 @@ An example for a PR dropping Python 3.8 can be found at https://github.com/sagem
 
 ## Past and current practice of the SageMath project
 
+### Schedule
+
 - The capability of the Sage distribution to use a system- (or user-) provided Python interpreter is relatively new; it was released as part in [Sage 9.1](https://wiki.sagemath.org/ReleaseTours/sage-9.1) (May 2020). 
 Until then, the Sage library had supported exactly one Python minor version, namely the one that the Sage distribution shipped. In an upgrade ticket (such as [#25680](https://github.com/sagemath/sage/issues/25680) for 3.7.x from 3.6.x), the library would be ported to the new version, support for the old version abandoned, and the `python3` package upgraded. Sage 9.1 only supported using the same minor version of Python as was shipped in the distribution, namely 3.7.x.
 - Sage 9.2 (Oct 2020) [restored support for system Python 3.6.x and added support for Python 3.8.x and 3.9.x](https://wiki.sagemath.org/ReleaseTours/sage-9.2#Support_for_Python_3.6.2C_3.8.2C_and_3.9_added).
 - Sage 9.4 (Aug 2021) [dropped support for Python 3.6 again](https://wiki.sagemath.org/ReleaseTours/sage-9.4). 
-At this time, the [EOL of Python 3.6](https://endoflife.date/python) was just a few months away (Dec 2021). [This enabled many upgrades] (https://wiki.sagemath.org/ReleaseTours/sage-9.4#NumPy_and_SciPy explains) (including NumPy and SciPy that had been released in early 2021. The release tour points to a specific motivating feature in SciPy.
+At this time, the [EOL of Python 3.6](https://endoflife.date/python) was just a few months away (Dec 2021). [This enabled many upgrades] (https://wiki.sagemath.org/ReleaseTours/sage-9.4#NumPy_and_SciPy) (including NumPy and SciPy that had been released in early 2021. The release tour points to a specific motivating feature in SciPy.
 - We dropped support for Python 3.7 a bit faster, in Sage 9.7 (Sep 2022). 
 - [Python 3.8 was released](https://endoflife.date/python) not 1 year after Python 3.7, but rather 1 year and 4 months; likewise for the EOLs. The same drop speed (relative to EOL) that we used for Python 3.7 would point to a Sage release with release date in December 2023 or January 2024.
+
+### Factors
+
+The main driver for Python version support changes in SageMath has been the desire to upgrade key upstream packages, either 
+- for needed platform support, 
+- for supporting a new Python version, 
+- for interest in new features, or
+- for the benefit of downstream packagers of Sage, 
+or a combination of these.
+
+On the other hand, interest in new language/library features of new Python versions has been very limited. 
+
+### Decision Making
+
+
 
 ## List (but not quantification) of costs of keeping support for an older Python version
 
@@ -96,7 +113,7 @@ While we make our best effort to support the latest version of Python, we cannot
 
 - The NEP 29 drop schedule is much faster than the EOL schedule of Python itself or what common Linux distributions provide by default. For example, Python 3.8 is supported until 2024-10, but NEP 29 already drops it 2023-04. On the other hand, adhering to the slow EOL schedule would prevent us to updating dependencies that follow NEP 29 or other faster drop schedules.
 
-- In Sage, we only have one line of releases. Hence users who want any bug fixes need to use our latest version. In contrast, just like Python itself, many other projects have at least two separate branches: A branch on which the cutting edge development takes place (new features etc.), and a branch from which maintenance updates are made. In principal, we could also use our `master` branch as a basis for similar hotfix-releases.
+- In Sage, we only have one line of releases. Hence users who want any bug fixes need to use our latest version. In contrast, just like Python itself, many other projects have at least two separate branches: A branch on which the cutting edge development takes place (new features etc.), and a branch from which maintenance updates are made. In principle, we could also use our `master` branch as a basis for similar hotfix releases.
 
 - Sage is downstream of lots of Python packages; before we can offer support for a new version of Python, we often have to wait until all or most of our dependencies provide support for that new version. 
 
