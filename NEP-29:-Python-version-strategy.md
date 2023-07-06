@@ -30,11 +30,10 @@ An example for a PR dropping Python 3.8 can be found at https://github.com/sagem
 Until then, the Sage library had supported exactly one Python minor version, namely the one that the Sage distribution shipped. In an upgrade ticket (such as https://github.com/sagemath/sage/issues/25680 for 3.7.x from 3.6.x), the library would be ported to the new version, support for the old version abandoned, and the `python3` package upgraded.
 - In Sage 9.1, we still only supported using the same minor version of Python as was shipped in the distribution, namely 3.7.x.
 - Sage 9.2 (Oct 2020) [restored support for system Python 3.6.x and added support for Python 3.8.x and 3.9.x](https://wiki.sagemath.org/ReleaseTours/sage-9.2#Support_for_Python_3.6.2C_3.8.2C_and_3.9_added).
-- Sage 9.4 (Aug 2021) [
-In https://github.com/sagemath/sage/issues/30551, support for dropped support for Python 3.6 again. It was merged in Sage 9.4 (August 2021, https://wiki.sagemath.org/ReleaseTours/sage-9.4). At this time, the [EOL of Python 3.6](https://endoflife.date/python) was just a few months away (Dec 2021). And, as https://wiki.sagemath.org/ReleaseTours/sage-9.4#NumPy_and_SciPy explains, this enabled many upgrades (including NumPy and SciPy that had been released in early 2021. And the release tour points to a specific motivating feature in SciPy.
+- Sage 9.4 (Aug 2021) [dropped support for Python 3.6 again](https://wiki.sagemath.org/ReleaseTours/sage-9.4). 
+At this time, the [EOL of Python 3.6](https://endoflife.date/python) was just a few months away (Dec 2021). [This enabled many upgrades] (https://wiki.sagemath.org/ReleaseTours/sage-9.4#NumPy_and_SciPy explains) (including NumPy and SciPy that had been released in early 2021. The release tour points to a specific motivating feature in SciPy.
 - We dropped support for Python 3.7 a bit faster, in Sage 9.7 (Sep 2022). 
-Moreover, [Python 3.8 was released](https://endoflife.date/python) not 1 year after Python 3.7, but rather 1 year and 4 months; likewise for the EOLs. (Only after the Python 3.8 release, a yearly release schedule was adopted.) So even the mechanical argument "we did the last drop 1 year ago, so let's do it now" falls flat. It just does not match the facts.
-- The same drop speed (relative to EOL) that we used for Python 3.7 would point to a Sage release with release date in December 2023 or January 2024 (Sage 10.2?).
+- [Python 3.8 was released](https://endoflife.date/python) not 1 year after Python 3.7, but rather 1 year and 4 months; likewise for the EOLs. The same drop speed (relative to EOL) that we used for Python 3.7 would point to a Sage release with release date in December 2023 or January 2024.
 
 ## List (but not quantification) of costs of keeping support for an older Python version
 
