@@ -14,6 +14,9 @@ NEP 29 is followed by many scientific packages such as SciPy, Matplotlib, IPytho
 ## What happens when we drop support for a version of Python
 
 
+## Past and current practice of the SageMath project
+
+
 
 # Proposals
 
