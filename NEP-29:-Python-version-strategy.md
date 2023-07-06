@@ -27,8 +27,7 @@ An example for a PR dropping Python 3.8 can be found at https://github.com/sagem
 ## Past and current practice of the SageMath project
 
 - The capability of the Sage distribution to use a system- (or user-) provided Python interpreter is relatively new; it was released as part in [Sage 9.1](https://wiki.sagemath.org/ReleaseTours/sage-9.1) (May 2020). 
-Until then, the Sage library had supported exactly one Python minor version, namely the one that the Sage distribution shipped. In an upgrade ticket (such as https://github.com/sagemath/sage/issues/25680 for 3.7.x from 3.6.x), the library would be ported to the new version, support for the old version abandoned, and the `python3` package upgraded.
-- In Sage 9.1, we still only supported using the same minor version of Python as was shipped in the distribution, namely 3.7.x.
+Until then, the Sage library had supported exactly one Python minor version, namely the one that the Sage distribution shipped. In an upgrade ticket (such as [#25680](https://github.com/sagemath/sage/issues/25680) for 3.7.x from 3.6.x), the library would be ported to the new version, support for the old version abandoned, and the `python3` package upgraded. Sage 9.1 only supported using the same minor version of Python as was shipped in the distribution, namely 3.7.x.
 - Sage 9.2 (Oct 2020) [restored support for system Python 3.6.x and added support for Python 3.8.x and 3.9.x](https://wiki.sagemath.org/ReleaseTours/sage-9.2#Support_for_Python_3.6.2C_3.8.2C_and_3.9_added).
 - Sage 9.4 (Aug 2021) [dropped support for Python 3.6 again](https://wiki.sagemath.org/ReleaseTours/sage-9.4). 
 At this time, the [EOL of Python 3.6](https://endoflife.date/python) was just a few months away (Dec 2021). [This enabled many upgrades] (https://wiki.sagemath.org/ReleaseTours/sage-9.4#NumPy_and_SciPy explains) (including NumPy and SciPy that had been released in early 2021. The release tour points to a specific motivating feature in SciPy.
