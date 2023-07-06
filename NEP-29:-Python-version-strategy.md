@@ -2,7 +2,17 @@ This page discusses the specifics adopting [NEP 29](https://numpy.org/neps/nep-0
 
 # Undisputed facts
 
-- The idea of NEP 29 is to define a schedule of supporting versions of Python (and of NumPy/SciPy) that is faster than the end-of-life schedule of the Python project and is suitable as a standard for the scientific Python community. It is motivated by the fast pace of progress in scientific software development and the desire to be able to use new features of Python (and of NumPy/SciPy) in published projects. NEP 29 is followed by many scientific packages such as SciPy, Matplotlib, IPython, Jupyter, Pandas, scikit, astropy, cuda, cirq, jax, pytorch among others.
+## What is NEP 29
+
+The idea of NEP 29 is to define a schedule of supporting versions of Python (and of NumPy/SciPy) that is faster than the end-of-life schedule of the Python project and is suitable as a standard for the scientific Python community. It is motivated by the fast pace of progress in scientific software development and the desire to be able to use new features of Python (and of NumPy/SciPy) in published projects. 
+
+NEP 29 is followed by many scientific packages such as SciPy, Matplotlib, IPython, Jupyter, Pandas, scikit, astropy, cuda, cirq, jax, pytorch among others.
+
+## What it means for SageMath to "support" a version of Python
+
+
+## What happens when we drop support for a version of Python
+
 
 
 # Proposals
