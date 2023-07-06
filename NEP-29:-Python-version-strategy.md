@@ -144,6 +144,7 @@ It is invalid to suggest that the burden is reversed, for example by demanding t
 
 # Alternatives
 
+(TBD: It's not neutral to call it "Ad-Hoc"; "there are no objective evaluations" attacks an exaggerated standard; and nobody has proposed the two other policies other than as *factors* in decision making. Fold it into the description of current practices above.)
 
 ## Ad-Hoc version support
 Evaluate whether to increase the minimum version of Python supported at the beginning of each release cycle (this is the roughly the current practice). That this is not working very well can be seen in the discussion of https://github.com/sagemath/sage/pull/35404. One of the main issues is that there are no objective evaluations for the negative impact that users will experience by the version support drop versus the positive gains we developer gain for easier maintainability, reduced overhead etc. 
