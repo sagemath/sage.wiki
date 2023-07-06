@@ -60,7 +60,7 @@ The following factors have been considered:
 
 ### Decision Making
 
-
+TBD
 
 ## List (but not quantification) of costs of keeping support for an older Python version
 
@@ -119,6 +119,8 @@ It is invalid to suggest that the burden is reversed, for example by demanding t
 
 # Discussion
 
+(TBD: expand, cover prop 2. –mkoeppe)
+
 ## Advantages of proposal 1
 
 - The current practice in Sage is to evaluate whether to increase the minimum version of Python supported at the beginning of each release cycle. With regard to such a practice, the NEP 29 policy remarks "As there is no objective threshold to when the minimum version should be dropped, it is easy for these version support discussions to devolve into [bike shedding](https://en.wikipedia.org/wiki/Wikipedia:Avoid_Parkinson%27s_bicycle-shed_effect) and acrimony." Sadly, an example of this can be found in the current discussion of dropping Python 3.8 support in https://github.com/sagemath/sage/pull/35404 with emotions running so high that sage-abuse had to step in. Adopting a version policy would prevent such discussions.
@@ -131,7 +133,7 @@ It is invalid to suggest that the burden is reversed, for example by demanding t
 
 - One of the main goals of NEP 29 is to improve downstream project planning by having a community-wide standard. This is currently not very relevant for us as Sage is currently upstream of nothing except for some user packages. With the modularization effort, this may change in the future.
 
-# Disadvantages
+## Disadvantages
 
 - The faster drop schedule might be inconvenient for users who rely on older Python versions. To some extend this is remedied by our python install package, and relatively straightforward upgrade paths on most system. One should also note that users relying on other scientific python packages are likely forced to upgrade anyway, since these other packages likely follow NEP 29.
 
@@ -143,18 +145,18 @@ It is invalid to suggest that the burden is reversed, for example by demanding t
 
 - Sage is downstream of lots of Python packages; before we can offer support for a new version of Python, we often have to wait until all or most of our dependencies provide support for that new version. 
 
-# Alternatives
+## Alternatives
 
-(TBD: It's not neutral to call it "Ad-Hoc"; "there are no objective evaluations" attacks an exaggerated standard; and nobody has proposed the two other policies other than as *factors* in decision making. Fold it into the description of current practices above.)
+(TBD: It's not neutral to call it "Ad-Hoc"; "there are no objective evaluations" attacks an exaggerated standard; and nobody has proposed the two other policies other than as *factors* in decision making. Fold it into the description of current practices above. –mkoeppe)
 
-## Ad-Hoc version support
+### Ad-Hoc version support
 Evaluate whether to increase the minimum version of Python supported at the beginning of each release cycle (this is the roughly the current practice). That this is not working very well can be seen in the discussion of https://github.com/sagemath/sage/pull/35404. One of the main issues is that there are no objective evaluations for the negative impact that users will experience by the version support drop versus the positive gains we developer gain for easier maintainability, reduced overhead etc. 
 
-## Following the version policy of other dependencies
+### Following the version policy of other dependencies
 Drop support of a Python version whenever one of our dependencies does so. Since many of the essential dependencies of sage are following NEP 29 already, this would effectively amount to a NEP 29 drop schedule shifted by a few months (the time it takes for the other dependencies to release a new version).
 Moreover, we would give control over the version policy to the version policy of dependencies. For example, if a dependency follows a very narrow Python version policy it might be preferable to still use older versions of that dependency rather than following a similar narrow Python version policy.
 
-## Following the default distribution of major Linux distributions
+### Following the default distribution of major Linux distributions
 The policy could be to support the version of Python that ships by default in the latest Ubuntu LTS or CentOS/RHEL release. However, we would still have to standardize across the community which distribution to follow. By following the versions supported by major Linux distributions, we are giving up technical control of our projects to external organizations that may have different motivations and concerns than we do.
 
 
