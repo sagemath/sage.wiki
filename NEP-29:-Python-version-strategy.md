@@ -74,10 +74,10 @@ List of PRs with changes to supported system version of python3 and other packag
 - #34857 Giac >= 1.9
 - #34268 R >= 3.5
 - #34266 GCC >= 8
-- #33316 GCC >= 6.3
+- [#33316](https://github.com/sagemath/sage/issues/33316) GCC >= 6.3: opened Feb 2022, 4 participants, elements of the discussion: Debian 9 LTS supported to Jul 2022; merged Jun 2022 (early 9.7).
 - #32937 Python >= 3.8
 - #33116 FreeType >= 2.8
-- #32580 OpenSSL >= 1.1.1
+- [#32580](https://github.com/sagemath/sage/issues/32580) OpenSSL >= 1.1.1: opened Sep 2021, 3 participants, merged Oct 2021.
 - [#31069](https://github.com/sagemath/sage/issues/31069)[#31525](https://github.com/sagemath/sage/issues/31525) FLINT >= 2.6: opened Dec 2020/Mar 2021, "too disruptive for Sage 9.3", marked "merge in 9.4 only"; merged Jul 2021.
 - [#30551](https://github.com/sagemath/sage/issues/30551) Python >= 3.7: opened Sep 2020, 5 participants, elements of the discussion: NEP29 schedule, SciPy/NumPy/NetworkX drop schedule, Ubuntu 18.04's default Python, availability of newer Python in installable packages or pyenv; merged May 2021.
 - #29462 nauty >= 2.6
