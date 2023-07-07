@@ -4,7 +4,9 @@ This page discusses the specifics of adopting [NEP 29](https://numpy.org/neps/ne
 
 ## What NEP 29 is
 
-NEP 29 defines a schedule of supporting versions of Python (and of NumPy/SciPy) that is faster than the end-of-life schedule of the Python project and is intended to be suitable as a standard for the scientific Python community. It is motivated by the fast pace of progress in scientific software development and the desire to be able to use new features of Python (and of NumPy/SciPy) in published projects. 
+NEP 29 defines a [schedule of supporting versions of Python](https://numpy.org/neps/nep-0029-deprecation_policy.html#support-table) (and of NumPy/SciPy) that is faster than the end-of-life schedule of the Python project and is intended to be suitable as a standard for the scientific Python community. It is motivated by the fast pace of progress in scientific software development and the desire to be able to use new features of Python (and of NumPy/SciPy) in published projects. 
+
+NEP 29 includes a [sample statement](https://numpy.org/neps/nep-0029-deprecation_policy.html#implementation) that it suggests projects to adopt in their development guidelines.
 
 ## Which projects follow NEP 29
 
@@ -57,7 +59,7 @@ The main driver for Python version support changes in SageMath has been the desi
 
 or a combination of these.
 
-On the other hand, interest in new language/library features of new Python versions has been very limited. 
+On the other hand, interest in [new language/library features of new Python versions](https://github.com/sagemath/sage/issues/29756) has been very limited. 
 
 The following factors have been considered:
 - What is provided as the default Python on various distributions.
