@@ -67,7 +67,20 @@ The following factors have been considered:
 
 ### Decision Making
 
-TBD
+List of PRs with changes to supported system version of python3 and other packages (`git log --first-parent build/pkgs/*/{spkg-configure.m4,install-requires.txt}`):
+
+- #34857 Giac >= 1.9
+- #34268 R >= 3.5
+- #34266 GCC >= 8
+- #33316 GCC >= 6.3
+- #32937 Python >= 3.8
+- #33116 FreeType >= 2.8
+- #32580 OpenSSL >= 1.1.1
+- #31525 FLINT >= 2.6
+- [#30551](https://github.com/sagemath/sage/issues/30551) Python >= 3.7: opened Sep 2020, 5 participants, elements of the discussion: NEP29, Ubuntu 18.04's default Python, availability of newer Python in installable packages or pyenv; merged May 2021.
+- #29462 nauty >= 2.6
+- #28380 givaro >= 4.1.1
+
 
 ## List (but not quantification) of costs of keeping support for an older Python version
 
