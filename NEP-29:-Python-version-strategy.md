@@ -39,7 +39,7 @@ An example for a PR dropping Python 3.8 can be found at https://github.com/sagem
 - Sage 9.2 (Oct 2020) [restored support for system Python 3.6.x and added support for Python 3.8.x and 3.9.x](https://wiki.sagemath.org/ReleaseTours/sage-9.2#Support_for_Python_3.6.2C_3.8.2C_and_3.9_added). (Thus it conformed to NEP 29 but additionally supported 3.6.)
 - Sage 9.4 (Aug 2021) [dropped support for Python 3.6 again](https://wiki.sagemath.org/ReleaseTours/sage-9.4). 
 At this time, the [EOL of Python 3.6](https://endoflife.date/python) and the [NEP 29 drop of Python 3.7](https://numpy.org/neps/nep-0029-deprecation_policy.html#support-table) were just a few months away (Dec 2021). 
-- We dropped support for Python 3.7 a bit faster, in Sage 9.7 (Sep 2022). It would have been conforming to NEP 29 to already drop it in [Sage 9.5](https://wiki.sagemath.org/ReleaseTours/sage-9.5) (Jan 2022).
+- We dropped support for Python 3.7 a bit faster, in Sage 9.7 (Sep 2022); the [EOL of Python 3.7 was Jun 2023](https://endoflife.date/python). It would have been conforming to NEP 29 to already drop it in [Sage 9.5](https://wiki.sagemath.org/ReleaseTours/sage-9.5) (Jan 2022).
 - [Python 3.8 was released](https://endoflife.date/python) not 1 year after Python 3.7, but rather 1 year and 4 months; likewise for the EOLs. The same drop speed (relative to EOL) that we used for Python 3.7 would mean to drop Python 3.8 in a Sage release with release date in December 2023 or January 2024. (NEP 29 dropped Python 3.8 in Apr 2023.)
 
 ### Factors
