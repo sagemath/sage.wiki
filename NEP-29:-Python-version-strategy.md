@@ -72,9 +72,9 @@ TBD expand
 List of PRs with changes to supported system version of python3 and other packages (`git log --first-parent build/pkgs/*/{spkg-configure.m4,install-requires.txt}`):
 
 - #34857 Giac >= 1.9
-- #34268 R >= 3.5
-- #34266 GCC >= 8
-- [#33316](https://github.com/sagemath/sage/issues/33316) GCC >= 6.3: opened Feb 2022, 4 participants, elements of the discussion: Debian 9 LTS supported to Jul 2022; merged Jun 2022 (early 9.7).
+- #34268 R >= 3.5: opened Aug 2022, 6 participants, elements of the discussion: the dropped support for old LTS platforms, whether to do >= 4.0, user base of SageMathCell; merged Oct 2022. 
+- #34266 GCC >= 8: opened Aug 2022, 2 participants, held to beginning of 9.8 cycle; merged Sep 2022.
+- [#33316](https://github.com/sagemath/sage/issues/33316) GCC >= 6.3: opened Feb 2022 (as prereq of [numpy/scipy/networkx](https://github.com/sagemath/sage/issues/32423), [givaro/fflas-ffpack/linbox](https://github.com/sagemath/sage/issues/32959), [normaliz/e-antic](https://github.com/sagemath/sage/issues/31588) upgrades discussed since 2021), 4 participants, elements of the discussion: Debian 9 LTS supported to Jul 2022; merged Jun 2022 (early 9.7).
 - #32937 Python >= 3.8
 - #33116 FreeType >= 2.8
 - [#32580](https://github.com/sagemath/sage/issues/32580) OpenSSL >= 1.1.1: opened Sep 2021, 3 participants, merged Oct 2021.
