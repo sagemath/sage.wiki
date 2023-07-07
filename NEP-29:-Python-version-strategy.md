@@ -109,7 +109,7 @@ The SageMath project is lucky to have dedicated contributors who have the expert
 
 ### What this means in practice
 
-When a new Python version 3.x is on the horizon, developers should:
+When a new Python version 3.z is on the horizon, developers should:
 - open an issue or draft PR titled "Drop support for Python 3.x" with no milestone set;
 - use this issue / draft PR as a dependency for other issues / PRs;
 - organize the benefits vs. costs of dropping the support on the issue / draft PR;
