@@ -65,7 +65,7 @@ The following factors have been considered:
 - What is provided as the default Python on various distributions.
 - What is available as an installable package on various distributions.
 
-TBD expand
+TBD expand, incorporate material from last section
 
 ### Decision Making
 
@@ -88,11 +88,14 @@ List of PRs with changes to supported system version of python3 and other packag
 - the cost for developers to stay informed about upstream projects, platforms to support, and their timelines
 - the cost for developers to participate in technical discussions
 - the cost for developers and release manager to monitor whether SageMath continues to work with the versions of upstream projects and platforms that are intended to be supported
+- the cost for developers / release managers to maintain more than 1 branch from which releases are made
 - the cost for developers to fix problems that newly arise with old supported versions of upstream projects / platforms
 - the cost for developers to prepare SageMath to work with new versions of upstream projects and platforms
 - the cost for developers to write the more complicated code that is necessary for the versions that are intended to be supported
 - the cost for developers and community members to give installation help or respond to other support questions
-- the cost for users to upgrade their OS distribution, or to build packages from source 
+- the cost for users to upgrade their OS distribution and to familiarize themselves with the upgraded distribution
+- the cost for users to build packages from source that could previously be taken from the system
+- the cost for users to port custom software to a newer Python version on a schedule
 
 (more TBD)
 
