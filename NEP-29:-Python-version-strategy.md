@@ -137,7 +137,7 @@ When a new Python version 3.z is on the horizon, developers should:
 - engage in a discussion that weighs the costs vs. benefits, specific to a given point in time / a planned SageMath release 1s.t;
 - when the development cycle leading to the release 1s.t has started, label the PR "positive review"; then the Release Manager's scripts will merge the PR in the next batch.
 
-As with all PRs in the SageMath project, the burden of building a case that the PR is an improvement for SageMath is on the PR author. In the case of PRs that drop support for a Python version or system configuration, usually all participants in a discussion are actually in favor of dropping support at some point the future. The review discussion is regarding the specifics of the timing of it.
+As with all PRs in the SageMath project, the burden of building a case that the PR is an improvement for SageMath is on the PR author. (TBD: expand and refer back to current practice) In the case of PRs that drop support for a Python version or system configuration, usually all participants in a discussion are actually in favor of dropping support at some point the future. The review discussion is regarding the specifics of the timing of it.
 
 It is invalid to suggest that the burden is reversed, for example by demanding that the PR has to be approved and merged immediately because the work has been done already; or that the reviewer first has to build a detailed case against it; or to demand that the PR has to be approved because the discussion of it wastes developer time.
 
