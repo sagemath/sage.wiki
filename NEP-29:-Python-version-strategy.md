@@ -52,21 +52,21 @@ An example for a PR dropping Python 3.8 can be found at https://github.com/sagem
 At this time, the [EOL of Python 3.6](https://endoflife.date/python) and the [NEP 29 drop of Python 3.7](https://numpy.org/neps/nep-0029-deprecation_policy.html#support-table) were just a few months away (Dec 2021). 
 - We dropped support for Python 3.7 a bit faster, in Sage 9.7 (Sep 2022); the [EOL of Python 3.7 was Jun 2023](https://endoflife.date/python). It would have been conforming to NEP 29 to already drop it in [Sage 9.5](https://wiki.sagemath.org/ReleaseTours/sage-9.5) (Jan 2022). 
 
-  Comment by Tobias: This is a bit misleading. It was probably not clear at the beginning of the release cycle that 9.5 will be released in Jan 2022 and thus 3.7 would have most likely be dropped at the beginning of the release cycle of sage 9.6
+  *Comment by Tobias:* This is a bit misleading. It was probably not clear at the beginning of the release cycle that 9.5 will be released in Jan 2022 and thus 3.7 would have most likely be dropped at the beginning of the release cycle of sage 9.6
 
-  Comment by mkoeppe: I don't recall any expectation that 9.5 would be ready before the Dec 2021 NEP 29 drop date, but there is little value in debating this. But I think this illustrates that there is a need of further clarification of Proposal 1; and an elaboration of what it means for other projects to "follow NEP 29" (marked TBD above). NumPy/SciPy have about 6 months of development cycle for a new minor release; they drop support on their development branch *before* the NEP 29 drop date.
+  *Comment by mkoeppe:* I don't recall any expectation that 9.5 would be ready before the Dec 2021 NEP 29 drop date, but there is little value in debating this. But I think this illustrates that there is a need of further clarification of Proposal 1; and an elaboration of what it means for other projects to "follow NEP 29" (marked TBD above). NumPy/SciPy have about 6 months of development cycle for a new minor release; they drop support on their development branch *before* the NEP 29 drop date.
 
 - [Python 3.8 was released](https://endoflife.date/python) not 1 year after Python 3.7, but rather 1 year and 4 months; likewise for the EOLs. The same drop speed (relative to EOL) that we used for Python 3.7 would mean to drop Python 3.8 in a Sage release with release date in December 2023 or January 2024. (NEP 29 dropped Python 3.8 in Apr 2023.)
 
 ### Factors
 
-The main driver for Python version support changes in SageMath has been the desire to upgrade key upstream packages, either 
+The main driver for Python version support changes in SageMath has been the desire to upgrade key upstream packages in the SageMath distribution, either 
 - for needed platform support (CPU architecture variants, OS versions, compilers), 
 - for supporting a new Python version, 
 - for interest in new features (e.g., the upgrade of SciPy, released in early 2021, in Sage 9.4, was [motivated by a specific feature](https://wiki.sagemath.org/ReleaseTours/sage-9.4#NumPy_and_SciPy)), or
 - for the benefit of downstream packagers of Sage, 
 
-or a combination of these.
+or a combination of these. There is a very wide range of how complicated a package upgrade is. Because of the wide platform support that SageMath offers, we often run into portability problems that upstream is not aware of. As an example on the upper end, the [upgrade ticket of SciPy to 1.9.x](https://github.com/sagemath/sage/issues/34081) was opened in Jun 2022 (when the scipy rc was released) but it took until Nov 2022 for it to be ready for merging.
 
 On the other hand, interest in [new language/library features of new Python versions](https://github.com/sagemath/sage/issues/29756) has been very limited. 
 
@@ -128,8 +128,9 @@ We follow the guidelines outlined in [NEP 29](https://numpy.org/neps/nep-0029-de
 
 The drop schedule for Python versions is as follows:
 
-    Support for Python 3.9 (initially released in October 2020) is dropped in April 2024.
-    Support for Python 3.10 (initially released in October 2021) is dropped in April 2025.
+> Support for Python 3.9 (initially released in October 2020) is dropped in April 2024.
+>
+> Support for Python 3.10 (initially released in October 2021) is dropped in April 2025.
 
 While we make our best effort to support the latest version of Python, we cannot guarantee that our software works with the latest version at all times. This is due to the fact that new versions of Python may introduce breaking changes or other issues that we cannot anticipate. By following this policy, we aim to provide our users with a stable and reliable software experience, while also keeping up with the latest developments in the Python ecosystem.
 
