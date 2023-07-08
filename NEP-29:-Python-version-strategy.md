@@ -6,7 +6,16 @@ This page discusses the specifics of adopting [NEP 29](https://numpy.org/neps/ne
 
 NEP 29 defines a [schedule of supporting versions of Python](https://numpy.org/neps/nep-0029-deprecation_policy.html#support-table) (and of NumPy/SciPy) that is faster than the end-of-life schedule of the Python project and is intended to be suitable as a standard for the scientific Python community. It is motivated by the fast pace of progress in scientific software development and the desire to be able to use new features of Python (and of NumPy/SciPy) in published projects. 
 
-NEP 29 includes a [sample statement](https://numpy.org/neps/nep-0029-deprecation_policy.html#implementation) that it suggests projects to adopt in their development guidelines.
+NEP 29 includes a [sample statement](https://numpy.org/neps/nep-0029-deprecation_policy.html#implementation) that it suggests projects to adopt in their development guidelines:
+
+> This project supports:
+>
+> - All minor versions of Python released 42 months prior to the project, and at minimum the two latest minor versions.
+> - All minor versions of numpy released in the 24 months prior to the project, and at minimum the last three minor versions.
+>
+> In setup.py, the python_requires variable should be set to the minimum supported version of Python. All supported minor versions of Python should be in the test matrix and have binary artifacts built for the release.
+>
+> Minimum Python and NumPy version support should be adjusted upward on every major and minor release, but never on a patch release.
 
 ## Which projects follow NEP 29
 
