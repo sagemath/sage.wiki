@@ -103,6 +103,8 @@ List of PRs with changes to supported system version of python3 and other packag
 
 - To document the SageMath project's intentions to be a member of the scientific Python community.
 
+- To manage expectations regarding compatiblity; in particular to make clear that the project does not have the obligation to support all Python versions all the way to their EOL (which has never been the project's practice).
+
 - As the SageMath project has been opening itself to the wider Python community, setting clear project policies can reduce the risk that participants in a discussion engage in abusive conduct.
 
 # Proposals
