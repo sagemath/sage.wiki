@@ -200,4 +200,9 @@ The policy could be to support the version of Python that ships by default in th
 
 # References
 
-Links to previous discussions (TBD)
+Links to the previous discussions regarding NEP 29 in the SageMath community:
+- [#30384](https://github.com/sagemath/sage/issues/30384) (Aug 2020-Jan 2022)
+- https://groups.google.com/g/sage-devel/c/j1cwbTU8aOU (Feb 2023–May 2023)
+- [#35403](https://github.com/sagemath/sage/pull/35403) (Mar 2023–Jun 2023)
+- https://groups.google.com/g/sage-devel/c/3Zoq0CNE1hE (May 2023)
+- https://groups.google.com/g/sage-devel/c/sVeu16vaEqo (May 2023–)
