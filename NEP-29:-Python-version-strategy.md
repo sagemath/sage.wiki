@@ -126,7 +126,7 @@ While we make our best effort to support the latest version of Python, we cannot
 
 We emphasize that the SageMath project uses the interpretation that NEP 29 only defines the minimum supported Python version. As the NEP 29 document contains example language such as "Support for Python 3.9 (initially released in October 2020) is dropped in April 2024" that could be read as prescriptive, the SageMath project clarifies that it is invalid for a developer to demand that we drop support immediately at the stated time.
 
-The SageMath project is lucky to have dedicated contributors who have the expertise to make well balanced decisions on version support questions.
+The SageMath project is fortunate to have dedicated contributors with the expertise and professionalism to discuss version support questions and reach well balanced decisions.
 
 ### What this means in practice
 
