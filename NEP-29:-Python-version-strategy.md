@@ -83,7 +83,18 @@ List of PRs with changes to supported system version of python3 and other packag
 - [#29462](https://github.com/sagemath/sage/issues/29462) nauty >= 2.6: opened Apr 2020, 2 participants; merged Apr 2020.
 
 
-## List (but not quantification) of costs of keeping support for an older Python version
+## List (but not quantification) of costs, risks, and benefits of version support policies
+
+- the cost for developers to stay informed about upstream projects, platforms to support, and their timelines
+- the cost for developers to participate in technical discussions
+- the cost for developers and release manager to monitor whether SageMath continues to work with the versions of upstream projects and platforms that are intended to be supported
+- the cost for developers to fix problems that newly arise with old supported versions of upstream projects / platforms
+- the cost for developers to prepare SageMath to work with new versions of upstream projects and platforms
+- the cost for developers to write the more complicated code that is necessary for the versions that are intended to be supported
+- the cost for developers and community members to give installation help or respond to other support questions
+- the cost for users to upgrade their OS distribution, or to build packages from source 
+
+(more TBD)
 
 ## Why we should set a policy regarding Python version support
 
