@@ -17,6 +17,8 @@ NEP 29 includes a [sample statement](https://numpy.org/neps/nep-0029-deprecation
 >
 > Minimum Python and NumPy version support should be adjusted upward on every major and minor release, but never on a patch release.
 
+In this wording, "major", "minor", "patch" refer to the standard versioning scheme MAJOR.MINOR.PATCH such as [SciPy 1.11.1](https://pypi.org/project/scipy/#history). SageMath only uses MAJOR.MINOR (with rare exceptions, the most recent being 7.5.1 released in 2017).
+
 ## Which projects follow NEP 29
 
 NEP 29 is followed by many scientific packages such as SciPy, Matplotlib, IPython, Jupyter, Pandas, scikit, astropy, cuda, cirq, jax, pytorch among others.
