@@ -25,6 +25,12 @@ NEP 29 is followed by many scientific packages such as SciPy, Matplotlib, IPytho
 
 TBD: Expand with examples on what "following NEP 29" means for these projects. 
 
+- SciPy: Minor releases every 6 months; [policy](https://docs.scipy.org/doc/scipy/dev/core-dev/index.html#supported-python-and-numpy-versions): "For the general policy on dropping support [...], see [NEP 29](https://numpy.org/neps/nep-0029-deprecation_policy.html#nep29). The final decision on dropping support is always taken on the scipy-dev mailing list." 
+  - Last such scipy-dev posting seems to be: [dropping Python 3.6, Aug 2020](https://mail.python.org/archives/list/scipy-dev@python.org/message/ANKQZ6VQJ5Z5JKJD3TWQEUONN5RMTCBM/). Actual discussions happen on PRs that change [setup.py `python_minversion`](https://github.com/scipy/scipy/commits/main/setup.py)
+  - [scipy/scipy#13081](https://github.com/scipy/scipy/pull/13081) dropping Python 3.6 opened/merged Nov 2020 (NEP 29: Jun 2020) in main branch for anticipated Dec 2020 release of SciPy 1.6. 
+  - [scipy/scipy#14655](https://github.com/scipy/scipy/pull/14655) dropping Python 3.7 opened/merged Aug 2021 (NEP 29: Dec 2021) in main branch for anticipated Feb 2022 release of SciPy 1.8. (Continued to make patch releases 1.7.2, 1.7.3 in Nov 2021 that kept Python 3.7 support.)
+  - [scipy/scipy#17959](https://github.com/scipy/scipy/pull/17959) dropping Python 3.8 opened/merged Feb 2023 (NEP 29: Apr 2023) in main branch for anticipated Jun 2023 release of SciPy 1.11. 
+
 There are not many other documented policies. As said above, most scientific python projects follow NEP 29. Most projects in web development (e.g flask) seem to drop a version once it reaches EOL. Machine learning projects follow a similar EOL policy (e.g. tensorflow) or roughly follow NEP 29 (scikit-learn). Some end-user applications have even stricter version constraints then NEP 29 (e.g. home-assistant only supports the two latest minor releases).
 
 ## What it means for SageMath to "support" a version of Python
