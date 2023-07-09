@@ -19,7 +19,7 @@ NEP 29 includes a [sample statement](https://numpy.org/neps/nep-0029-deprecation
 
 In this wording, "major", "minor", "patch" refer to the standard versioning scheme MAJOR.MINOR.PATCH such as [SciPy 1.11.1](https://pypi.org/project/scipy/#history). SageMath only uses MAJOR.MINOR (with rare exceptions, [the most recent being 7.5.1 released in 2017](https://wiki.sagemath.org/ReleaseTours)).
 
-There is also [SPEC 0](https://scientific-python.org/specs/spec-0000/), which covers more packages and appears intended to supersede NEP 29.
+There is also [SPEC 0](https://scientific-python.org/specs/spec-0000/), which covers more packages and appears intended to supersede NEP 29. SPEC 0 uses the term "feature releases" instead of "minor releases" with the same intended meaning.
 
 ## Which projects follow NEP 29
 
