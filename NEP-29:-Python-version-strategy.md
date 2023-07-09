@@ -136,9 +136,7 @@ List of PRs with changes to supported system version of python3 and other packag
 
 There are two proposals of adding text to the [developer documentation](https://doc.sagemath.org/html/en/developer/coding_basics.html) as a policy on which Python versions are supported.
 
-## Proposed formulation 1 (Tobias as of 2023-07-06)
-
-(TBD: Find a short name to describe this policy, instead of using name of the proponent.)
+## Proposed formulation 1 (prescribes the faster NEP 29 drop schedule for the Sage project)
 
 We follow the guidelines outlined in [NEP 29](https://numpy.org/neps/nep-0029-deprecation_policy.html) for dropping support for older versions of Python. Specifically, we support all minor versions of Python released 42 months prior to the project, as well as the two latest minor versions. If at the anticipated release date of the next Sage version, a Python version is no longer included in this set, we usually drop support for it early in the release cycle.
 
@@ -158,9 +156,7 @@ The NEP 29 schedule is about one release cycle faster than the previous drops (e
 (TBD: I don't think estimate is correct; see timeline above. –mkoeppe)
 
 
-## Proposed formulation 2 (Matthias)
-
-(TBD: Find a short name to describe this policy, instead of using name of the proponent.)
+## Proposed formulation 2 (describes the NEP 29–compliant current practice of the Sage project)
 
 The SageMath project intends to support at least the following versions of Python:  all minor versions of Python released 42 months prior to the project's release, as well as the two latest minor versions. Hence SageMath intends to conform to [NEP 29](https://numpy.org/neps/nep-0029-deprecation_policy.html).
 
@@ -171,6 +167,8 @@ We emphasize that the SageMath project uses the interpretation that NEP 29 only 
 The SageMath project is fortunate to have dedicated contributors with the expertise and professionalism to discuss version support questions and reach well balanced decisions.
 
 ### What this means in practice
+
+Sage developers 
 
 When a new Python version 3.z is on the horizon, developers should:
 - open an issue / PR titled "Drop support for Python 3.x" with no milestone set;
@@ -229,8 +227,9 @@ The policy could be to support the version of Python that ships by default in th
 # References
 
 Links to the previous discussions regarding NEP 29 in the SageMath community:
-- [#30384](https://github.com/sagemath/sage/issues/30384) (Aug 2020-Jan 2022)
+- [#30384](https://github.com/sagemath/sage/issues/30384) (Aug 2020–Jan 2022)
 - https://groups.google.com/g/sage-devel/c/j1cwbTU8aOU (Feb 2023–May 2023)
 - [#35403](https://github.com/sagemath/sage/pull/35403) (Mar 2023–Jun 2023)
+- [#35404](https://github.com/sagemath/sage/pull/35404) (Mar 2023–May 2023)
 - https://groups.google.com/g/sage-devel/c/3Zoq0CNE1hE (May 2023)
 - https://groups.google.com/g/sage-devel/c/sVeu16vaEqo (May 2023–)
