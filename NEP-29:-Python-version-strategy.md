@@ -19,6 +19,8 @@ NEP 29 includes a [sample statement](https://numpy.org/neps/nep-0029-deprecation
 
 In this wording, "major", "minor", "patch" refer to the standard versioning scheme MAJOR.MINOR.PATCH such as [SciPy 1.11.1](https://pypi.org/project/scipy/#history). SageMath only uses MAJOR.MINOR (with rare exceptions, [the most recent being 7.5.1 released in 2017](https://wiki.sagemath.org/ReleaseTours)).
 
+There is also [SPEC 0](https://scientific-python.org/specs/spec-0000/), which covers more packages and appears intended to supersede NEP 29.
+
 ## Which projects follow NEP 29
 
 NEP 29 is followed by many scientific packages such as SciPy, Matplotlib, IPython, Jupyter, Pandas, scikit, astropy, cuda, cirq, jax, pytorch among others.
@@ -34,6 +36,8 @@ TBD: Expand with examples on what "following NEP 29" means for these projects.
 - Matplotlib: Minor releases 1-2 times per year, followed by patch releases. [policy](https://matplotlib.org/stable/devel/min_dep_policy.html#minimum-version-of-dependencies-policy): "Matplotlib follows NEP 29]." Latest release 3.7.2 (Jul 2023) still suports Python 3.7. [matplotlib/matplotlib#24919](https://github.com/matplotlib/matplotlib/pull/24919) dropping Python 3.8 opened/merged Jan 2023 (NEP 29: Apr 2023) in main branch leading to a future 3.8 release. (Continued to [release 3.7 in Feb 2023](https://pypi.org/project/matplotlib/#history), followed by patch releases.
 
 There are not many other documented policies. As said above, most scientific python projects follow NEP 29. Most projects in web development (e.g flask) seem to drop a version once it reaches EOL. Machine learning projects follow a similar EOL policy (e.g. tensorflow) or roughly follow NEP 29 (scikit-learn). Some end-user applications have even stricter version constraints then NEP 29 (e.g. home-assistant only supports the two latest minor releases).
+
+- Jupyter notebook [supports Python 3.8 in its main branch as of Jul 2023](https://github.com/jupyter/notebook/blob/main/pyproject.toml#L10); a [discussion of NEP 29](https://github.com/jupyter/notebook/issues/5538) did not lead to its adoption.
 
 The conda-forge distribution [dropped Python 3.7 in Oct 2022](https://github.com/conda-forge/conda-forge-pinning-feedstock/issues/2623) (NEP 29: Dec 2021) and still supports Python 3.8 as of Jul 2023. (The conda software itself [dropped Python 3.7 in May 2023](https://conda.io/projects/conda/en/latest/release-notes.html#id10).)
 
