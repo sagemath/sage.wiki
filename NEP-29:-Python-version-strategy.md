@@ -168,12 +168,11 @@ The SageMath project is fortunate to have dedicated contributors with the expert
 
 ### What this means in practice
 
-Sage developers 
-
-When a new Python version 3.z is on the horizon, developers should:
-- open an issue / PR titled "Drop support for Python 3.x" with no milestone set;
-- use this issue / PR as a dependency for other issues / PRs;
-- organize the benefits vs. costs of dropping the support on the issue / PR;
+The SageMath developers who engage in the maintenance of the Sage distribution and in downstream packaging of Sage in OS distributions are aware of the release schedules and version support policies of the upstream projects. Whenever a new version of a relevant package is on the horizon:
+- developers open an issue / PR for the upgrade of the package in the Sage distribution;
+- if the Sage library needs changes that add support for the new version, often these changes are put on a separate PR because it will be suitable for immediate merging; this is a dependency of the upgrade PR
+- if the package drops support for a Python version 3.x currently supported by SageMath, open an issue / PR titled "Drop support for Python 3.x" with no milestone set; this is a dependency of the upgrade PR
+- organize the benefits vs. costs of dropping the support on the "Drop support" issue / PR;
 - engage in a discussion that weighs the costs vs. benefits, specific to a given point in time / a planned SageMath release 1s.t;
 - when the development cycle leading to the release 1s.t has started, label the PR "positive review"; then the Release Manager's scripts will merge the PR in the next batch.
 
