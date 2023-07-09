@@ -35,7 +35,7 @@ TBD: Expand with examples on what "following NEP 29" means for these projects.
 
 There are not many other documented policies. As said above, most scientific python projects follow NEP 29. Most projects in web development (e.g flask) seem to drop a version once it reaches EOL. Machine learning projects follow a similar EOL policy (e.g. tensorflow) or roughly follow NEP 29 (scikit-learn). Some end-user applications have even stricter version constraints then NEP 29 (e.g. home-assistant only supports the two latest minor releases).
 
-The conda-forge distribution [dropped Python 3.7 in Oct 2022](https://github.com/conda-forge/conda-forge-pinning-feedstock/issues/2623) (NEP 29: Dec 2021) and still supports Python 3.8. (The conda software itself [dropped Python 3.7 in May 2023](https://conda.io/projects/conda/en/latest/release-notes.html#id10.)
+The conda-forge distribution [dropped Python 3.7 in Oct 2022](https://github.com/conda-forge/conda-forge-pinning-feedstock/issues/2623) (NEP 29: Dec 2021) and still supports Python 3.8 as of Jul 2023. (The conda software itself [dropped Python 3.7 in May 2023](https://conda.io/projects/conda/en/latest/release-notes.html#id10).)
 
 ## What it means for SageMath to "support" a version of Python
 
