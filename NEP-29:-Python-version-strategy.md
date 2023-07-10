@@ -166,7 +166,7 @@ We emphasize that the SageMath project uses the interpretation that NEP 29 only 
 
 On the other hand, the SageMath project also does not have the obligation to support all Python versions all the way to their end of life. 
 
-The SageMath project is fortunate to have dedicated contributors with the expertise and professionalism to discuss version support questions and reach well balanced decisions.
+The SageMath project is fortunate to have dedicated contributors with the expertise and professionalism to discuss version support questions on a high technical level and reach well balanced decisions.
 
 ### What this means in practice
 
