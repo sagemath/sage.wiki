@@ -66,7 +66,7 @@ An example for a PR dropping Python 3.8 can be found at https://github.com/sagem
 - Sage 9.2 (Oct 2020) [restored support for system Python 3.6.x and added support for Python 3.8.x and 3.9.x](https://wiki.sagemath.org/ReleaseTours/sage-9.2#Support_for_Python_3.6.2C_3.8.2C_and_3.9_added). (Thus it conformed to NEP 29 but additionally supported 3.6.)
 - Sage 9.4 (Aug 2021) [dropped support for Python 3.6 again](https://wiki.sagemath.org/ReleaseTours/sage-9.4). 
 At this time, the [EOL of Python 3.6](https://endoflife.date/python) and the [NEP 29 drop of Python 3.7](https://numpy.org/neps/nep-0029-deprecation_policy.html#support-table) were just a few months away (Dec 2021). 
-- We dropped support for Python 3.7 a bit faster, in Sage 9.7 (Sep 2022); the [EOL of Python 3.7 was Jun 2023](https://endoflife.date/python). It would have been conforming to NEP 29 to already drop it in [Sage 9.5](https://wiki.sagemath.org/ReleaseTours/sage-9.5) (Jan 2022). 
+- We dropped support for Python 3.7 a bit faster, [in Sage 9.7](https://github.com/sagemath/sage/wiki/Sage-9.7-Release-Tour#package-upgrades) (Sep 2022); the [EOL of Python 3.7 was Jun 2023](https://endoflife.date/python). It would have been conforming to NEP 29 to already drop it in [Sage 9.5](https://wiki.sagemath.org/ReleaseTours/sage-9.5) (Jan 2022). 
 
   *Comment by Tobias:* This is a bit misleading. It was probably not clear at the beginning of the release cycle that 9.5 will be released in Jan 2022 and thus 3.7 would have most likely be dropped at the beginning of the release cycle of sage 9.6
 
@@ -169,12 +169,12 @@ The SageMath project is fortunate to have dedicated contributors with the expert
 ### What this means in practice
 
 The SageMath developers who engage in the maintenance of the Sage distribution and in downstream packaging of Sage in OS distributions are aware of the release schedules and version support policies of the upstream projects. Whenever a new version of a relevant package is on the horizon:
-- developers open an issue / PR for the upgrade of the package in the Sage distribution;
-- if the Sage library needs changes that add support for the new version, often these changes are put on a separate PR because it will be suitable for immediate merging; this is a dependency of the upgrade PR
-- if the package drops support for a Python version 3.x currently supported by SageMath, open an issue / PR titled "Drop support for Python 3.x" with no milestone set; this is a dependency of the upgrade PR
+- developers open an issue / PR for the upgrade of the package in the Sage distribution (example: [Upgrade networkx to 3.1, ...](https://github.com/sagemath/sage/pull/35671));
+- if the Sage library needs changes that add support for the new version, often these changes are put on a separate Support PR because it will be suitable for immediate merging (example: [Support networkx 3.1 #35584]https://github.com/sagemath/sage/pull/35584)); this is a dependency of the Upgrade PR;
+- if the package drops support for a Python version 3.x currently supported by SageMath (example: [Update numpy to 1.22.x, scipy 1.8.x, networkx 2.8.x #32423](https://github.com/sagemath/sage/issues/32423), open an issue / PR titled "Drop support for Python 3.x" with no milestone set (example: [Drop Python 3.7 support in Sage 9.7 #32937](https://github.com/sagemath/sage/issues/32937)); this is a dependency of the Upgrade PR;
 - organize the benefits vs. costs of dropping the support on the "Drop support" issue / PR;
 - engage in a discussion that weighs the costs vs. benefits, specific to a given point in time / a planned SageMath release 1s.t;
-- when the development cycle leading to the release 1s.t has started, label the PR "positive review"; then the Release Manager's scripts will merge the PR in the next batch.
+- when the development cycle leading to the release 1s.t has started, label the Drop PR and the Upgrade PR "positive review"; then the Release Manager's scripts will merge these in the next batch.
 
 As with all PRs in the SageMath project, the burden of building a case that the PR is an improvement for SageMath is on the PR author. (TBD: expand and refer back to current practice) In the case of PRs that drop support for a Python version or system configuration, usually all participants in a discussion are actually in favor of dropping support at some point the future. The review discussion is regarding the specifics of the timing of it.
 
