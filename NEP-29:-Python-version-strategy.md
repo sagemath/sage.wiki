@@ -96,16 +96,16 @@ TBD expand, incorporate material from last section
 
 List of the PRs with changes to supported system version of python3 and other packages (`git log --first-parent build/pkgs/*/{spkg-configure.m4,install-requires.txt}`) since 2020, excluding the open PR [Drop support for Python 3.8 #35404](https://github.com/sagemath/sage/pull/35404):
 
-- [#34857](https://github.com/sagemath/sage/issues/34857) Giac >= 1.9: opened Dec 2022, 3 participants; merged Jan 2023.
-- [#34268](https://github.com/sagemath/sage/issues/34268) R >= 3.5: opened Aug 2022, 6 participants, elements of the discussion: the dropped support for old LTS platforms, whether to do >= 4.0, user base of SageMathCell; merged Oct 2022. 
-- [#34266](https://github.com/sagemath/sage/issues/34266) GCC >= 8: opened Aug 2022 (prereq of [numpy](https://github.com/sagemath/sage/issues/34110) upgrade), 2 participants, held to beginning of 9.8 cycle; merged Sep 2022.
-- [#33316](https://github.com/sagemath/sage/issues/33316) GCC >= 6.3: opened Feb 2022 (as prereq of [numpy/scipy/networkx](https://github.com/sagemath/sage/issues/32423), [givaro/fflas-ffpack/linbox](https://github.com/sagemath/sage/issues/32959), [normaliz/e-antic](https://github.com/sagemath/sage/issues/31588) upgrades discussed since 2021), 4 participants, elements of the discussion: Debian 9 LTS supported to Jul 2022; merged Jun 2022 (early 9.7).
-- [#32937](https://github.com/sagemath/sage/issues/32937) Python >= 3.8: opened Nov 2021, 3 participants, elements cited: Python 3.7 EOL, debian-buster Python versions and EOL, NEP 29, [numpy/scipy/networkx](https://github.com/sagemath/sage/issues/32423) upgrade; merged May 2022.
-- [#33116](https://github.com/sagemath/sage/issues/33116) FreeType >= 2.8: opened Jan 2022, 2 participants; merged Mar 2022.
-- [#32580](https://github.com/sagemath/sage/issues/32580) OpenSSL >= 1.1.1: opened Sep 2021, 3 participants; merged Oct 2021.
-- [#31069](https://github.com/sagemath/sage/issues/31069)[#31525](https://github.com/sagemath/sage/issues/31525) FLINT >= 2.6: opened Dec 2020/Mar 2021, "too disruptive for Sage 9.3", marked "merge in 9.4 only"; merged Jul 2021.
-- [#30551](https://github.com/sagemath/sage/issues/30551) Python >= 3.7: opened Sep 2020, 5 participants, elements of the discussion: NEP29 schedule, SciPy/NumPy/NetworkX drop schedule, Ubuntu 18.04's default Python, availability of newer Python in installable packages or pyenv; merged May 2021.
 - [#29462](https://github.com/sagemath/sage/issues/29462) nauty >= 2.6: opened Apr 2020, 2 participants; merged Apr 2020.
+- [#30551](https://github.com/sagemath/sage/issues/30551) Python >= 3.7: opened Sep 2020, 5 participants, elements of the discussion: NEP29 schedule, SciPy/NumPy/NetworkX drop schedule, Ubuntu 18.04's default Python, availability of newer Python in installable packages or pyenv; merged May 2021.
+- [#31069](https://github.com/sagemath/sage/issues/31069)[#31525](https://github.com/sagemath/sage/issues/31525) FLINT >= 2.6: opened Dec 2020/Mar 2021, "too disruptive for Sage 9.3", marked "merge in 9.4 only"; merged Jul 2021.
+- [#32580](https://github.com/sagemath/sage/issues/32580) OpenSSL >= 1.1.1: opened Sep 2021, 3 participants; merged Oct 2021.
+- [#33116](https://github.com/sagemath/sage/issues/33116) FreeType >= 2.8: opened Jan 2022, 2 participants; merged Mar 2022.
+- [#32937](https://github.com/sagemath/sage/issues/32937) Python >= 3.8: opened Nov 2021, 3 participants, elements cited: Python 3.7 EOL, debian-buster Python versions and EOL, NEP 29, [numpy/scipy/networkx](https://github.com/sagemath/sage/issues/32423) upgrade; merged May 2022.
+- [#33316](https://github.com/sagemath/sage/issues/33316) GCC >= 6.3: opened Feb 2022 (as prereq of [numpy/scipy/networkx](https://github.com/sagemath/sage/issues/32423), [givaro/fflas-ffpack/linbox](https://github.com/sagemath/sage/issues/32959), [normaliz/e-antic](https://github.com/sagemath/sage/issues/31588) upgrades discussed since 2021), 4 participants, elements of the discussion: Debian 9 LTS supported to Jul 2022; merged Jun 2022 (early 9.7).
+- [#34266](https://github.com/sagemath/sage/issues/34266) GCC >= 8: opened Aug 2022 (prereq of [numpy](https://github.com/sagemath/sage/issues/34110) upgrade), 2 participants, held to beginning of 9.8 cycle; merged Sep 2022.
+- [#34268](https://github.com/sagemath/sage/issues/34268) R >= 3.5: opened Aug 2022, 6 participants, elements of the discussion: the dropped support for old LTS platforms, whether to do >= 4.0, user base of SageMathCell; merged Oct 2022. 
+- [#34857](https://github.com/sagemath/sage/issues/34857) Giac >= 1.9: opened Dec 2022, 3 participants; merged Jan 2023.
 
 In all cases, discussions as normal on PRs took place, leading to a decision.
 
