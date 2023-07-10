@@ -168,7 +168,7 @@ The SageMath project is fortunate to have dedicated contributors with the expert
 
 ### What this means in practice
 
-The SageMath developers who engage in the maintenance of the Sage distribution and in downstream packaging of Sage in OS distributions are aware of the release schedules and version support policies of the upstream projects. Whenever a new version of a relevant package is on the horizon:
+The SageMath developers who engage in the maintenance of the Sage distribution and in downstream packaging of Sage in OS distributions (Arch Linux, Gentoo, Fedora, ...) and OS-agnostic distributions (conda-forge, nixpkgs, ...) are aware of the release schedules and version support policies of the upstream projects. Whenever a new version of a relevant package is on the horizon:
 - Developers open an issue / PR for the upgrade of the package in the Sage distribution (example: [Upgrade networkx to 3.1, ...](https://github.com/sagemath/sage/pull/35671)).
 - If the Sage library needs changes that add support for the new version, often these changes are put on a separate Support PR because it will be suitable for immediate merging (example: [Support networkx 3.1 #35584](https://github.com/sagemath/sage/pull/35584)); this is a dependency of the Upgrade PR.
 - If the package drops support for a Python version 3.x currently supported by SageMath (example: [Update numpy to 1.22.x, scipy 1.8.x, networkx 2.8.x #32423](https://github.com/sagemath/sage/issues/32423), open an issue / PR titled "Drop support for Python 3.x" (example: [Drop Python 3.7 support in Sage 9.7 #32937](https://github.com/sagemath/sage/issues/32937)) if it does not already exist; this is a dependency of the Upgrade PR.
