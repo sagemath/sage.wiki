@@ -23,9 +23,7 @@ There is also [SPEC 0](https://scientific-python.org/specs/spec-0000/), which co
 
 ## Which projects follow NEP 29
 
-NEP 29 is followed by many scientific packages such as SciPy, Matplotlib, IPython, Jupyter, Pandas, scikit, astropy, cuda, cirq, jax, pytorch among others.
-
-TBD: Expand with examples on what "following NEP 29" means for these projects. 
+NEP 29 is followed by many scientific packages such as SciPy, Matplotlib, IPython, Jupyter (?? - see below), Pandas, scikit, astropy, cuda, cirq, jax, pytorch among others.
 
 - SciPy: Minor releases every 6 months, followed by patch releases; [policy](https://docs.scipy.org/doc/scipy/dev/core-dev/index.html#supported-python-and-numpy-versions): "For the general policy on dropping support [...], see [NEP 29](https://numpy.org/neps/nep-0029-deprecation_policy.html#nep29). The final decision on dropping support is always taken on the scipy-dev mailing list." 
   - Last such scipy-dev posting seems to be: [dropping Python 3.6, Aug 2020](https://mail.python.org/archives/list/scipy-dev@python.org/message/ANKQZ6VQJ5Z5JKJD3TWQEUONN5RMTCBM/). Actual discussions happen on PRs that change [setup.py `python_minversion`](https://github.com/scipy/scipy/commits/main/setup.py)
@@ -34,6 +32,8 @@ TBD: Expand with examples on what "following NEP 29" means for these projects.
   - [scipy/scipy#17959](https://github.com/scipy/scipy/pull/17959) dropping Python 3.8 opened/merged Feb 2023 (NEP 29: Apr 2023) in main branch for anticipated Jun 2023 release of SciPy 1.11. 
 
 - Matplotlib: Minor releases 1-2 times per year, followed by patch releases. [policy](https://matplotlib.org/stable/devel/min_dep_policy.html#minimum-version-of-dependencies-policy): "Matplotlib follows NEP 29]." Latest release 3.7.2 (Jul 2023) still suports Python 3.7. [matplotlib/matplotlib#24919](https://github.com/matplotlib/matplotlib/pull/24919) dropping Python 3.8 opened/merged Jan 2023 (NEP 29: Apr 2023) in main branch leading to a future 3.8 release. (Continued to [release 3.7 in Feb 2023](https://pypi.org/project/matplotlib/#history), followed by patch releases.
+
+- TBD: Expand with more examples on what "following NEP 29" means for the mentioned projects. 
 
 There are not many other documented policies. As said above, most scientific python projects follow NEP 29. Most projects in web development (e.g flask) seem to drop a version once it reaches EOL. Machine learning projects follow a similar EOL policy (e.g. tensorflow) or roughly follow NEP 29 (scikit-learn). Some end-user applications have even stricter version constraints then NEP 29 (e.g. home-assistant only supports the two latest minor releases).
 
@@ -55,7 +55,7 @@ As "SageMath" can refer to both [the distribution](https://github.com/sagemath/s
 
 Dropping support means here that the relevant Github Actions workflows are removed, `python_requires` in `setup.cfg` is increased and similar changes. After this change, the older system Python will be rejected and sage-the-distribution will install a newer version (or the user can use other means to provide a supported system Python such as conda). 
 
-An example for a PR dropping Python 3.8 can be found at https://github.com/sagemath/sage/pull/35404.
+An example for a PR dropping Python 3.8 can be found at https://github.com/sagemath/sage/pull/35404/files.
 
 ## Past and current practice of the SageMath project
 
@@ -94,7 +94,7 @@ List of the PRs with changes to supported system version of python3 and other pa
 
 - [#29462](https://github.com/sagemath/sage/issues/29462) nauty >= 2.6: opened Apr 2020, 2 participants; merged Apr 2020.
 - [#30551](https://github.com/sagemath/sage/issues/30551) Python >= 3.7: opened Sep 2020, 5 participants, elements of the discussion: NEP29 schedule, SciPy/NumPy/NetworkX drop schedule, Ubuntu 18.04's default Python, availability of newer Python in installable packages or pyenv; merged May 2021.
-- [#31069](https://github.com/sagemath/sage/issues/31069)[#31525](https://github.com/sagemath/sage/issues/31525) FLINT >= 2.6: opened Dec 2020/Mar 2021, "too disruptive for Sage 9.3", marked "merge in 9.4 only"; merged Jul 2021.
+- [#31069](https://github.com/sagemath/sage/issues/31069)/[#31525](https://github.com/sagemath/sage/issues/31525) FLINT >= 2.6: opened Dec 2020/Mar 2021, "too disruptive for Sage 9.3", marked "merge in 9.4 only"; merged Jul 2021.
 - [#32580](https://github.com/sagemath/sage/issues/32580) OpenSSL >= 1.1.1: opened Sep 2021, 3 participants; merged Oct 2021.
 - [#33116](https://github.com/sagemath/sage/issues/33116) FreeType >= 2.8: opened Jan 2022, 2 participants; merged Mar 2022.
 - [#32937](https://github.com/sagemath/sage/issues/32937) Python >= 3.8: opened Nov 2021, 3 participants, elements cited: Python 3.7 EOL, debian-buster Python versions and EOL, NEP 29, [numpy/scipy/networkx](https://github.com/sagemath/sage/issues/32423) upgrade; merged May 2022.
@@ -117,8 +117,10 @@ In all cases, discussions as normal on PRs took place, leading to a decision.
 - the cost for developers to write the more complicated code that is necessary for the versions that are intended to be supported
 - the cost for developers and community members to give installation help or respond to other support questions
 - the cost for users to upgrade their OS distribution and to familiarize themselves with the upgraded distribution
-- the cost for users to build packages from source that could previously be taken from the system
+- the cost for users to build packages from source that could in previous SageMath releases be taken from the system
 - the cost for users to port custom software to a newer Python version on a schedule
+- the risk for users to be exposed to unfixed bugs present in old releases of Python
+- the risk for users to be exposed to security bugs present in old releases of Python
 
 (more TBD)
 
@@ -126,7 +128,7 @@ In all cases, discussions as normal on PRs took place, leading to a decision.
 
 - To document the SageMath project's intentions to be a member of the scientific Python community.
 
-- To manage expectations regarding compatiblity; in particular to make clear that the project does not have the obligation to support all Python versions all the way to their EOL (which has never been the project's practice).
+- To manage expectations regarding compatibility; in particular to make clear that the project does not have the obligation to support all Python versions all the way to their EOL (which has never been the project's practice).
 
 - As the SageMath project has been opening itself to the wider Python community, setting clear project policies can reduce the risk that participants in a discussion engage in abusive conduct.
 
@@ -177,7 +179,7 @@ The SageMath developers who engage in the maintenance of the Sage distribution a
 As with all PRs in the SageMath project, the burden of building a case that the PR is an improvement for SageMath is on the PR author. In the case of PRs that drop support for a Python version or system configuration, usually all participants in a discussion are actually in favor of dropping support at some point the future. The review discussion is regarding the specifics of the timing of it.
 - Typically not an improvement of SageMath: Regardless of timing, the Drop PR by itself.
 - Typically not an improvement of SageMath: Merging the Drop PR at a time when no Upgrade PR that needs it is ready.
-- Concrete benefits > generalities: For example, name the Python feature(s) that the Drop PR enables to use in the Sage library, and make an effort of demonstrating to the developer community the use of these features in improving the Sage library.
+- Concrete benefits > generalities: For example, name the Python feature(s) that the Drop PR enables to use in the Sage library, and make an effort of demonstrating to the developer community the use of these features in improving the Sage library. (See [Review of Python 3 features that sagelib should use systematically #29756](https://github.com/sagemath/sage/issues/29756); as of Jul 2023, the Sage library makes only very limited use of features introduced in Python 3.8.)
 - Concrete costs > generalities: For example, list bug reports, PRs with necessary workarounds, etc. that are evidence that supporting this Python version is creating extra work for developers / the community.
 
 It is invalid to suggest that the burden is reversed, for example by demanding that the Drop PR has to be approved and merged immediately because the work on it has been done already; or that the reviewer first has to build a detailed case against the Drop PR; or to demand that the Drop PR has to be approved because the discussion of it wastes developer time.
