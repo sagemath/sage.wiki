@@ -182,7 +182,7 @@ As with all PRs in the SageMath project, the burden of building a case that the 
 - Typically not an improvement of SageMath: Regardless of timing, the Drop PR by itself.
 - Typically not an improvement of SageMath: Merging the Drop PR at a time when no Upgrade PR that needs it is ready.
 - Concrete benefits > generalities: For example, name the Python feature(s) that the Drop PR enables to use in the Sage library, and make an effort of demonstrating to the developer community the use of these features in improving the Sage library.
-- Concrete costs > generalities: For example, list concrete evidence that supporting this Python version is creating extra work for developers.
+- Concrete costs > generalities: For example, list bug reports, PRs with necessary workarounds, etc. that are evidence that supporting this Python version is creating extra work for developers / the community.
 
 It is invalid to suggest that the burden is reversed, for example by demanding that the Drop PR has to be approved and merged immediately because the work on it has been done already; or that the reviewer first has to build a detailed case against the Drop PR; or to demand that the Drop PR has to be approved because the discussion of it wastes developer time.
 
