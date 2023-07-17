@@ -66,13 +66,12 @@ An example for a PR dropping Python 3.8 can be found at https://github.com/sagem
 - Sage 9.2 (Oct 2020) [restored support for system Python 3.6.x and added support for Python 3.8.x and 3.9.x](https://wiki.sagemath.org/ReleaseTours/sage-9.2#Support_for_Python_3.6.2C_3.8.2C_and_3.9_added). (Thus it conformed to NEP 29 but additionally supported 3.6.)
 - Sage 9.4 (Aug 2021) [dropped support for Python 3.6 again](https://wiki.sagemath.org/ReleaseTours/sage-9.4). 
 At this time, the [EOL of Python 3.6](https://endoflife.date/python) and the [NEP 29 drop of Python 3.7](https://numpy.org/neps/nep-0029-deprecation_policy.html#support-table) were just a few months away (Dec 2021). 
-- We dropped support for Python 3.7 a bit faster, [in Sage 9.7](https://github.com/sagemath/sage/wiki/Sage-9.7-Release-Tour#package-upgrades) (Sep 2022); the [EOL of Python 3.7 was Jun 2023](https://endoflife.date/python). (It would have been conforming to NEP 29 for the Sage project to decide on a release date for Sage 9.5 after the Dec 2021 NEP 29 drop date and to drop it at the beginning of the Sage 9.5 cycle for this release. In current practice, no detailed planning of release dates takes place, but [Sage 9.5 happened to be released after the NEP 29 drop date, in January 2022](https://wiki.sagemath.org/ReleaseTours/sage-9.5).) 
-<!---  *Comment by Tobias:* This is a bit misleading. It was probably not clear at the beginning of the release cycle that 9.5 will be released in Jan 2022 and thus 3.7 would have most likely be dropped at the beginning of the release cycle of sage 9.6. *Comment by mkoeppe:* I don't recall any expectation that 9.5 would be ready before the Dec 2021 NEP 29 drop date, but there is little value in debating this. I've rewritten it with more detail. --->
+- We dropped support for Python 3.7 a bit faster, [in Sage 9.7](https://github.com/sagemath/sage/wiki/Sage-9.7-Release-Tour#package-upgrades) (Sep 2022); the [EOL of Python 3.7 was Jun 2023](https://endoflife.date/python). (It would have been conforming to NEP 29 for the Sage project to drop Python 3.7 at the beginning of the release cycle of Sage 9.6. Alternatively, the Sage project could have decided on a release date for Sage 9.5 after the Dec 2021 NEP 29 drop date and to drop it at the beginning of the Sage 9.5 cycle for this release. In current practice, no detailed planning of release dates takes place, but [Sage 9.5 happened to be released after the NEP 29 drop date, in January 2022](https://wiki.sagemath.org/ReleaseTours/sage-9.5).) 
 - [Python 3.8 was released](https://endoflife.date/python) not 1 year after Python 3.7, but rather 1 year and 4 months; likewise for the EOLs. The same drop speed (relative to EOL) that we used for Python 3.7 would mean to drop Python 3.8 in a Sage release with release date in December 2023 or January 2024. (NEP 29 dropped Python 3.8 in Apr 2023.)
 
 ### Factors
 
-The main driver for Python version support changes in SageMath has been the desire to upgrade key upstream packages in the SageMath distribution, either 
+One of the main driver for Python version support changes in SageMath has been the desire to upgrade key upstream packages in the SageMath distribution, either 
 - for needed platform support (CPU architecture variants, OS versions, compilers), 
 - for supporting a new Python version, 
 - for interest in new features (e.g., the upgrade of SciPy, released in early 2021, in Sage 9.4, was [motivated by a specific feature](https://wiki.sagemath.org/ReleaseTours/sage-9.4#NumPy_and_SciPy)), or
@@ -80,9 +79,8 @@ The main driver for Python version support changes in SageMath has been the desi
 
 or a combination of these. There is a very wide range of how complicated a package upgrade is. Because of the wide platform support that SageMath offers, we often run into portability problems that upstream is not aware of. As an example on the upper end, the [upgrade ticket of SciPy to 1.9.x](https://github.com/sagemath/sage/issues/34081) was opened in Jun 2022 (when the scipy rc was released) but it took until Nov 2022 for it to be ready for merging.
 
-On the other hand, interest in [new language/library features of new Python versions](https://github.com/sagemath/sage/issues/29756) has been very limited. 
-
-The following factors have been considered:
+In addition, the following factors have been considered:
+- Interest in [new language/library features of new Python versions](https://github.com/sagemath/sage/issues/29756) 
 - What is provided as the default Python on various distributions.
 - What is available as an installable package on various distributions.
 
@@ -178,8 +176,8 @@ The SageMath developers who engage in the maintenance of the Sage distribution a
 - When the development cycle leading to the release 1s.t has started, label the Drop PR and the Upgrade PR "positive review"; then the Release Manager's scripts will merge these in the next batch.
 
 As with all PRs in the SageMath project, the burden of building a case that the PR is an improvement for SageMath is on the PR author. In the case of PRs that drop support for a Python version or system configuration, usually all participants in a discussion are actually in favor of dropping support at some point the future. The review discussion is regarding the specifics of the timing of it.
-- Typically not an improvement of SageMath: Regardless of timing, the Drop PR by itself.
-- Typically not an improvement of SageMath: Merging the Drop PR at a time when no Upgrade PR that needs it is ready.
+- Typically not an improvement of SageMath: Regardless of timing, the Drop PR by itself. (TDB: this is not true, many of the costs listed above are lowered by dropping a certain Python version - tobias)
+- Typically not an improvement of SageMath: Merging the Drop PR at a time when no Upgrade PR that needs it is ready. (TBD: same here)
 - Concrete benefits > generalities: For example, name the Python feature(s) that the Drop PR enables to use in the Sage library, and make an effort of demonstrating to the developer community the use of these features in improving the Sage library. (See [Review of Python 3 features that sagelib should use systematically #29756](https://github.com/sagemath/sage/issues/29756); as of Jul 2023, the Sage library makes only very limited use of features introduced in Python 3.8.)
 - Concrete costs > generalities: For example, list bug reports, PRs with necessary workarounds, etc. that are evidence that supporting this Python version is creating extra work for developers / the community. Assume that all participants in the discussion are aware of [the various costs and risks as abstract principles](https://github.com/sagemath/sage/wiki/NEP-29:-Python-version-strategy#list-but-not-quantification-of-costs-risks-and-benefits-of-version-support-policies).
 
@@ -215,7 +213,7 @@ It is invalid to suggest that the burden is reversed, for example by demanding t
 
 ## Alternatives
 
-(TBD: It's not neutral to call it "Ad-Hoc"; "there are no objective evaluations" attacks an exaggerated standard; and nobody has proposed the two other policies other than as *factors* in decision making. Fold it into the description of current practices above. –mkoeppe)
+(TBD: It's not neutral to call it "Ad-Hoc"; "there are no objective evaluations" attacks an exaggerated standard; and nobody has proposed the two other policies other than as *factors* in decision making. Fold it into the description of current practices above. –mkoeppe; The name ad-hoc comes from the NEP 29 document)
 
 ### Ad-Hoc version support
 Evaluate whether to increase the minimum version of Python supported at the beginning of each release cycle (this is the roughly the current practice). That this is not working very well can be seen in the discussion of https://github.com/sagemath/sage/pull/35404. One of the main issues is that there are no objective evaluations for the negative impact that users will experience by the version support drop versus the positive gains we developer gain for easier maintainability, reduced overhead etc. 
