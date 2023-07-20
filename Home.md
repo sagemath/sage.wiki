@@ -40,9 +40,9 @@ For custom search, see [Searching issues and pull requests](https://docs.github.
 
 ## [Community](https://www.sagemath.org/development-map.html)
 
-- [Google Summer of Code](https://wiki.sagemath.org/GSoC)
 - [Mailing lists / chat rooms](https://wiki.sagemath.org/SageWiki#Mailing_Lists_.2F_Chat_Rooms)
 - [Past and future workshops](https://wiki.sagemath.org/SageWiki#Past_and_future_Workshops)
+- [Google Summer of Code](https://wiki.sagemath.org/GSoC)
 - [Wiki homepages](https://wiki.sagemath.org/CategoryHomepage)
 
 
