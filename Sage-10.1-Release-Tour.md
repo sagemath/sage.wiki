@@ -2,11 +2,15 @@ Current development cycle (2023)
 
 ## Package upgrades
 
+mpmath has been upgraded to 1.3.0. [#35929](https://github.com/sagemath/sage/pull/35929)
+
 [NetworkX](https://networkx.org) has been upgraded from 2.8.x to 3.1 ([release notes 3.0](https://networkx.org/documentation/stable/release/release_3.0.html), [3.1](https://networkx.org/documentation/stable/release/release_3.1.html)). [#35671](https://github.com/sagemath/sage/pull/35671)
 
 The optional package [igraph](https://igraph.org) and its Python bindings have been upgraded to 0.10.4 ([release notes 0.10.3](https://igraph.org/2022/12/30/igraph-0.10.3-c.html), [0.10.4](https://igraph.org/2023/01/27/igraph-0.10.4-c.html)). [#35671](https://github.com/sagemath/sage/pull/35671)
 
 The optional package [SymEngine](https://github.com/symengine/symengine) and its Python bindings have been upgraded to 0.10.x. [#35713](https://github.com/sagemath/sage/pull/35713)
+
+The optional package barvinok has been upgraded to 0.41.7. [#35839](https://github.com/sagemath/sage/pull/35839)
 
 [OpenBLAS](https://github.com/xianyi/OpenBLAS) has been upgraded to 0.3.23. [#35371](https://github.com/sagemath/sage/pull/35371)
 
@@ -15,6 +19,8 @@ For a list of all packages and their versions, see
 * https://repology.org/projects/?inrepo=sagemath_develop
 
 ## New developer tools, modularization, deprecations
+
+The `bootstrap` script now accepts names of SPKGs to bootstrap; this can save time compared to running the full bootstrapping process. [#35950](https://github.com/sagemath/sage/pull/35950)
 
 The functions `is_SymbolicVariable`, `is_SymbolicEquation` have been deprecated. [#35505](https://github.com/sagemath/sage/pull/35505)
 
