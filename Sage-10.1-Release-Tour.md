@@ -44,6 +44,47 @@ Doctest tags for standard packages and features, enabling the [separate testing 
 
 Sage provides a development tool that assists with updating doctests, [`sage -fixdoctests`](https://sagemath-tobias.netlify.app/developer/doctesting.html#the-doctest-fixer). It has now been documented and expanded to assist with modularization tasks. [#35749](https://github.com/sagemath/sage/pull/35749)
 
+When a file uses a file-level ``# sage.doctest: optional/needs FEATURE`` directive, the
+doctest fixer automatically removes the redundant ``# optional/needs FEATURE``
+tags from all ``sage:`` lines. Likewise, when a block-scoped doctest tag
+``sage: # optional/needs FEATURE`` is used, then the doctest fixer removes
+redundant tags from all doctests in this scope. For example:
+
+```py
+# sage.doctest: optional - sirocco sage.rings.number_field
+r"""
+...
+
+EXAMPLES::
+
+    sage: # needs sage.modules sage.rings.number_field
+    sage: Q5 = QuadraticField(5)
+    sage: V = Q5^42                                 # optional - sage.modules
+    sage: T = transmogrify(V)           # optional - bliss sirocco
+```
+
+is automatically transformed to:
+
+```py
+# sage.doctest: optional - sirocco, needs sage.rings.number_field
+r"""
+...
+
+EXAMPLES::
+
+    sage: # needs sage.modules
+    sage: Q5 = QuadraticField(5)
+    sage: V = Q5^42
+    sage: T = transmogrify(V)               # optional - bliss
+```
+
+The doctest fixer also aligns the ``# optional/needs FEATURE`` tags on
+individual doctests at a fixed set of tab stops.
+
+The doctester may issue style warnings when ``# optional/needs`` tags are
+repeated on a whole block of doctests, suggesting to use a block-scoped tag
+instead. The doctest fixer makes these changes automatically.
+
 ### New distribution packages sagemath-{bliss,coxeter3,mcqd,meataxe,sirocco,tdlib}
 
 These distribution packages ship Cython modules with compile-time dependencies on optional packages. [#35661](https://github.com/sagemath/sage/pull/35661)
