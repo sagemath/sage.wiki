@@ -24,6 +24,19 @@ For a list of all packages and their versions, see
 
 ## New developer tools, modularization, deprecations
 
+[Doctests can now be conditionalized](https://sagemath-tobias.netlify.app/developer/coding_basics.html#special-markup-to-influence-doctests) on the presence of optional packages or other features using block-scoped doctest tags. This fills the gap between doctest tags on individual doctest lines and file-scoped doctest tags. [#35749](https://github.com/sagemath/sage/pull/35749)
+
+Example of a file-scoped doctest tag ([`src/sage/numerical/backends/cvxpy_backend.pyx`](https://github.com/sagemath/sage/blob/develop/src/sage/numerical/backends/cvxpy_backend.pyx#L1):
+```py
+# sage.doctest: optional - cvxpy
+r"""
+CVXPY Backend
+
+...
+```
+
+
+
 The `bootstrap` script now accepts names of SPKGs to bootstrap; this can save time compared to running the full bootstrapping process. [#35950](https://github.com/sagemath/sage/pull/35950)
 
 The functions `is_SymbolicVariable`, `is_SymbolicEquation` have been deprecated. [#35505](https://github.com/sagemath/sage/pull/35505)
