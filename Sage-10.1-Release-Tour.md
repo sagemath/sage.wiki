@@ -44,6 +44,19 @@ Doctest tags for standard packages and features, enabling the [separate testing 
 
 Sage provides a development tool that assists with updating doctests, [`sage -fixdoctests`](https://sagemath-tobias.netlify.app/developer/doctesting.html#the-doctest-fixer). It has now been documented and expanded to assist with modularization tasks. [#35749](https://github.com/sagemath/sage/pull/35749)
 
+### New distribution packages sagemath-{bliss,coxeter3,mcqd,meataxe,sirocco,tdlib}
+
+These distribution packages ship Cython modules with compile-time dependencies on optional packages. [#35661](https://github.com/sagemath/sage/pull/35661)
+- https://pypi.org/project/sagemath-tdlib/
+- https://pypi.org/project/sagemath-meataxe/
+- https://pypi.org/project/sagemath-coxeter3/
+- https://pypi.org/project/sagemath-bliss/
+- https://pypi.org/project/sagemath-mcqd/
+- https://pypi.org/project/sagemath-sirocco/
+
+Downstream packagers are encouraged to create corresponding packages for their distributions.
+The downstream package information should as usual be placed in the `distros/` directories.
+
 
 ### Bootstrapping individual SPKGs
 
