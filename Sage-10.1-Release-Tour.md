@@ -40,7 +40,9 @@ For a list of all packages and their versions, see
 
 Doctest tags for standard packages and features, enabling the [separate testing of the distribution packages of the modularized Sage library](https://sagemath-tobias.netlify.app/developer/doctesting.html#section-doctesting-venv), are now marked `# needs` instead of `# optional`. [#35749](https://github.com/sagemath/sage/pull/35749)
 
+### `sage -fixdoctests`
 
+Sage provides a development tool that assists with updating doctests, [`sage -fixdoctests`](https://sagemath-tobias.netlify.app/developer/doctesting.html#the-doctest-fixer). It has now been documented and expanded to assist with modularization tasks.
 
 
 ### Bootstrapping individual SPKGs
