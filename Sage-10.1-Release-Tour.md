@@ -42,7 +42,7 @@ Doctest tags for standard packages and features, enabling the [separate testing 
 
 ### `sage -fixdoctests`
 
-Sage provides a development tool that assists with updating doctests, [`sage -fixdoctests`](https://sagemath-tobias.netlify.app/developer/doctesting.html#the-doctest-fixer). It has now been documented and expanded to assist with modularization tasks.
+Sage provides a development tool that assists with updating doctests, [`sage -fixdoctests`](https://sagemath-tobias.netlify.app/developer/doctesting.html#the-doctest-fixer). It has now been documented and expanded to assist with modularization tasks. [#35749](https://github.com/sagemath/sage/pull/35749)
 
 
 ### Bootstrapping individual SPKGs
