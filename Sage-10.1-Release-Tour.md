@@ -26,15 +26,48 @@ For a list of all packages and their versions, see
 
 ### Block-scoped `# optional` doctest tags
 
-[Doctests can now be conditionalized](https://sagemath-tobias.netlify.app/developer/coding_basics.html#special-markup-to-influence-doctests) on the presence of optional packages or other features using block-scoped doctest tags. This fills the gap between doctest tags on individual doctest lines and file-scoped doctest tags. [#35749](https://github.com/sagemath/sage/pull/35749)
+[Doctests can now be conditionalized](https://sagemath-tobias.netlify.app/developer/coding_basics.html#special-markup-to-influence-doctests) on the presence of optional packages or other features using block-scoped doctest tags. This fills the gap between doctest tags on individual doctest lines and file-scoped doctest tags. [#35749](https://github.com/sagemath/sage/pull/35749) Examples in [`src/sage/numerical/backends/cvxpy_backend.pyx`](https://github.com/sagemath/sage/blob/develop/src/sage/numerical/backends/cvxpy_backend.pyx#L1):
 
-- Example of a file-scoped doctest tag (in [`src/sage/numerical/backends/cvxpy_backend.pyx`](https://github.com/sagemath/sage/blob/develop/src/sage/numerical/backends/cvxpy_backend.pyx#L1)):
+- A file-scoped doctest tag
   ```py
   # sage.doctest: optional - cvxpy
   r"""
   CVXPY Backend
   ...
   ```
+- Tags in individual doctest lines
+  ```py
+  sage: p = MixedIntegerLinearProgram(solver="CVXPY/GLPK"); p.solve()            # optional - cvxopt
+  0.0
+  sage: p = MixedIntegerLinearProgram(solver="CVXPY/GLPK_MI"); p.solve()         # optional - cvxopt
+  0.0
+  sage: p = MixedIntegerLinearProgram(solver="CVXPY/CVXOPT"); p.solve()          # optional - cvxopt
+  0.0
+  sage: p = MixedIntegerLinearProgram(solver="CVXPY/GLOP"); p.solve()            # optional - ortools
+  0.0
+  sage: p = MixedIntegerLinearProgram(solver="CVXPY/PDLP"); p.solve()            # optional - ortools
+  0.0
+  sage: p = MixedIntegerLinearProgram(solver="CVXPY/CBC"); p.solve()             # optional - cylp
+  0.0     
+  ``` 
+- Using block-scoped tags, the above could be written
+  ```py
+  sage: # optional - cvxopt
+  sage: p = MixedIntegerLinearProgram(solver="CVXPY/GLPK"); p.solve()            
+  0.0
+  sage: p = MixedIntegerLinearProgram(solver="CVXPY/GLPK_MI"); p.solve()         
+  0.0
+  sage: p = MixedIntegerLinearProgram(solver="CVXPY/CVXOPT"); p.solve()          
+  0.0
+  sage: # optional - ortools
+  sage: p = MixedIntegerLinearProgram(solver="CVXPY/GLOP"); p.solve()            
+  0.0
+  sage: p = MixedIntegerLinearProgram(solver="CVXPY/PDLP"); p.solve()            
+  0.0
+  sage: # optional - cylp
+  sage: p = MixedIntegerLinearProgram(solver="CVXPY/CBC"); p.solve()            
+  0.0     
+  ``` 
 
 ### `# needs` doctest tags for modularized doctesting
 
