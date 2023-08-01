@@ -71,7 +71,36 @@ For a list of all packages and their versions, see
 
 ### `# needs` doctest tags for modularized doctesting
 
-Doctest tags for standard packages and features, enabling the [separate testing of the distribution packages of the modularized Sage library](https://sagemath-tobias.netlify.app/developer/doctesting.html#section-doctesting-venv), are now marked `# needs` instead of `# optional`. [#35749](https://github.com/sagemath/sage/pull/35749)
+Doctest tags for standard packages and features, enabling the [separate testing of the distribution packages of the modularized Sage library](https://sagemath-tobias.netlify.app/developer/doctesting.html#section-doctesting-venv), are now marked `# needs` instead of `# optional`. [#35749](https://github.com/sagemath/sage/pull/35749) Examples in [`src/sage/combinat/cluster_algebra_quiver/cluster_seed.py `](https://github.com/sagemath/sage/blob/develop/src/sage/combinat/cluster_algebra_quiver/cluster_seed.py#L1):
+
+- A file-scoped doctest tag
+  ```py
+  # sage.doctest: needs sage.graphs sage.modules
+  r"""
+  ClusterSeed               
+  ...
+  ```
+- Tags in individual doctest lines
+  ```py
+  sage: S = ClusterSeed(['A',5])
+  sage: S.plot()                                                              # needs sage.plot sage.symbolic
+  Graphics object consisting of 15 graphics primitives
+  sage: S.plot(circular=True)                                                 # needs sage.plot sage.symbolic
+  Graphics object consisting of 15 graphics primitives
+  sage: S.plot(circular=True, mark=1)                                         # needs sage.plot sage.symbolic
+  Graphics object consisting of 15 graphics primitives    
+  ``` 
+- Using block-scoped tags, the above could be written
+  ```py
+  sage: # needs sage.plot sage.symbolic
+  sage: S = ClusterSeed(['A',5])
+  sage: S.plot()                                                             
+  Graphics object consisting of 15 graphics primitives
+  sage: S.plot(circular=True)                                                 
+  Graphics object consisting of 15 graphics primitives
+  sage: S.plot(circular=True, mark=1)                                        
+  Graphics object consisting of 15 graphics primitives     
+  ``` 
 
 ### `sage -fixdoctests`
 
