@@ -71,7 +71,7 @@ For a list of all packages and their versions, see
 
 ### `# needs` doctest tags for modularized doctesting
 
-Doctest tags for standard packages and features, enabling the [separate testing of the distribution packages of the modularized Sage library](https://sagemath-tobias.netlify.app/developer/doctesting.html#section-doctesting-venv), are now marked `# needs` instead of `# optional`. [#35749](https://github.com/sagemath/sage/pull/35749) Examples in [`src/sage/combinat/cluster_algebra_quiver/cluster_seed.py `](https://github.com/sagemath/sage/blob/develop/src/sage/combinat/cluster_algebra_quiver/cluster_seed.py#L1):
+Doctest tags for standard packages and features, enabling the [separate testing of the distribution packages of the modularized Sage library](https://sagemath-tobias.netlify.app/developer/doctesting.html#section-doctesting-venv), are now marked `# needs` instead of `# optional`. [#35749](https://github.com/sagemath/sage/pull/35749) Examples in [`src/sage/combinat/cluster_algebra_quiver/cluster_seed.py`](https://github.com/sagemath/sage/blob/develop/src/sage/combinat/cluster_algebra_quiver/cluster_seed.py#L1):
 
 - A file-scoped doctest tag
   ```py
