@@ -149,7 +149,7 @@ instead. The doctest fixer makes these changes automatically.
 
 ### New distribution packages sagemath-{bliss,coxeter3,mcqd,meataxe,sirocco,tdlib}
 
-These distribution packages ship Cython modules with compile-time dependencies on optional packages. [#35661](https://github.com/sagemath/sage/pull/35661), [#36003](https://github.com/sagemath/sage/pull/36003)
+These distribution packages ship Cython modules with compile-time dependencies on optional packages. [#35661](https://github.com/sagemath/sage/pull/35661), [#36003](https://github.com/sagemath/sage/pull/36003), [#36015](https://github.com/sagemath/sage/pull/36015)
 - https://pypi.org/project/sagemath-tdlib/
 - https://pypi.org/project/sagemath-meataxe/
 - https://pypi.org/project/sagemath-coxeter3/
