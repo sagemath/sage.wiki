@@ -149,7 +149,7 @@ instead. The doctest fixer makes these changes automatically.
 
 ### New distribution packages sagemath-{bliss,coxeter3,mcqd,meataxe,sirocco,tdlib}
 
-These distribution packages ship Cython modules with compile-time dependencies on optional packages. [#35661](https://github.com/sagemath/sage/pull/35661)
+These distribution packages ship Cython modules with compile-time dependencies on optional packages. [#35661](https://github.com/sagemath/sage/pull/35661), [#36003](https://github.com/sagemath/sage/pull/36003)
 - https://pypi.org/project/sagemath-tdlib/
 - https://pypi.org/project/sagemath-meataxe/
 - https://pypi.org/project/sagemath-coxeter3/
@@ -172,7 +172,7 @@ The functions `is_SymbolicVariable`, `is_SymbolicEquation` have been deprecated.
 ## Availability of Sage 10.1 and installation help
 
 Sage 10.1 has not been released yet. The first beta, 10.1.beta0, was released on 2023-05-22.
-The current beta is 10.1.beta8, released 2023-07-30.
+The current beta is 10.1.beta9, released 2023-08-05
 
 ### Sources
 
