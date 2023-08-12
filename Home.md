@@ -25,7 +25,7 @@ Here we provide current and useful information for Sage development activities. 
 
 For custom search, see [Searching issues and pull requests](https://docs.github.com/en/search-github/searching-on-github/searching-issues-and-pull-requests).
 
-## [Checks](https://github.com/sagemath/sage/actions)
+## [Checks](https://github.com/sagemath/sage/actions) <!-- :sunny: :cloud: -->
 
 - Build & Test :cloud: &nbsp;&bull;&nbsp; Lint :cloud: &nbsp;&bull;&nbsp; Build documentation :sunny: </small>
 
