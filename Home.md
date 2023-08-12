@@ -12,7 +12,7 @@ Here we provide current and useful information for Sage development activities. 
 - [Issues that involve me](https://github.com/sagemath/sage/issues?q=is:issue+is:open+involves:@me) <!-- is:issue is:open involves:@me -->
 - [Closed issues created by me](https://github.com/sagemath/sage/issues?q=is:issue+is:closed+author:@me) <!-- is:issue is:closed author:@me -->
 
-## [Pull Requests](https://github.com/sagemath/sage/pulls)
+## [Pull Requests](https://github.com/sagemath/sage/pulls) 
 
 - [Blockers and criticals](https://github.com/sagemath/sage/pulls?q=is:pr+is:open+label:"p:+blocker+/+1","p:+critical+/+2"+sort:label-asc,created-desc) <!-- is:pr is:open label:"p: blocker / 1","p: critical / 2" sort:label-asc,created-desc  -->
 - [**PRs that need review**](https://github.com/sagemath/sage/pulls?q=is:pr+is:open+label:"s:+needs+review"+sort:created-desc) :two_hearts:  <!-- is:pr is:open label:"s: needs review" sort:created-desc -->
@@ -24,6 +24,10 @@ Here we provide current and useful information for Sage development activities. 
 - [Closed PRs created by me](https://github.com/sagemath/sage/pulls?q=is:pr+is:closed+author:@me) <!-- is:pr is:closed author:@me -->
 
 For custom search, see [Searching issues and pull requests](https://docs.github.com/en/search-github/searching-on-github/searching-issues-and-pull-requests).
+
+## [Checks](https://github.com/sagemath/sage/actions)
+
+- Build & Test :cloud: &nbsp;&bull;&nbsp; Lint :cloud: &nbsp;&bull;&nbsp; Build documentation :sunny: </small>
 
 ## [Documentation](https://sagemath-tobias.netlify.app/)
 
