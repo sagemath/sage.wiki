@@ -1,4 +1,4 @@
-Current development cycle (2023)
+Release candidate (2023)
 
 ## Polyhedral geometry
 
@@ -108,7 +108,7 @@ Examples in [`src/sage/combinat/cluster_algebra_quiver/cluster_seed.py`](https:/
 
 ### `sage -fixdoctests`
 
-Sage provides a development tool that assists with updating doctests, [`sage -fixdoctests`](https://sagemath-tobias.netlify.app/developer/doctesting.html#the-doctest-fixer). It has now been documented and expanded to assist with modularization tasks. [#35749](https://github.com/sagemath/sage/pull/35749), [#36024](https://github.com/sagemath/sage/pull/36024)
+Sage provides a development tool that assists with updating doctests, [`sage -fixdoctests`](https://sagemath-tobias.netlify.app/developer/doctesting.html#the-doctest-fixer). It has now been documented and expanded to assist with modularization tasks. [#35749](https://github.com/sagemath/sage/pull/35749), [#36024](https://github.com/sagemath/sage/pull/36024), [#36034](https://github.com/sagemath/sage/pull/36034)
 
 When a file uses a file-level ``# sage.doctest: optional/needs FEATURE`` directive, the
 doctest fixer automatically removes the redundant ``# optional/needs FEATURE``
@@ -176,7 +176,7 @@ The functions `is_SymbolicVariable`, `is_SymbolicEquation` have been deprecated.
 ## Availability of Sage 10.1 and installation help
 
 Sage 10.1 has not been released yet. The first beta, 10.1.beta0, was released on 2023-05-22.
-The current beta is 10.1.beta9, released 2023-08-05
+The first release candidate, 10.1.rc0, is available since 2023-08-13.
 
 ### Sources
 
