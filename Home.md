@@ -28,7 +28,7 @@ For custom search, see [Searching issues and pull requests](https://docs.github.
 ## [Checks](https://github.com/sagemath/sage/actions) <!-- :sunny: :cloud: -->
 
 - [Build & Test](https://github.com/sagemath/sage/actions/workflows/build.yml) :cloud: &nbsp;&bull;&nbsp; 
-  [Lint](https://github.com/sagemath/sage/actions/workflows/lint.yml) :cloud: &nbsp;&bull;&nbsp; 
+  [Lint](https://github.com/sagemath/sage/actions/workflows/lint.yml) :sunny: &nbsp;&bull;&nbsp; 
   [Build documentation](https://github.com/sagemath/sage/actions/workflows/doc-build.yml) :sunny: 
 
 ## [Documentation](https://sagemath-tobias.netlify.app/)
