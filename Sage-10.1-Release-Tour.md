@@ -1,4 +1,6 @@
-Release candidate (2023)
+Sage 10.0 was released on Aug 20, 2023.
+
+Here is an overview of some of the main changes in this version.
 
 ## Polyhedral geometry
 
@@ -20,7 +22,7 @@ The optional package barvinok has been upgraded to 0.41.7. [#35839](https://gith
 
 
 For a list of all packages and their versions, see
-* https://repology.org/projects/?inrepo=sagemath_develop
+* https://repology.org/projects/?inrepo=sagemath_stable
 
 ## New developer tools, modularization, deprecations
 
@@ -175,8 +177,7 @@ The functions `is_SymbolicVariable`, `is_SymbolicEquation` have been deprecated.
 
 ## Availability of Sage 10.1 and installation help
 
-Sage 10.1 has not been released yet. The first beta, 10.1.beta0, was released on 2023-05-22.
-The first release candidate, 10.1.rc0, is available since 2023-08-13.
+The Sage 10.1 source code is available in the [Sage GitHub repository](https://github.com/sagemath/sage/tree/develop).
 
 ### Sources
 
