@@ -1,4 +1,4 @@
-Sage 10.0 was released on Aug 20, 2023.
+Sage 10.1 was released on Aug 20, 2023.
 
 Here is an overview of some of the main changes in this version.
 
