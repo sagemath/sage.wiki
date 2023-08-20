@@ -37,12 +37,12 @@ For custom search, see [Searching issues and pull requests](https://docs.github.
 
 ## [Release Tours](https://wiki.sagemath.org/ReleaseTours)
 
-- [Sage 10.1 Release Tour](Sage-10.1-Release-Tour) :construction:
+- [Sage 10.2 Release Tour](Sage-10.2-Release-Tour) :construction:
+- [Sage 10.1 Release Tour](Sage-10.1-Release-Tour)
 - [Sage 10.0 Release Tour](Sage-10.0-Release-Tour)
 - [Sage 9.8 Release Tour](Sage-9.8-Release-Tour)
 - [Sage 9.7 Release Tour](Sage-9.7-Release-Tour)
-- [Sage 9.6 Release Tour](Sage-9.6-Release-Tour)
-- [Release Tours for Sage versions up to 9.5](https://wiki.sagemath.org/ReleaseTours)
+- [Release Tours for Sage versions up to 9.6](https://wiki.sagemath.org/ReleaseTours)
 
 ## [Community](https://www.sagemath.org/development-map.html)
 
