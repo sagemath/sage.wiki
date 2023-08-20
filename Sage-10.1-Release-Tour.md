@@ -177,11 +177,9 @@ The functions `is_SymbolicVariable`, `is_SymbolicEquation` have been deprecated.
 
 ## Availability of Sage 10.1 and installation help
 
-The Sage 10.1 source code is available in the [Sage GitHub repository](https://github.com/sagemath/sage/tree/develop).
-
 ### Sources
 
-The source code is available in the [Sage GitHub repository](https://github.com/sagemath/sage/tree/develop).
+The Sage 10.1 source code is available in the [Sage GitHub repository](https://github.com/sagemath/sage/tree/develop).
 
 Sage builds successfully on the following platforms:
 * **Linux 64-bit** (x86_64), see [CI Linux](https://github.com/sagemath/sage/actions/workflows/ci-linux.yml)
