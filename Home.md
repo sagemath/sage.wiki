@@ -8,8 +8,7 @@ Here we provide current and useful information for Sage development activities. 
 - [**Bug reports**](https://github.com/sagemath/sage/issues?q=is:issue+is:open+label:"t:+bug") :two_hearts: <!-- is:issue is:open label:"t: bug" -->
 - [Other issues (in the order of recent update)](https://github.com/sagemath/sage/issues?q=is:issue+is:open+-label:"t:+bug"+sort:updated-desc) <!-- is:issue is:open -label:"t: bug" sort:updated-desc -->
 - [**Issues converted from my trac tickets that need work**](https://github.com/sagemath/sage/issues?q=is:issue+is:open+label:"s:+needs+work"+author:@me) :two_hearts: <!-- is:issue is:open label:"s: needs work" author:@me  -->
-- [Issues created by me](https://github.com/sagemath/sage/issues?q=is:issue+is:open+author:@me) <!-- is:issue is:open author:@me -->
-- [Issues that involve me](https://github.com/sagemath/sage/issues?q=is:issue+is:open+involves:@me) <!-- is:issue is:open involves:@me -->
+- [Issues created by me](https://github.com/sagemath/sage/issues?q=is:issue+is:open+author:@me) <!-- is:issue is:open author:@me --> • [that involve me](https://github.com/sagemath/sage/issues?q=is:issue+is:open+involves:@me) <!-- is:issue is:open involves:@me -->
 - [Closed issues created by me](https://github.com/sagemath/sage/issues?q=is:issue+is:closed+author:@me) <!-- is:issue is:closed author:@me -->
 
 ## [Pull Requests](https://github.com/sagemath/sage/pulls) 
@@ -17,10 +16,8 @@ Here we provide current and useful information for Sage development activities. 
 - [Blockers and criticals](https://github.com/sagemath/sage/pulls?q=is:pr+is:open+label:"p:+blocker+/+1","p:+critical+/+2"+sort:label-asc,created-desc) <!-- is:pr is:open label:"p: blocker / 1","p: critical / 2" sort:label-asc,created-desc  -->
 - [**PRs that need review**](https://github.com/sagemath/sage/pulls?q=is:pr+is:open+label:"s:+needs+review"+sort:created-desc) :two_hearts:  <!-- is:pr is:open label:"s: needs review" sort:created-desc -->
 - [PRs with positive review (in the order of recent update)](https://github.com/sagemath/sage/pulls?q=is:pr+is:open+label:"s:+positive+review"+sort:updated-desc) <!-- is:pr is:open label:"s: positive review" sort:updated-desc -->
-- [Closed PRs merged (after positive review)](https://github.com/sagemath/sage/pulls?q=is:pr+is:closed+is:merged) <!-- is:pr is:closed is:merged -->
-- [Closed PRs not merged](https://github.com/sagemath/sage/pulls?q=is:pr+is:closed+is:unmerged) <!-- is:pr is:closed is:unmerged --> 
-- [**PRs created by me**](https://github.com/sagemath/sage/pulls?q=is:pr+is:open+author:@me) :two_hearts: <!-- is:pr is:open author:@me -->
-- [PRs that involve me](https://github.com/sagemath/sage/issues?q=is:pr+is:open+involves:@me) <!-- is:pr is:open involves:@me -->
+- [Closed PRs merged (after positive review)](https://github.com/sagemath/sage/pulls?q=is:pr+is:closed+is:merged) <!-- is:pr is:closed is:merged --> • [not merged](https://github.com/sagemath/sage/pulls?q=is:pr+is:closed+is:unmerged) <!-- is:pr is:closed is:unmerged --> 
+- [**PRs created by me**](https://github.com/sagemath/sage/pulls?q=is:pr+is:open+author:@me) :two_hearts: <!-- is:pr is:open author:@me --> • [that involve me](https://github.com/sagemath/sage/issues?q=is:pr+is:open+involves:@me) <!-- is:pr is:open involves:@me -->
 - [Closed PRs created by me](https://github.com/sagemath/sage/pulls?q=is:pr+is:closed+author:@me) <!-- is:pr is:closed author:@me -->
 
 For custom search, see [Searching issues and pull requests](https://docs.github.com/en/search-github/searching-on-github/searching-issues-and-pull-requests).
@@ -37,12 +34,7 @@ For custom search, see [Searching issues and pull requests](https://docs.github.
 
 ## [Release Tours](https://wiki.sagemath.org/ReleaseTours)
 
-- [Sage 10.2 Release Tour](Sage-10.2-Release-Tour) :construction:
-- [Sage 10.1 Release Tour](Sage-10.1-Release-Tour)
-- [Sage 10.0 Release Tour](Sage-10.0-Release-Tour)
-- [Sage 9.8 Release Tour](Sage-9.8-Release-Tour)
-- [Sage 9.7 Release Tour](Sage-9.7-Release-Tour)
-- [Release Tours for Sage versions up to 9.6](https://wiki.sagemath.org/ReleaseTours)
+- [10.2 (next)](Sage-10.2-Release-Tour) • **[10.1 (current)](Sage-10.1-Release-Tour)** • [10.0](Sage-10.0-Release-Tour) • [9.8](Sage-9.8-Release-Tour) • [9.7](Sage-9.7-Release-Tour) • [older versions](https://wiki.sagemath.org/ReleaseTours)
 
 ## [Community](https://www.sagemath.org/development-map.html)
 
