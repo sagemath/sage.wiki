@@ -4,7 +4,7 @@ Here is an overview of some of the main changes in this version.
 
 ## Graph Theory
 
-After a period of deprecation ([#22349](https://github.com/sagemath/sage/issues/22349) and [#27408](https://github.com/sagemath/sage/issues/27408)), graph vertices and edges are no longer sorted by default [#36073](https://github.com/sagemath/sage/pull/36073).
+After a period of deprecation ([#22349](https://github.com/sagemath/sage/issues/22349) and [#27408](https://github.com/sagemath/sage/issues/27408)), graph vertices and edges are no longer sorted by default. [#36073](https://github.com/sagemath/sage/pull/36073)
 
 ```py
 sage: G = Graph([(20, 21, 1), (4, 5, 2)])
