@@ -2,6 +2,27 @@ Sage 10.1 was released on Aug 20, 2023.
 
 Here is an overview of some of the main changes in this version.
 
+## Graph Theory
+
+After a period of deprecation ([#22349](https://github.com/sagemath/sage/issues/22349) and [#27408](https://github.com/sagemath/sage/issues/27408)), graph vertices and edges are no longer sorted by default [#36073](https://github.com/sagemath/sage/pull/36073).
+
+```py
+sage: G = Graph([(20, 21, 1), (4, 5, 2)])
+sage: G.vertices()
+[20, 21, 4, 5]
+sage: G.vertices(sort=True)
+[4, 5, 20, 21]
+sage: G.vertices(sort=True, key=lambda x: -x)
+[21, 20, 5, 4]
+sage: G.edges()
+[(20, 21, 1), (4, 5, 2)]
+sage: G.edges(sort=True)
+[(4, 5, 2), (20, 21, 1)]
+sage: G.edges(sort=True, key=lambda e: e[2])
+[(20, 21, 1), (4, 5, 2)]
+```
+
+
 ## Polyhedral geometry
 
 The Sage implementation of the PALP normal form algorithm for lattice polytopes under affine unimodular transformations ([`LatticePolytope.normal_form(algorithm='palp_native'`](https://sagemath-tobias.netlify.app/reference/discrete_geometry/sage/geometry/lattice_polytope.html#sage.geometry.lattice_polytope.LatticePolytopeClass.normal_form)) has been made much faster. [#35997](https://github.com/sagemath/sage/pull/35997)
