@@ -27,6 +27,25 @@ sage: G.edges(sort=True, key=lambda e: e[2])
 
 The Sage implementation of the PALP normal form algorithm for lattice polytopes under affine unimodular transformations ([`LatticePolytope.normal_form(algorithm='palp_native'`](https://sagemath-tobias.netlify.app/reference/discrete_geometry/sage/geometry/lattice_polytope.html#sage.geometry.lattice_polytope.LatticePolytopeClass.normal_form)) has been made much faster. [#35997](https://github.com/sagemath/sage/pull/35997)
 
+
+## Algebra
+
+Sage now provides implementations of the following algebras:
+
+- Octonians [#35630](https://github.com/sagemath/sage/pull/35630)
+- The 27 dimensional exceptional Jordan algebra [#35629](https://github.com/sagemath/sage/pull/35629)
+- Twisted affine Lie algebras [#35591](https://github.com/sagemath/sage/pull/35591)
+- Casimir elements of the universal enveloping algebras of finite dimensional Lie algebras [#35590](https://github.com/sagemath/sage/pull/35590)
+- Down-up algebras and their Verma modules [#35484](https://github.com/sagemath/sage/pull/35484)
+
+There were some bug fixes for Specht modules of the symmetric group. [#35432](https://github.com/sagemath/sage/pull/35432).
+
+
+## Hyperplane arrangements
+
+A type B version of the Ish arrangement was added as an example based on a recent preprint of Tran and Tsujie. [#35757](https://github.com/sagemath/sage/pull/35757)
+
+
 ## Package upgrades
 
 mpmath has been upgraded to 1.3.0. [#35929](https://github.com/sagemath/sage/pull/35929)
