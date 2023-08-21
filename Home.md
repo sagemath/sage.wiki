@@ -34,7 +34,7 @@ For custom search, see [Searching issues and pull requests](https://docs.github.
 
 ## [Release Tours](https://wiki.sagemath.org/ReleaseTours)
 
-- [10.2 (in development)](Sage-10.2-Release-Tour) 
+- [10.2 (in development)](Sage-10.2-Release-Tour) &nbsp;&bull;&nbsp;  
   [10.1](Sage-10.1-Release-Tour) &nbsp;&bull;&nbsp; 
   [10.0](Sage-10.0-Release-Tour) &nbsp;&bull;&nbsp; 
   [9.8](Sage-9.8-Release-Tour) &nbsp;&bull;&nbsp; 
