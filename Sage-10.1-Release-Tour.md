@@ -45,6 +45,9 @@ There were some bug fixes for Specht modules of the symmetric group. [#35432](ht
 
 A type B version of the Ish arrangement was added as an example based on a recent preprint of Tran and Tsujie. [#35757](https://github.com/sagemath/sage/pull/35757)
 
+## Recognisable Series and k-Regular Sequences
+
+Recognisable Series and [k-regular sequences](https://en.wikipedia.org/wiki/K-regular_sequence) have been implemented in the last releases; as of 10.1, the support is no longer considered to be experimental. [#21202](https://github.com/sagemath/sage/issues/21202)
 
 ## Package upgrades
 
