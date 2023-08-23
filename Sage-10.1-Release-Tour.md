@@ -40,6 +40,13 @@ Sage now provides implementations of the following algebras:
 
 There were some bug fixes for Specht modules of the symmetric group. [#35432](https://github.com/sagemath/sage/pull/35432).
 
+## Elliptic curves
+
+- `.lift_x()` is now deterministic. [#35644](https://github.com/sagemath/sage/pull/35644)
+- Composite isogenies of prime-power degree are now computed using faster "sparse strategies". [#34965](https://github.com/sagemath/sage/pull/34965)
+- Comparison of elliptic-curve morphisms is now much faster in some specific cases. [#35494](https://github.com/sagemath/sage/pull/35494)
+- `.set_order()` on elliptic-curve points now supports an optional `multiple=` keyword argument. [#35935](https://github.com/sagemath/sage/pull/35935)
+
 ## Hyperplane arrangements
 
 A type B version of the Ish arrangement was added as an example based on a recent preprint of Tran and Tsujie. [#35757](https://github.com/sagemath/sage/pull/35757)
