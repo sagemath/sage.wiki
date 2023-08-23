@@ -259,6 +259,7 @@ Because of unresolved problems with standard packages GIAC ([#34269](https://git
 
 ### Known problems and workarounds
 
+The Singular package shipped by Homebrew is not suitable for Sage and can lead to crashes. Workaround: Configure Sage to build its own Singular package (`./configure --without-system-singular`). [#35934](https://github.com/sagemath/sage/pull/35934)
 
 ### Help
 
