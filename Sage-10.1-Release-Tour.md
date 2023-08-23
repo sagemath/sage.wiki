@@ -23,11 +23,6 @@ sage: G.edges(sort=True, key=lambda e: e[2])
 ```
 
 
-## Polyhedral geometry
-
-The Sage implementation of the PALP normal form algorithm for lattice polytopes under affine unimodular transformations ([`LatticePolytope.normal_form(algorithm='palp_native'`](https://sagemath-tobias.netlify.app/reference/discrete_geometry/sage/geometry/lattice_polytope.html#sage.geometry.lattice_polytope.LatticePolytopeClass.normal_form)) has been made much faster. [#35997](https://github.com/sagemath/sage/pull/35997)
-
-
 ## Algebra
 
 Sage now provides implementations of the following algebras:
