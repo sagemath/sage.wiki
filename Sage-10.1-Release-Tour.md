@@ -52,7 +52,7 @@ Recognisable Series and [k-regular sequences](https://en.wikipedia.org/wiki/K-re
 
 - Several improvements in the computation of morphisms between two Drinfeld modules. See [#35527](https://github.com/sagemath/sage/pull/35527) for more details
 - The logarithm and the exponential of Drinfeld modules over fields of generic characteristics are now implemented [#35260](https://github.com/sagemath/sage/pull/35260)
-- It is now possible to compute the sets of basic $J$-invariants [#35057](https://github.com/sagemath/sage/pull/35057)
+- It is now possible to compute the set of basic $J$-invariants [#35057](https://github.com/sagemath/sage/pull/35057)
 
 ## Package upgrades
 
