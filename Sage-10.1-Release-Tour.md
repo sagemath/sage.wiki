@@ -27,7 +27,7 @@ sage: G.edges(sort=True, key=lambda e: e[2])
 
 Sage now provides implementations of the following algebras:
 
-- Octonians [#35630](https://github.com/sagemath/sage/pull/35630)
+- Octonions [#35630](https://github.com/sagemath/sage/pull/35630)
 - The 27 dimensional exceptional Jordan algebra [#35629](https://github.com/sagemath/sage/pull/35629)
 - Twisted affine Lie algebras [#35591](https://github.com/sagemath/sage/pull/35591)
 - Casimir elements of the universal enveloping algebras of finite dimensional Lie algebras [#35590](https://github.com/sagemath/sage/pull/35590)
