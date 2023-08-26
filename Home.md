@@ -1,6 +1,4 @@
-# Welcome to Sage Wiki
-
-Here we provide current and useful information for Sage development activities. Feel the pulse!
+Welcome to Sage Wiki! Here we provide current and useful information for Sage development activities. Feel the pulse!
  
 ## [Issues](https://github.com/sagemath/sage/issues?q=is:issue+is:open+sort:updated-desc)
 
