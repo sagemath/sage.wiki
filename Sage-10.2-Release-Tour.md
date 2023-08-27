@@ -12,18 +12,20 @@ For a list of all packages and their versions, see
 
 ## Availability of Sage 10.2 and installation help
 
-Sage 10.2 has not been released yet.
+Sage 10.2 has not been released yet. The first development version, 10.2.beta0, was released on Aug 27, 2023.
 
 ### Sources
 
 The source code is available in the [Sage GitHub repository](https://github.com/sagemath/sage/tree/develop).
 
+Support for building with GCC older than version 8.4 has been removed. [#35810](https://github.com/sagemath/sage/pull/35810)
+
 Sage builds successfully on the following platforms:
-* **Linux 64-bit** (x86_64), see [CI Linux](https://github.com/sagemath/sage/actions/workflows/ci-linux.yml)
-  * ubuntu-{[trusty](https://launchpad.net/ubuntu/trusty)-toolchain-gcc_9, [xenial](https://launchpad.net/ubuntu/xenial)-toolchain-gcc_9, [bionic](https://launchpad.net/ubuntu/bionic)-gcc_8-python3.8, [focal](https://launchpad.net/ubuntu/focal), [jammy](https://launchpad.net/ubuntu/jammy), [kinetic](https://launchpad.net/ubuntu/kinetic), [lunar](https://launchpad.net/ubuntu/lunar), [mantic](https://launchpad.net/ubuntu/mantic)} 
-  * debian-{[buster](https://wiki.debian.org/DebianBuster), [bullseye](https://wiki.debian.org/DebianBullseye), [bookworm](https://wiki.debian.org/DebianBookworm), [sid](https://wiki.debian.org/DebianUnstable)}
-  * linuxmint-{[19](https://linuxmint.com/rel_tara_cinnamon.php), [19.3](https://linuxmint.com/rel_tricia_cinnamon.php), [20.1](https://www.linuxmint.com/rel_ulyssa_cinnamon_whatsnew.php), [20.2](https://linuxmint.com/rel_uma_cinnamon.php), [21](https://linuxmint.com/rel_vanessa_cinnamon.php), [21.1](https://www.linuxmint.com/rel_vera_cinnamon_whatsnew.php), 21.2}
-  * fedora-{[29](https://docs.fedoraproject.org/en-US/fedora/f29/release-notes/), [30](https://docs.fedoraproject.org/en-US/fedora/f30/release-notes/), [31](https://docs.fedoraproject.org/en-US/fedora/f31/release-notes/), [32](https://docs.fedoraproject.org/en-US/fedora/f32/release-notes/), [33](https://docs.fedoraproject.org/en-US/fedora/f33/release-notes/), [34](https://docs.fedoraproject.org/en-US/fedora/f34/release-notes/), [35](https://docs.fedoraproject.org/en-US/fedora/f35/release-notes/), [36](https://docs.fedoraproject.org/en-US/fedora/f36/release-notes/), [37](https://docs.fedoraproject.org/en-US/fedora/f37/release-notes/), [38](https://docs.fedoraproject.org/en-US/fedora/f38/release-notes/), [39](https://fedoraproject.org/wiki/Releases/39/ChangeSet)}
+* **Linux 64-bit** (x86_64)
+  * ubuntu-{[trusty](https://launchpad.net/ubuntu/trusty)-toolchain-gcc_9, [xenial](https://launchpad.net/ubuntu/xenial)-toolchain-gcc_9, [bionic](https://launchpad.net/ubuntu/bionic)-gcc_8, [focal](https://launchpad.net/ubuntu/focal), [jammy](https://launchpad.net/ubuntu/jammy), [kinetic](https://launchpad.net/ubuntu/kinetic), [lunar](https://launchpad.net/ubuntu/lunar), [mantic](https://launchpad.net/ubuntu/mantic)} 
+  * debian-{[buster](https://wiki.debian.org/DebianBuster)-gcc_spkg, [bullseye](https://wiki.debian.org/DebianBullseye), [bookworm](https://wiki.debian.org/DebianBookworm), [trixie](https://wiki.debian.org/DebianTrixie), [sid](https://wiki.debian.org/DebianUnstable)}
+  * linuxmint-{[20.1](https://www.linuxmint.com/rel_ulyssa_cinnamon_whatsnew.php), [20.2](https://linuxmint.com/rel_uma_cinnamon.php), [21](https://linuxmint.com/rel_vanessa_cinnamon.php), [21.1](https://www.linuxmint.com/rel_vera_cinnamon_whatsnew.php), 21.2}
+  * fedora-{[30](https://docs.fedoraproject.org/en-US/fedora/f30/release-notes/), [31](https://docs.fedoraproject.org/en-US/fedora/f31/release-notes/), [32](https://docs.fedoraproject.org/en-US/fedora/f32/release-notes/), [33](https://docs.fedoraproject.org/en-US/fedora/f33/release-notes/), [34](https://docs.fedoraproject.org/en-US/fedora/f34/release-notes/), [35](https://docs.fedoraproject.org/en-US/fedora/f35/release-notes/), [36](https://docs.fedoraproject.org/en-US/fedora/f36/release-notes/), [37](https://docs.fedoraproject.org/en-US/fedora/f37/release-notes/), [38](https://docs.fedoraproject.org/en-US/fedora/f38/release-notes/), [39](https://fedoraproject.org/wiki/Releases/39/ChangeSet)}
   * centos-{7-devtoolset-gcc_11, [stream-8](https://www.centos.org/centos-stream/)-python3.9, [stream-9](https://www.centos.org/centos-stream/)-python3.9}
   * archlinux
   * gentoo
@@ -31,7 +33,6 @@ Sage builds successfully on the following platforms:
   * conda-forge
 * **Linux 32-bit** (i386/i686)
   * ubuntu-bionic-gcc_8
-  * debian-buster
   * debian-bullseye
 * **macOS (Intel)** (x86_64) - with [Homebrew](https://brew.sh/) or without
   * macOS 11.x (Big Sur)
