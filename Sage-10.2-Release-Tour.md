@@ -1,6 +1,19 @@
 Current development cycle (2023)
 
-## Package upgrades
+## Package upgrades and configuration changes
+
+Support for using system Python 3.8.x has been removed; Sage now accepts system Python 3.9.x–3.11.x. This enables major upgrades of SciPy, NumPy, and other packages that follow the NEP 29 schedule for Python version support, later in this development cycle. [#35404](https://github.com/sagemath/sage/pull/35404)
+
+MathJax, providing the math typesetting in the HTML documentation, can now be taken from the system. [#36098](https://github.com/sagemath/sage/pull/36098)
+
+Cython has been upgraded to 0.29.36. This is a transitional change towards Cython 3. [#35084](https://github.com/sagemath/sage/pull/35084)
+
+`gc` and `libatomic_ops` have been upgraded to 8.2.4 and 7.8.0, respectively. [#35743](https://github.com/sagemath/sage/pull/35743) [#35399](https://github.com/sagemath/sage/pull/35399)
+
+The optional package `msolve` has been upgraded to 0.5.0. [#36103](https://github.com/sagemath/sage/pull/36103)
+
+The optional package `normaliz` has been upgraded to 3.10.1. [#36050](https://github.com/sagemath/sage/pull/36050)
+
 
 
 For a list of all packages and their versions, see
