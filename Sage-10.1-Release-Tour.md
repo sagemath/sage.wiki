@@ -56,6 +56,10 @@ Recognisable Series and [k-regular sequences](https://en.wikipedia.org/wiki/K-re
 - The logarithm and the exponential of Drinfeld modules over fields of generic characteristics are now implemented [#35260](https://github.com/sagemath/sage/pull/35260)
 - It is now possible to compute the set of basic $J$-invariants [#35057](https://github.com/sagemath/sage/pull/35057)
 
+## Symplectic manifolds
+
+New operations regarding symplectic forms have been added [#35354](https://github.com/sagemath/sage/pull/35354)
+
 ## Package upgrades
 
 mpmath has been upgraded to 1.3.0. [#35929](https://github.com/sagemath/sage/pull/35929)
