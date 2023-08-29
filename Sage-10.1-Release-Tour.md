@@ -58,7 +58,7 @@ Recognisable Series and [k-regular sequences](https://en.wikipedia.org/wiki/K-re
 
 ## Symplectic manifolds
 
-New operations regarding symplectic forms have been added [#35354](https://github.com/sagemath/sage/pull/35354)
+New operations regarding [symplectic forms](https://doc.sagemath.org/html/en/reference/manifolds/sage/manifolds/differentiable/symplectic_form.html) have been added [#35354](https://github.com/sagemath/sage/pull/35354)
 
 ## Package upgrades
 
