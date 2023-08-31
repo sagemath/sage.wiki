@@ -42,8 +42,8 @@ Welcome to Wiki, providing current and useful information for Sage development a
 - [sage-devel](https://groups.google.com/g/sage-devel) &nbsp;&bull;&nbsp;
   [sage-support](https://groups.google.com/g/sage-support) &nbsp;&bull;&nbsp;
   [sage-release](https://groups.google.com/g/sage-release) &nbsp;&bull;&nbsp;
-  [Zulip](https://sagemath.zulipchat.com) &nbsp;&bull;&nbsp;
-  [Past and future workshops](https://wiki.sagemath.org/SageWiki#Past_and_future_Workshops)  &nbsp;&bull;&nbsp;
+  [Zulip](https://sagemath.zulipchat.com)
+- [Past and future workshops](https://wiki.sagemath.org/SageWiki#Past_and_future_Workshops)  &nbsp;&bull;&nbsp;
   [Google Summer of Code](https://wiki.sagemath.org/GSoC)  &nbsp;&bull;&nbsp;
   [Wiki homepages](https://wiki.sagemath.org/CategoryHomepage)
 
