@@ -6,6 +6,8 @@ Support for using system Python 3.8.x has been removed; Sage now accepts system 
 
 MathJax, providing the math typesetting in the HTML documentation, can now be taken from the system. [#36098](https://github.com/sagemath/sage/pull/36098)
 
+Singular has been upgraded to 4.3.2p7. [#35934](https://github.com/sagemath/sage/pull/35934)
+
 Cython has been upgraded to 0.29.36. This is a transitional change towards Cython 3. [#35084](https://github.com/sagemath/sage/pull/35084)
 
 `gc` and `libatomic_ops` have been upgraded to 8.2.4 and 7.8.0, respectively. [#35743](https://github.com/sagemath/sage/pull/35743) [#35399](https://github.com/sagemath/sage/pull/35399)
@@ -25,7 +27,7 @@ For a list of all packages and their versions, see
 
 ## Availability of Sage 10.2 and installation help
 
-Sage 10.2 has not been released yet. The first development version, 10.2.beta0, was released on Aug 27, 2023.
+Sage 10.2 has not been released yet. The first development version, 10.2.beta0, was released on Aug 27, 2023. The current development version is 10.2.beta1, released on Sep 1, 2023.
 
 ### Sources
 
