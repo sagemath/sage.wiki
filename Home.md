@@ -2,8 +2,8 @@ Welcome to Wiki, providing current information for Sage development activities. 
  
 ## [Issues](https://github.com/sagemath/sage/issues?q=is:issue+is:open+sort:updated-desc)
 
-- [Blockers and criticals](https://github.com/sagemath/sage/issues?q=is:issue+is:open+label:"p:+blocker+/+1","p:+critical+/+2"+sort:label-asc,created-desc) 
-- [**Bug reports**](https://github.com/sagemath/sage/issues?q=is:issue+is:open+label:"t:+bug"+sort:created-desc) &nbsp;&bull;&nbsp;
+- [Blockers and criticals](https://github.com/sagemath/sage/issues?q=is:issue+is:open+label:"p:+blocker+/+1","p:+critical+/+2"+sort:label-asc,created-desc)  &nbsp;&bull;&nbsp;
+  [**Bug reports**](https://github.com/sagemath/sage/issues?q=is:issue+is:open+label:"t:+bug"+sort:created-desc) &nbsp;&bull;&nbsp;
   [Other issues](https://github.com/sagemath/sage/issues?q=is:issue+is:open+-label:"t:+bug"+sort:created-desc) 
 - [**Issues converted from my trac tickets that need work**](https://github.com/sagemath/sage/issues?q=is:issue+is:open+label:"s:+needs+work"+author:@me+sort:created-desc) 
 - [Issues created by me](https://github.com/sagemath/sage/issues?q=is:issue+is:open+author:@me+sort:created-desc) • [that involve me](https://github.com/sagemath/sage/issues?q=is:issue+is:open+involves:@me+sort:created-desc) 
@@ -11,8 +11,8 @@ Welcome to Wiki, providing current information for Sage development activities. 
 
 ## [Pull Requests](https://github.com/sagemath/sage/pulls?q=is:pr+is:open+sort:updated-desc) 
 
-- [Blockers and criticals](https://github.com/sagemath/sage/pulls?q=is:pr+is:open+label:"p:+blocker+/+1","p:+critical+/+2"+sort:label-asc,created-desc) 
-- [**PRs that need review**](https://github.com/sagemath/sage/pulls?q=is:pr+is:open+label:"s:+needs+review"+sort:created-desc) &nbsp;&bull;&nbsp;
+- [Blockers and criticals](https://github.com/sagemath/sage/pulls?q=is:pr+is:open+label:"p:+blocker+/+1","p:+critical+/+2"+sort:label-asc,created-desc) &nbsp;&bull;&nbsp;
+  [**PRs that need review**](https://github.com/sagemath/sage/pulls?q=is:pr+is:open+label:"s:+needs+review"+sort:created-desc) &nbsp;&bull;&nbsp;
   [PRs with positive review](https://github.com/sagemath/sage/pulls?q=is:pr+is:open+label:"s:+positive+review"+sort:updated-desc) 
 - [Closed PRs merged (after positive review)](https://github.com/sagemath/sage/pulls?q=is:pr+is:closed+is:merged+sort:created-desc) • [not merged](https://github.com/sagemath/sage/pulls?q=is:pr+is:closed+is:unmerged+sort:created-desc) 
 - [**PRs created by me**](https://github.com/sagemath/sage/pulls?q=is:pr+is:open+author:@me+sort:created-desc) • [that involve me](https://github.com/sagemath/sage/issues?q=is:pr+is:open+involves:@me+sort:created-desc) 
