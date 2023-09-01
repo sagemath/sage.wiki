@@ -1,4 +1,4 @@
-Welcome to Wiki, providing current and useful information for Sage development activities. Feel the pulse!
+Welcome to Wiki, providing current information for Sage development activities. Feel the pulse!
  
 ## [Issues](https://github.com/sagemath/sage/issues?q=is:issue+is:open+sort:updated-desc)
 
