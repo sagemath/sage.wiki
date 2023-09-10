@@ -4,6 +4,8 @@ Current development cycle (2023)
 
 Support for using system Python 3.8.x has been removed; Sage now accepts system Python 3.9.x–3.11.x. This enables major upgrades of SciPy, NumPy, and other packages that follow the NEP 29 schedule for Python version support, later in this development cycle. [#35404](https://github.com/sagemath/sage/pull/35404)
 
+SciPy has been upgraded to 1.11.2. [#36112](https://github.com/sagemath/sage/pull/36112)
+
 MathJax, providing the math typesetting in the HTML documentation, can now be taken from the system. [#36098](https://github.com/sagemath/sage/pull/36098)
 
 Singular has been upgraded to 4.3.2p7. [#35934](https://github.com/sagemath/sage/pull/35934)
@@ -27,7 +29,7 @@ For a list of all packages and their versions, see
 
 ## Availability of Sage 10.2 and installation help
 
-Sage 10.2 has not been released yet. The first development version, 10.2.beta0, was released on Aug 27, 2023. The current development version is 10.2.beta1, released on Sep 1, 2023.
+Sage 10.2 has not been released yet. The first development version, 10.2.beta0, was released on Aug 27, 2023. The current development version is 10.2.beta2, released on Sep 10, 2023.
 
 ### Sources
 
