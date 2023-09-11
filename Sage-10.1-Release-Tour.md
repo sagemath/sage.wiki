@@ -267,6 +267,8 @@ Because of unresolved problems with standard packages GIAC ([#34269](https://git
 
 The Singular package shipped by Homebrew is not suitable for Sage and can lead to crashes. Workaround: Configure Sage to build its own Singular package (`./configure --without-system-singular`). [#35934](https://github.com/sagemath/sage/pull/35934)
 
+The latest version of ECL (23.9.9) is not suitable for Sage. Workaround: Configure Sage to build its own ECL package (`./configure --without-system-ecl`). [#36235](https://github.com/sagemath/sage/pull/36235)
+
 ### Help
 
 See [README.md](https://github.com/sagemath/sage/blob/develop/README.md) in the source distribution for installation instructions.
