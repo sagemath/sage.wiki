@@ -4,7 +4,7 @@ Current development cycle (2023)
 
 Support for using system Python 3.8.x has been removed; Sage now accepts system Python 3.9.x–3.11.x. This enables major upgrades of SciPy, NumPy, and other packages that follow the NEP 29 schedule for Python version support, later in this development cycle. [#35404](https://github.com/sagemath/sage/pull/35404)
 
-SciPy has been upgraded to 1.11.2. [#36112](https://github.com/sagemath/sage/pull/36112)
+SciPy has been upgraded from 1.10.1 to 1.11.2 ([release notes 1.11](https://docs.scipy.org/doc/scipy/release/1.11.0-notes.html)). [#36112](https://github.com/sagemath/sage/pull/36112)
 
 MathJax, providing the math typesetting in the HTML documentation, can now be taken from the system. [#36098](https://github.com/sagemath/sage/pull/36098)
 
