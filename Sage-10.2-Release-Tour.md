@@ -18,7 +18,7 @@ The optional package `msolve` has been upgraded to 0.5.0. [#36103](https://githu
 
 The optional package `normaliz` has been upgraded to 3.10.1. [#36050](https://github.com/sagemath/sage/pull/36050)
 
-
+[tox](https://tox.wiki/en/latest/index.html) has been upgraded from 3.x to 4.11.1 ([FAQ on new features of tox 4](https://tox.wiki/en/latest/faq.html#new-features-in-tox-4), [upgrading notes](https://tox.wiki/en/latest/upgrading.html#upgrading), [https://tox.wiki/en/latest/changelog.html](changelog)). [#34840](https://github.com/sagemath/sage/issues/34840)
 
 For a list of all packages and their versions, see
 * https://repology.org/projects/?inrepo=sagemath_develop
@@ -29,7 +29,7 @@ For a list of all packages and their versions, see
 
 ## Availability of Sage 10.2 and installation help
 
-Sage 10.2 has not been released yet. The first development version, 10.2.beta0, was released on Aug 27, 2023. The current development version is 10.2.beta2, released on Sep 10, 2023.
+Sage 10.2 has not been released yet. The first development version, 10.2.beta0, was released on Aug 27, 2023. The current development version is 10.2.beta3, released on Sep 16, 2023.
 
 ### Sources
 
