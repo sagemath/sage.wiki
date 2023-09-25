@@ -271,6 +271,8 @@ The latest version of ECL (23.9.9) is not suitable for Sage. Workaround: Configu
 
 On macOS, the SciPy package may fail to build when the Xcode command-line tools version 15.0 are used together with gfortran from Homebrew's GCC package. Workaround: Configure Sage to build its own gfortran (`./configure --without-system-gfortran`).
 
+On macOS, when the Xcode command-line tools version 15.0 are used, also ECM may fail to build. Workaround: Downgrade the Xcode command-line tools to an earlier version.
+
 ### Help
 
 See [README.md](https://github.com/sagemath/sage/blob/develop/README.md) in the source distribution for installation instructions.
