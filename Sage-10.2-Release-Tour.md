@@ -69,6 +69,8 @@ Because of unresolved problems with standard packages GIAC ([#34269](https://git
 
 ### Known problems and workarounds
 
+On macOS, the SciPy package may fail to build when the Xcode command-line tools version 15.0 are used together with gfortran from Homebrew's GCC package. Workaround: Configure Sage to build its own gfortran (`./configure --without-system-gfortran`).
+
 
 ### Help
 
