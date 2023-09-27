@@ -25,6 +25,11 @@ For a list of all packages and their versions, see
 
 ## New developer tools, modularization, deprecations
 
+### Open blocker PRs are applied automatically in CI workflows
+
+Occasionally, a development release may not pass tightened linter requirements, or other breakage may occur that reduces the value of our CI workflows. Developers in the Triage role can now mark a PR as a hotfix for the CI by using the "p: blocker / 1" label. The hotfix PR will then be applied to all CI workflows, until it has been merged into the next beta or closed otherwise. Obviously, caution and restraint are necessary when using the label. [#36338](https://github.com/sagemath/sage/pull/36338)
+
+
 ### Deprecations
 
 The packages `sage.docs`, `sage.finance`, `sage.media`, and several modules in `sage.homology`, `sage.rings`, and `sage.structure` have been removed after deprecation periods expired. [#36300](https://github.com/sagemath/sage/pull/36300), [#36303](https://github.com/sagemath/sage/pull/36303), [#36305](https://github.com/sagemath/sage/pull/36305), [#36306](
