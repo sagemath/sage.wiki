@@ -4,13 +4,13 @@ Current development cycle (2023)
 
 Support for using system Python 3.8.x has been removed; Sage now accepts system Python 3.9.x–3.11.x. This enables major upgrades of SciPy, NumPy, and other packages that follow the NEP 29 schedule for Python version support, later in this development cycle. [#35404](https://github.com/sagemath/sage/pull/35404)
 
+Cython has been upgraded from the classic 0.29.x series to the 3.0.x series, which has been in the making since 2020 ([changelog 3.0.2](https://cython.readthedocs.io/en/latest/src/changes.html)). Sage developers may find the [Cython 3 migration guide](https://cython.readthedocs.io/en/latest/src/userguide/migrating_to_cy30.html) valuable. [#35084](https://github.com/sagemath/sage/pull/35084), [#36109](https://github.com/sagemath/sage/pull/36109), [#36110](https://github.com/sagemath/sage/pull/36110)
+
 SciPy has been upgraded from 1.10.1 to 1.11.2 ([release notes 1.11](https://docs.scipy.org/doc/scipy/release/1.11.0-notes.html)). [#36112](https://github.com/sagemath/sage/pull/36112)
 
 MathJax, providing the math typesetting in the HTML documentation, can now be taken from the system. [#36098](https://github.com/sagemath/sage/pull/36098)
 
 Singular has been upgraded to 4.3.2p7. [#35934](https://github.com/sagemath/sage/pull/35934)
-
-Cython has been upgraded to 0.29.36. This is a transitional change towards Cython 3. [#35084](https://github.com/sagemath/sage/pull/35084)
 
 `gc` and `libatomic_ops` have been upgraded to 8.2.4 and 7.8.0, respectively. [#35743](https://github.com/sagemath/sage/pull/35743) [#35399](https://github.com/sagemath/sage/pull/35399)
 
