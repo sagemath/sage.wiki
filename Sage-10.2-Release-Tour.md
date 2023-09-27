@@ -32,7 +32,7 @@ https://github.com/sagemath/sage/pull/36306), [#36307](https://github.com/sagema
 
 ## Availability of Sage 10.2 and installation help
 
-Sage 10.2 has not been released yet. The first development version, 10.2.beta0, was released on Aug 27, 2023. The current development version is 10.2.beta4, released on Sep 24, 2023.
+Sage 10.2 has not been released yet. The first development version, 10.2.beta0, was released on Aug 27, 2023. The current development version is 10.2.beta5, released on Sep 27, 2023.
 
 ### Sources
 
@@ -69,11 +69,7 @@ Because of unresolved problems with standard packages GIAC ([#34269](https://git
 
 ### Known problems and workarounds
 
-The SciPy package may fail to build, complaining that "meson-python" is not available. Workaround: Run `make meson_python`, then continue with  the build.
-
-On macOS, the SciPy package may also fail to build when the Xcode command-line tools version 15.0 are used together with gfortran from Homebrew's GCC package. Workaround: Configure Sage to build its own gfortran (`./configure --without-system-gfortran`). 
-
-On macOS, when the Xcode command-line tools version 15.0 are used, also ECM may fail to build. Workaround: Downgrade the Xcode command-line tools to an earlier version.
+On macOS, the SciPy package may fail to build when the Xcode command-line tools version 15.0 are used together with gfortran from Homebrew's GCC package. Workaround: Configure Sage to build its own gfortran (`./configure --without-system-gfortran`), or downgrade the Xcode command-line tools.
 
 
 ### Help
