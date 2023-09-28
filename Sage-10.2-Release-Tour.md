@@ -29,6 +29,11 @@ For a list of all packages and their versions, see
 
 Occasionally, a development release may not pass tightened linter requirements, or other breakage may occur that reduces the value of our CI workflows. Developers in the Triage role can now mark a PR as a hotfix for the CI by using the "p: blocker / 1" label. The hotfix PR will then be applied to all CI workflows, until it has been merged into the next beta or closed otherwise. Obviously, caution and restraint are necessary when using the label. [#36338](https://github.com/sagemath/sage/pull/36338)
 
+### `./configure --enable-system-site-packages` (experimental)
+
+Using this new, experimental switch, you allow Sage to see your system site packages, i.e., the Python packages in the system Python installation on top of which the Sage venv is created. The switch allows `./configure` to detect any Python packages that it can see and that meet the version constraints declared in the files `SAGE_ROOT/build/pkgs/*/install-requires.txt`. 
+
+In the current implementation, it does not detect "user" site packages yet. The feature is experimental because it turns on a huge number of system packages, and the only way to be sure that our version constraints are accurate is to have people actually try them. In particular, distribution package maintainers (conda, nix, arch, etc.) may want give it a try because it serves as an early warning system for version incompatibilities.
 
 ### Deprecations
 
