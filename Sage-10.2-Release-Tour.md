@@ -31,7 +31,9 @@ Occasionally, a development release may not pass tightened linter requirements, 
 
 ### `./configure --enable-system-site-packages` (experimental)
 
-Using this new, experimental switch, you allow Sage to see your system site packages, i.e., the Python packages in the system Python installation on top of which the Sage venv is created. The switch allows `./configure` to detect any Python packages that it can see and that meet the version constraints declared in the files `SAGE_ROOT/build/pkgs/*/install-requires.txt`. 
+Using this new, experimental switch, you allow Sage to see your system site packages, i.e., the Python packages in the system Python installation on top of which the Sage venv is created. [#29665](https://github.com/sagemath/sage/issues/29665), [#36256](https://github.com/sagemath/sage/pull/36256), [#36276](https://github.com/sagemath/sage/pull/36276), [#36316](https://github.com/sagemath/sage/pull/36316)
+
+The switch allows `./configure` to detect any Python packages that it can see and that meet the version constraints declared in the files `SAGE_ROOT/build/pkgs/*/install-requires.txt`. 
 
 In the current implementation, it does not detect "user" site packages yet. The feature is experimental because it turns on a huge number of system packages, and the only way to be sure that our version constraints are accurate is to have people actually try them. In particular, distribution package maintainers (conda, nix, arch, etc.) may want give it a try because it serves as an early warning system for version incompatibilities.
 
