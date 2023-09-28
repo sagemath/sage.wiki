@@ -269,9 +269,9 @@ The Singular package shipped by Homebrew is not suitable for Sage and can lead t
 
 The latest version of ECL (23.9.9) is not suitable for Sage. Workaround: Configure Sage to build its own ECL package (`./configure --without-system-ecl`). [#36235](https://github.com/sagemath/sage/pull/36235)
 
-On macOS, the SciPy package may fail to build when the Xcode command-line tools version 15.0 are used together with gfortran from Homebrew's GCC package. Workaround: Configure Sage to build its own gfortran (`./configure --without-system-gfortran`).
+On macOS, the SciPy package may fail to build when the Xcode command-line tools version 15.0 are used together with gfortran from Homebrew's GCC package. Workaround: Configure Sage to build its own gfortran (`./configure --without-system-gfortran`). [#36342](https://github.com/sagemath/sage/issues/36342)
 
-On macOS, when the Xcode command-line tools version 15.0 are used, also ECM may fail to build. Workaround: Downgrade the Xcode command-line tools to an earlier version.
+On macOS, when the Xcode command-line tools version 15.0 are used, also ECM may fail to build. Workaround: Downgrade the Xcode command-line tools to an earlier version. [#36345](https://github.com/sagemath/sage/pull/36345)
 
 ### Help
 
