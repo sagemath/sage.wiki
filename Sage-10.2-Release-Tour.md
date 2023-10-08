@@ -6,9 +6,13 @@ Support for using system Python 3.8.x has been removed; Sage now accepts system 
 
 Cython has been upgraded from the classic 0.29.x series to the 3.0.x series, which has been in the making since 2020 ([changelog 3.0.2](https://cython.readthedocs.io/en/latest/src/changes.html)). Sage developers may find the [Cython 3 migration guide](https://cython.readthedocs.io/en/latest/src/userguide/migrating_to_cy30.html) valuable. [#35084](https://github.com/sagemath/sage/pull/35084), [#36109](https://github.com/sagemath/sage/pull/36109), [#36110](https://github.com/sagemath/sage/pull/36110)
 
+NumPy has been upgraded from 1.23.5 yo 1.26.0. [#34816](https://github.com/sagemath/sage/issues/34816)
+
 SciPy has been upgraded from 1.10.1 to 1.11.2 ([release notes 1.11](https://docs.scipy.org/doc/scipy/release/1.11.0-notes.html)). [#36112](https://github.com/sagemath/sage/pull/36112)
 
 MathJax, providing the math typesetting in the HTML documentation, can now be taken from the system. [#36098](https://github.com/sagemath/sage/pull/36098)
+
+FLINT and arb have been upgraded to 2.9.0 and 2.23.0. [#34102](https://github.com/sagemath/sage/issues/34102), [#34106](https://github.com/sagemath/sage/issues/34106)
 
 Singular has been upgraded to 4.3.2p7. [#35934](https://github.com/sagemath/sage/pull/35934)
 
@@ -31,7 +35,7 @@ Occasionally, a development release may not pass tightened linter requirements, 
 
 ### `./configure --enable-system-site-packages` (experimental)
 
-Using this new, experimental switch, you allow Sage to see your system site packages, i.e., the Python packages in the system Python installation on top of which the Sage venv is created. [#29665](https://github.com/sagemath/sage/issues/29665), [#36256](https://github.com/sagemath/sage/pull/36256), [#36276](https://github.com/sagemath/sage/pull/36276), [#36316](https://github.com/sagemath/sage/pull/36316)
+Using this new, experimental switch, you allow Sage to see your system site packages, i.e., the Python packages in the system Python installation on top of which the Sage venv is created. [#29665](https://github.com/sagemath/sage/issues/29665), [#36256](https://github.com/sagemath/sage/pull/36256), [#36276](https://github.com/sagemath/sage/pull/36276), [#36316](https://github.com/sagemath/sage/pull/36316), [#36382](https://github.com/sagemath/sage/pull/36382)
 
 The switch allows `./configure` to detect any Python packages that it can see and that meet the version constraints declared in the files `SAGE_ROOT/build/pkgs/*/install-requires.txt`. 
 
@@ -44,7 +48,7 @@ https://github.com/sagemath/sage/pull/36306), [#36307](https://github.com/sagema
 
 ## Availability of Sage 10.2 and installation help
 
-Sage 10.2 has not been released yet. The first development version, 10.2.beta0, was released on Aug 27, 2023. The current development version is 10.2.beta5, released on Sep 27, 2023.
+Sage 10.2 has not been released yet. The first development version, 10.2.beta0, was released on Aug 27, 2023. The current development version is 10.2.beta6, released on Oct 8, 2023.
 
 ### Sources
 
