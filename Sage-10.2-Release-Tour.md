@@ -24,6 +24,8 @@ The optional package `normaliz` has been upgraded to 3.10.1. [#36050](https://gi
 
 [tox](https://tox.wiki/en/latest/index.html) has been upgraded from 3.x to 4.11.1 ([FAQ on new features of tox 4](https://tox.wiki/en/latest/faq.html#new-features-in-tox-4), [upgrading notes](https://tox.wiki/en/latest/upgrading.html#upgrading), [changelog](https://tox.wiki/en/latest/changelog.html])). [#34840](https://github.com/sagemath/sage/issues/34840)
 
+System package information for Alpine Linux has been added. [#35285](https://github.com/sagemath/sage/pull/35285)
+
 For a list of all packages and their versions, see
 * https://repology.org/projects/?inrepo=sagemath_develop
 
