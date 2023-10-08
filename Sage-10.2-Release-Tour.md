@@ -6,7 +6,7 @@ Support for using system Python 3.8.x has been removed; Sage now accepts system 
 
 Cython has been upgraded from the classic 0.29.x series to the 3.0.x series, which has been in the making since 2020 ([changelog 3.0.2](https://cython.readthedocs.io/en/latest/src/changes.html)). Sage developers may find the [Cython 3 migration guide](https://cython.readthedocs.io/en/latest/src/userguide/migrating_to_cy30.html) valuable. [#35084](https://github.com/sagemath/sage/pull/35084), [#36109](https://github.com/sagemath/sage/pull/36109), [#36110](https://github.com/sagemath/sage/pull/36110)
 
-NumPy has been upgraded from 1.23.5 yo 1.26.0. [#34816](https://github.com/sagemath/sage/issues/34816)
+NumPy has been upgraded from 1.23.5 to 1.26.0 ([release notes 1.24](https://numpy.org/doc/stable/release/1.24.0-notes.html), [1.25](https://numpy.org/doc/stable/release/1.25.0-notes.html), [1.26](https://numpy.org/doc/stable/release/1.26.0-notes.html)). [#34816](https://github.com/sagemath/sage/issues/34816)
 
 SciPy has been upgraded from 1.10.1 to 1.11.2 ([release notes 1.11](https://docs.scipy.org/doc/scipy/release/1.11.0-notes.html)). [#36112](https://github.com/sagemath/sage/pull/36112)
 
