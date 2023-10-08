@@ -2,7 +2,7 @@ Current development cycle (2023)
 
 ## Package upgrades and configuration changes
 
-Support for using system Python 3.8.x has been removed; Sage now accepts system Python 3.9.x–3.11.x. This enables major upgrades of SciPy, NumPy, and other packages that follow the NEP 29 schedule for Python version support, later in this development cycle. [#35404](https://github.com/sagemath/sage/pull/35404)
+Support for using system Python 3.8.x has been removed; Sage now accepts system Python 3.9.x–3.11.x. This has enabled major upgrades of SciPy, NumPy, and other packages that follow the NEP 29 schedule for Python version support. [#35404](https://github.com/sagemath/sage/pull/35404)
 
 Cython has been upgraded from the classic 0.29.x series to the 3.0.x series, which has been in the making since 2020 ([changelog 3.0.2](https://cython.readthedocs.io/en/latest/src/changes.html)). Sage developers may find the [Cython 3 migration guide](https://cython.readthedocs.io/en/latest/src/userguide/migrating_to_cy30.html) valuable. [#35084](https://github.com/sagemath/sage/pull/35084), [#36109](https://github.com/sagemath/sage/pull/36109), [#36110](https://github.com/sagemath/sage/pull/36110)
 
