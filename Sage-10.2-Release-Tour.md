@@ -87,7 +87,7 @@ Because of unresolved problems with standard packages GIAC ([#34269](https://git
 
 ### Known problems and workarounds
 
-The build of 10.2.beta6 may fail with `Error installing package attrs-23.1.0`. Workaround: Run `make hatchling`. [#36429](https://github.com/sagemath/sage/pull/36429)
+The build of 10.2.beta6 may fail with `Error installing package attrs-23.1.0`. Workaround: Run `make hatchling`. Fixed in 10.2.beta7 [#36429](https://github.com/sagemath/sage/pull/36429)
 
 On macOS, the SciPy package may fail to build when the Xcode command-line tools version 15.0 are used together with gfortran from Homebrew's GCC package. Workaround: Configure Sage to build its own gfortran (`./configure --without-system-gfortran`), or downgrade the Xcode command-line tools.
 
