@@ -8,7 +8,7 @@ Cython has been upgraded from the classic 0.29.x series to the 3.0.x series, whi
 
 NumPy has been upgraded from 1.23.5 to 1.26.0 ([release notes 1.24](https://numpy.org/doc/stable/release/1.24.0-notes.html), [1.25](https://numpy.org/doc/stable/release/1.25.0-notes.html), [1.26](https://numpy.org/doc/stable/release/1.26.0-notes.html)). [#34816](https://github.com/sagemath/sage/issues/34816)
 
-SciPy has been upgraded from 1.10.1 to 1.11.2 ([release notes 1.11](https://docs.scipy.org/doc/scipy/release/1.11.0-notes.html)). [#36112](https://github.com/sagemath/sage/pull/36112)
+SciPy has been upgraded from 1.10.1 to 1.11.3 ([release notes 1.11](https://docs.scipy.org/doc/scipy/release/1.11.0-notes.html)). [#36112](https://github.com/sagemath/sage/pull/36112), [#36412](https://github.com/sagemath/sage/pull/36412)
 
 MathJax, providing the math typesetting in the HTML documentation, can now be taken from the system. [#36098](https://github.com/sagemath/sage/pull/36098)
 
@@ -50,7 +50,7 @@ https://github.com/sagemath/sage/pull/36306), [#36307](https://github.com/sagema
 
 ## Availability of Sage 10.2 and installation help
 
-Sage 10.2 has not been released yet. The first development version, 10.2.beta0, was released on Aug 27, 2023. The current development version is 10.2.beta6, released on Oct 8, 2023.
+Sage 10.2 has not been released yet. The first development version, 10.2.beta0, was released on Aug 27, 2023. The current development version is 10.2.beta7, released on Oct 14, 2023.
 
 ### Sources
 
