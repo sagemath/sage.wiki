@@ -60,6 +60,10 @@ Recognisable Series and [k-regular sequences](https://en.wikipedia.org/wiki/K-re
 
 New operations regarding [symplectic forms](https://doc.sagemath.org/html/en/reference/manifolds/sage/manifolds/differentiable/symplectic_form.html) have been added [#35354](https://github.com/sagemath/sage/pull/35354)
 
+## Knot theory
+
+We have changed the convention of how `PD` codes should be read from *clockwise* to *counterclockwise* as this is the most commonly used method (see [#35665](https://github.com/sagemath/sage/pull/35665)).
+
 ## Package upgrades
 
 mpmath has been upgraded to 1.3.0. [#35929](https://github.com/sagemath/sage/pull/35929)
@@ -206,6 +210,10 @@ individual doctests at a fixed set of tab stops.
 The doctester may issue style warnings when ``# optional/needs`` tags are
 repeated on a whole block of doctests, suggesting to use a block-scoped tag
 instead. The doctest fixer makes these changes automatically.
+
+### New doctest option `--hide`
+
+We have a new option for `sage -t` to detect doctests that need to be marked as `# optional` but are missing the tag (see [#35668](https://github.com/sagemath/sage/pull/35668) and [#34185](https://github.com/sagemath/sage/issues/34185)). If an optional package is installed, the new option pretends that it is not available during the test run.
 
 ### New distribution packages sagemath-{bliss,coxeter3,mcqd,meataxe,sirocco,tdlib}
 
