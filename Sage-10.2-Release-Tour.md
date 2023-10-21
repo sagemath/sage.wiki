@@ -16,6 +16,10 @@ FLINT and arb have been upgraded to 2.9.0 and 2.23.0. [#34102](https://github.co
 
 Singular has been upgraded to 4.3.2p8. [#35934](https://github.com/sagemath/sage/pull/35934), [#36395](https://github.com/sagemath/sage/pull/36395)
 
+Matplotlib has been upgraded to 3.8.0. [#36320](https://github.com/sagemath/sage/pull/36320)
+
+Pillow has been upgraded to 10.0.1. [#36320](https://github.com/sagemath/sage/pull/36320)
+
 `gc` and `libatomic_ops` have been upgraded to 8.2.4 and 7.8.0, respectively. [#35743](https://github.com/sagemath/sage/pull/35743) [#35399](https://github.com/sagemath/sage/pull/35399)
 
 The optional package `msolve` has been upgraded to 0.5.0. [#36103](https://github.com/sagemath/sage/pull/36103)
