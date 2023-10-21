@@ -14,7 +14,7 @@ MathJax, providing the math typesetting in the HTML documentation, can now be ta
 
 FLINT and arb have been upgraded to 2.9.0 and 2.23.0. [#34102](https://github.com/sagemath/sage/issues/34102), [#34106](https://github.com/sagemath/sage/issues/34106)
 
-Singular has been upgraded to 4.3.2p7. [#35934](https://github.com/sagemath/sage/pull/35934)
+Singular has been upgraded to 4.3.2p8. [#35934](https://github.com/sagemath/sage/pull/35934), [#36395](https://github.com/sagemath/sage/pull/36395)
 
 `gc` and `libatomic_ops` have been upgraded to 8.2.4 and 7.8.0, respectively. [#35743](https://github.com/sagemath/sage/pull/35743) [#35399](https://github.com/sagemath/sage/pull/35399)
 
@@ -37,20 +37,26 @@ Occasionally, a development release may not pass tightened linter requirements, 
 
 ### `./configure --enable-system-site-packages` (experimental)
 
-Using this new, experimental switch, you allow Sage to see your system site packages, i.e., the Python packages in the system Python installation on top of which the Sage venv is created. [#29665](https://github.com/sagemath/sage/issues/29665), [#36256](https://github.com/sagemath/sage/pull/36256), [#36276](https://github.com/sagemath/sage/pull/36276), [#36316](https://github.com/sagemath/sage/pull/36316), [#36382](https://github.com/sagemath/sage/pull/36382)
+Using this new, experimental switch, you allow Sage to see your system site packages, i.e., the Python packages in the system Python installation on top of which the Sage venv is created. [#29665](https://github.com/sagemath/sage/issues/29665), [#36256](https://github.com/sagemath/sage/pull/36256), [#36276](https://github.com/sagemath/sage/pull/36276), [#36316](https://github.com/sagemath/sage/pull/36316), [#36332](https://github.com/sagemath/sage/pull/36332), [#36382](https://github.com/sagemath/sage/pull/36382)
 
 The switch allows `./configure` to detect any Python packages that it can see and that meet the version constraints declared in the files `SAGE_ROOT/build/pkgs/*/install-requires.txt`. 
 
 In the current implementation, it does not detect "user" site packages yet. The feature is experimental because it turns on a huge number of system packages, and the only way to be sure that our version constraints are accurate is to have people actually try them. In particular, distribution package maintainers (conda, nix, arch, etc.) may want give it a try because it serves as an early warning system for version incompatibilities.
 
+### `make sagemath_categories-check`
+
+The build and check phases of modularized distribution packages like `sagemath_categories` have been separated. [#36452](https://github.com/sagemath/sage/pull/36452)
+
 ### Deprecations
 
-The packages `sage.docs`, `sage.finance`, `sage.media`, and several modules in `sage.homology`, `sage.rings`, and `sage.structure` have been removed after deprecation periods expired. [#36300](https://github.com/sagemath/sage/pull/36300), [#36303](https://github.com/sagemath/sage/pull/36303), [#36305](https://github.com/sagemath/sage/pull/36305), [#36306](
+The packages `sage.docs`, `sage.finance`, `sage.media`, and several modules in `sage.homology`, `sage.rings`, `sage.structure`, and `sage.symbolics` have been removed after deprecation periods expired. [#36300](https://github.com/sagemath/sage/pull/36300), [#36303](https://github.com/sagemath/sage/pull/36303), [#36304](https://github.com/sagemath/sage/pull/36304), [#36305](https://github.com/sagemath/sage/pull/36305), [#36306](
 https://github.com/sagemath/sage/pull/36306), [#36307](https://github.com/sagemath/sage/pull/36307)
+
+The functions `is_CallableSymbolicExpression`, `is_CallableSymbolicExpressionRing`, `is_Expression`, `is_SymbolicExpressionRing`, as well as the method `Expression.__len__` have been removed after deprecation periods expired. [#36304](https://github.com/sagemath/sage/pull/36304)
 
 ## Availability of Sage 10.2 and installation help
 
-Sage 10.2 has not been released yet. The first development version, 10.2.beta0, was released on Aug 27, 2023. The current development version is 10.2.beta7, released on Oct 14, 2023.
+Sage 10.2 has not been released yet. The first development version, 10.2.beta0, was released on Aug 27, 2023. The current development version is 10.2.beta8, released on Oct 21, 2023.
 
 ### Sources
 
@@ -76,6 +82,7 @@ Sage builds successfully on the following platforms:
   * macOS 11.x (Big Sur)
   * macOS 12.x (Monterey)
   * macOS 13.x (Ventura)
+  * macOS 14.x (Sonoma)
 * **macOS (Apple Silicon, M1/M2)**  - with [Homebrew](https://brew.sh/) or without
   * Make sure that `/usr/local` does not contain an old copy of homebrew (or other software) for x86_64 that you may have copied from an old machine. Homebrew for the M1/M2 is installed in `/opt/homebrew`, not `/usr/local`.
   * Be sure to follow the [README](https://github.com/sagemath/sage/blob/develop/README.md) and the instructions that the `./configure` command issues regarding the installation of system packages from Homebrew or conda.
@@ -86,8 +93,6 @@ You can also [build Sage on top of conda-forge](https://doc.sagemath.org/html/en
 Because of unresolved problems with standard packages GIAC ([#34269](https://github.com/sagemath/sage/issues/34269)), ECL ([#34127](https://github.com/sagemath/sage/issues/34127)), Maxima ([#30796](https://github.com/sagemath/sage/issues/30796)), and the rebasing facility ([#34223](https://github.com/sagemath/sage/issues/34223)), Sage 10.x does not support Cygwin. Users on Windows 10 and 11 can migrate to using [WSL as described in our installation guide](https://doc.sagemath.org/html/en/installation//index.html#windows). A convenient way to use such an installation of Sage is via VS Code's WSL remote. [#34301](https://github.com/sagemath/sage/issues/34301), [#30484](https://github.com/sagemath/sage/issues/30484)
 
 ### Known problems and workarounds
-
-The build of 10.2.beta6 may fail with `Error installing package attrs-23.1.0`. Workaround: Run `make hatchling`. Fixed in 10.2.beta7 [#36429](https://github.com/sagemath/sage/pull/36429)
 
 On macOS, the SciPy package may fail to build when the Xcode command-line tools version 15.0 are used together with gfortran from Homebrew's GCC package. Workaround: Configure Sage to build its own gfortran (`./configure --without-system-gfortran`), or downgrade the Xcode command-line tools.
 
