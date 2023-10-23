@@ -2,31 +2,39 @@ Current development cycle (2023)
 
 ## Package upgrades and configuration changes
 
+### Python / Cython 
+
 Support for using system Python 3.8.x has been removed; Sage now accepts system Python 3.9.x–3.11.x. This has enabled major upgrades of SciPy, NumPy, and other packages that follow the NEP 29 schedule for Python version support. [#35404](https://github.com/sagemath/sage/pull/35404)
 
 Cython has been upgraded from the classic 0.29.x series to the 3.0.x series, which has been in the making since 2020 ([changelog 3.0.2](https://cython.readthedocs.io/en/latest/src/changes.html)). Sage developers may find the [Cython 3 migration guide](https://cython.readthedocs.io/en/latest/src/userguide/migrating_to_cy30.html) valuable. [#35084](https://github.com/sagemath/sage/pull/35084), [#36109](https://github.com/sagemath/sage/pull/36109), [#36110](https://github.com/sagemath/sage/pull/36110)
+
+### NumPy / SciPy / Matplotlib
 
 NumPy has been upgraded from 1.23.5 to 1.26.0 ([release notes 1.24](https://numpy.org/doc/stable/release/1.24.0-notes.html), [1.25](https://numpy.org/doc/stable/release/1.25.0-notes.html), [1.26](https://numpy.org/doc/stable/release/1.26.0-notes.html)). [#34816](https://github.com/sagemath/sage/issues/34816)
 
 SciPy has been upgraded from 1.10.1 to 1.11.3 ([release notes 1.11](https://docs.scipy.org/doc/scipy/release/1.11.0-notes.html)). [#36112](https://github.com/sagemath/sage/pull/36112), [#36412](https://github.com/sagemath/sage/pull/36412)
 
-MathJax, providing the math typesetting in the HTML documentation, can now be taken from the system. [#36098](https://github.com/sagemath/sage/pull/36098)
+Matplotlib has been upgraded to 3.8.0. [#36320](https://github.com/sagemath/sage/pull/36320)
+
+### Bordeaux / Kaiserslautern / Paris
 
 FLINT and arb have been upgraded to 2.9.0 and 2.23.0. [#34102](https://github.com/sagemath/sage/issues/34102), [#34106](https://github.com/sagemath/sage/issues/34106)
 
 Singular has been upgraded to 4.3.2p8. [#35934](https://github.com/sagemath/sage/pull/35934), [#36395](https://github.com/sagemath/sage/pull/36395)
 
-Matplotlib has been upgraded to 3.8.0. [#36320](https://github.com/sagemath/sage/pull/36320)
+The optional package [`msolve`](https://msolve.lip6.fr/team/index.html) has been upgraded to 0.5.0. [#36103](https://github.com/sagemath/sage/pull/36103)
+
+### Other upgrades
 
 Pillow has been upgraded to 10.0.1. [#36320](https://github.com/sagemath/sage/pull/36320)
 
+MathJax, providing the math typesetting in the HTML documentation, can now be taken from the system. [#36098](https://github.com/sagemath/sage/pull/36098)
+
 `gc` and `libatomic_ops` have been upgraded to 8.2.4 and 7.8.0, respectively. [#35743](https://github.com/sagemath/sage/pull/35743) [#35399](https://github.com/sagemath/sage/pull/35399)
 
-The optional package `msolve` has been upgraded to 0.5.0. [#36103](https://github.com/sagemath/sage/pull/36103)
+[tox](https://tox.wiki/en/latest/index.html) has been upgraded from 3.x to 4.11.1 ([FAQ on new features of tox 4](https://tox.wiki/en/latest/faq.html#new-features-in-tox-4), [upgrading notes](https://tox.wiki/en/latest/upgrading.html#upgrading), [changelog](https://tox.wiki/en/latest/changelog.html])). [#34840](https://github.com/sagemath/sage/issues/34840)
 
 The optional package `normaliz` has been upgraded to 3.10.1. [#36050](https://github.com/sagemath/sage/pull/36050)
-
-[tox](https://tox.wiki/en/latest/index.html) has been upgraded from 3.x to 4.11.1 ([FAQ on new features of tox 4](https://tox.wiki/en/latest/faq.html#new-features-in-tox-4), [upgrading notes](https://tox.wiki/en/latest/upgrading.html#upgrading), [changelog](https://tox.wiki/en/latest/changelog.html])). [#34840](https://github.com/sagemath/sage/issues/34840)
 
 System package information for Alpine Linux has been added. [#35285](https://github.com/sagemath/sage/pull/35285)
 
