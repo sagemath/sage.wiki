@@ -66,6 +66,8 @@ https://github.com/sagemath/sage/pull/36306), [#36307](https://github.com/sagema
 
 The functions `is_CallableSymbolicExpression`, `is_CallableSymbolicExpressionRing`, `is_Expression`, `is_SymbolicExpressionRing`, as well as the method `Expression.__len__` have been removed after deprecation periods expired. [#36304](https://github.com/sagemath/sage/pull/36304)
 
+The backslash operator has been deprecated. [#36394](https://github.com/sagemath/sage/pull/36394)
+
 ## Availability of Sage 10.2 and installation help
 
 Sage 10.2 has not been released yet. The first development version, 10.2.beta0, was released on Aug 27, 2023. The current development version is 10.2.beta8, released on Oct 21, 2023.
