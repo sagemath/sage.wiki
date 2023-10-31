@@ -46,3 +46,5 @@ for branch in $(git branch | cut -c 3-); do
     fi
 done
 ```
+
+*Acknowledgment:* Thanks, ChatGPT!
