@@ -4,8 +4,11 @@ Current development cycle (2023)
 
 Live documentation has arrived. To experience it, rebuild Sage with `export SAGE_LIVE_DOC=yes && make -j4`. Then every doc page gets "Make live" button that activates code examples. The button is half hidden at the middle of the right edge. It becomes "Ready" when the Sage kernel is fully loaded. You may experiment with the examples while modifying code in place. Code is run by the Sage kernel built from the [Sage Binder repo](https://github.com/sagemath/sage-binder-env). 
 
-You may find the kernel loading too slow. Sorry about that! A workaround is to rebuild Sage with `export SAGE_LIVE_DOC=yes && export SAGE_JUPYTER_SERVER=http://localhost:8889 && make -j4`. Before browsing documentation, run a local Jupyter server by  
-
+You may find the kernel loading too slow. Sorry about that! A workaround is to rebuild Sage with 
+```
+export SAGE_LIVE_DOC=yes && export SAGE_JUPYTER_SERVER=http://localhost:8889 && make -j4
+``` 
+Before browsing documentation, run a local Jupyter server by  
 ```bash
 ./sage --notebook=jupyterlab \
   --ServerApp.token='secret' \
