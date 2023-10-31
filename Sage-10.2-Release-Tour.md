@@ -6,11 +6,11 @@ Current development cycle (2023)
 
 Support for using system Python 3.8.x has been removed; Sage now accepts system Python 3.9.x–3.11.x. This has enabled major upgrades of SciPy, NumPy, and other packages that follow the NEP 29 schedule for Python version support. [#35404](https://github.com/sagemath/sage/pull/35404)
 
-Cython has been upgraded from the classic 0.29.x series to the 3.0.x series, which has been in the making since 2020 ([changelog 3.0.2](https://cython.readthedocs.io/en/latest/src/changes.html)). Sage developers may find the [Cython 3 migration guide](https://cython.readthedocs.io/en/latest/src/userguide/migrating_to_cy30.html) valuable. [#35084](https://github.com/sagemath/sage/pull/35084), [#36109](https://github.com/sagemath/sage/pull/36109), [#36110](https://github.com/sagemath/sage/pull/36110)
+Cython has been upgraded from the classic 0.29.x series to the 3.0.x series, which has been in the making since 2020 ([changelog 3.0.2](https://cython.readthedocs.io/en/latest/src/changes.html)). Sage developers may find the [Cython 3 migration guide](https://cython.readthedocs.io/en/latest/src/userguide/migrating_to_cy30.html) valuable. [#35084](https://github.com/sagemath/sage/pull/35084), [#36109](https://github.com/sagemath/sage/pull/36109), [#36110](https://github.com/sagemath/sage/pull/36110), [#36416](https://github.com/sagemath/sage/pull/36416)
 
 ### NumPy / SciPy / Matplotlib
 
-NumPy has been upgraded from 1.23.5 to 1.26.0 ([release notes 1.24](https://numpy.org/doc/stable/release/1.24.0-notes.html), [1.25](https://numpy.org/doc/stable/release/1.25.0-notes.html), [1.26](https://numpy.org/doc/stable/release/1.26.0-notes.html)). [#34816](https://github.com/sagemath/sage/issues/34816)
+NumPy has been upgraded from 1.23.5 to 1.26.1 ([release notes 1.24](https://numpy.org/doc/stable/release/1.24.0-notes.html), [1.25](https://numpy.org/doc/stable/release/1.25.0-notes.html), [1.26](https://numpy.org/doc/stable/release/1.26.0-notes.html)). [#34816](https://github.com/sagemath/sage/issues/34816), [#36509](https://github.com/sagemath/sage/pull/36509)
 
 SciPy has been upgraded from 1.10.1 to 1.11.3 ([release notes 1.11](https://docs.scipy.org/doc/scipy/release/1.11.0-notes.html)). [#36112](https://github.com/sagemath/sage/pull/36112), [#36412](https://github.com/sagemath/sage/pull/36412)
 
@@ -22,9 +22,13 @@ FLINT and arb have been upgraded to 2.9.0 and 2.23.0. [#34102](https://github.co
 
 Singular has been upgraded to 4.3.2p8. [#35934](https://github.com/sagemath/sage/pull/35934), [#36395](https://github.com/sagemath/sage/pull/36395)
 
+PARI has been upgraded to 2.15.4. [#35302](https://github.com/sagemath/sage/pull/35302)
+
 The optional package [`msolve`](https://msolve.lip6.fr/team/index.html) has been upgraded to 0.5.0. [#36103](https://github.com/sagemath/sage/pull/36103)
 
 ### Other upgrades
+
+Nauty has been upgraded to 2.8.6. [#36541](https://github.com/sagemath/sage/pull/36541)
 
 Pillow has been upgraded to 10.0.1. [#36320](https://github.com/sagemath/sage/pull/36320)
 
@@ -70,7 +74,7 @@ The backslash operator has been deprecated. [#36394](https://github.com/sagemath
 
 ## Availability of Sage 10.2 and installation help
 
-Sage 10.2 has not been released yet. The first development version, 10.2.beta0, was released on Aug 27, 2023. The current development version is 10.2.beta8, released on Oct 21, 2023.
+Sage 10.2 has not been released yet. The first development version, 10.2.beta0, was released on Aug 27, 2023. The current development version is 10.2.beta9, released on Oct 30, 2023.
 
 ### Sources
 
