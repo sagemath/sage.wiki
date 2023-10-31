@@ -239,4 +239,4 @@ Links to the previous discussions regarding NEP 29 in the SageMath community:
 - [#35403](https://github.com/sagemath/sage/pull/35403) (Mar 2023–Jun 2023)
 - [#35404](https://github.com/sagemath/sage/pull/35404) (Mar 2023–May 2023)
 - https://groups.google.com/g/sage-devel/c/3Zoq0CNE1hE (May 2023)
-- https://groups.google.com/g/sage-devel/c/sVeu16vaEqo (May 2023–)
+- https://groups.google.com/g/sage-devel/c/sVeu16vaEqo (May 2023–Jul 2023)
