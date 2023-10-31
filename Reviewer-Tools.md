@@ -31,7 +31,7 @@ Usage: `gh-close-merged`
 # Iterate over all local branches
 for branch in $(git branch | cut -c 3-); do
     # Check if the branch name matches the format
-    if [[ $branch =~ ^p/([0-9]+)/ ]]; then
+    if [[ $branch =~ ^p/([0-9]+) ]]; then
         # Extract the PR number from the branch name
         branch_pr_number=${BASH_REMATCH[1]}
 
