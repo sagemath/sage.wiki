@@ -31,13 +31,13 @@ NEP 29 is followed by many scientific packages such as SciPy, Matplotlib, IPytho
   - [scipy/scipy#14655](https://github.com/scipy/scipy/pull/14655) dropping Python 3.7 opened/merged Aug 2021 (NEP 29: Dec 2021) in main branch for anticipated Feb 2022 release of SciPy 1.8. (Continued to make patch releases 1.7.2, 1.7.3 in Nov 2021 that kept Python 3.7 support.)
   - [scipy/scipy#17959](https://github.com/scipy/scipy/pull/17959) dropping Python 3.8 opened/merged Feb 2023 (NEP 29: Apr 2023) in main branch for anticipated Jun 2023 release of SciPy 1.11. 
 
-- Matplotlib: Minor releases 1-2 times per year, followed by patch releases. [policy](https://matplotlib.org/stable/devel/min_dep_policy.html#minimum-version-of-dependencies-policy): "Matplotlib follows NEP 29]." Latest release 3.7.2 (Jul 2023) still suports Python 3.7. [matplotlib/matplotlib#24919](https://github.com/matplotlib/matplotlib/pull/24919) dropping Python 3.8 opened/merged Jan 2023 (NEP 29: Apr 2023) in main branch leading to a future 3.8 release. (Continued to [release 3.7 in Feb 2023](https://pypi.org/project/matplotlib/#history), followed by patch releases.
+- Matplotlib: Minor releases 1-2 times per year, followed by patch releases. [policy](https://matplotlib.org/stable/devel/min_dep_policy.html#minimum-version-of-dependencies-policy): "Matplotlib follows NEP 29]." Release 3.7.2 (latest as of Jul 2023) still supported Python 3.7. [matplotlib/matplotlib#24919](https://github.com/matplotlib/matplotlib/pull/24919) dropping Python 3.8 opened/merged Jan 2023 (NEP 29: Apr 2023) in main branch leading to a future Matplotlib 3.8 release. The project continued to [release 3.7 in Feb 2023](https://pypi.org/project/matplotlib/#history), followed by patch releases through Sep 2023. Matplotlib 3.8 was released in Sep 2023.
 
 - TBD: Expand with more examples on what "following NEP 29" means for the mentioned projects. 
 
 There are not many other documented policies. As said above, most scientific python projects follow NEP 29. Most projects in web development (e.g flask) seem to drop a version once it reaches EOL. Machine learning projects follow a similar EOL policy (e.g. tensorflow) or roughly follow NEP 29 (scikit-learn). Some end-user applications have even stricter version constraints then NEP 29 (e.g. home-assistant only supports the two latest minor releases).
 
-- Jupyter notebook [supports Python 3.8 in its main branch as of Jul 2023](https://github.com/jupyter/notebook/blob/main/pyproject.toml#L10); a [discussion of NEP 29](https://github.com/jupyter/notebook/issues/5538) did not lead to its adoption.
+- Jupyter notebook [supports Python 3.8 in its main branch as of Oct 2023](https://github.com/jupyter/notebook/blob/main/pyproject.toml#L10); a [discussion of NEP 29 in 2020](https://github.com/jupyter/notebook/issues/5538) did not lead to its adoption.
 
 The conda-forge distribution [dropped Python 3.7 in Oct 2022](https://github.com/conda-forge/conda-forge-pinning-feedstock/issues/2623) (NEP 29: Dec 2021) and still supports Python 3.8 as of Jul 2023. (The conda software itself [dropped Python 3.7 in May 2023](https://conda.io/projects/conda/en/latest/release-notes.html#id10).)
 
@@ -186,7 +186,10 @@ As with all PRs in the SageMath project, the burden of building a case that the 
 - Concrete benefits > generalities: For example, name the Python feature(s) that the Drop PR enables to use in the Sage library, and make an effort of demonstrating to the developer community the use of these features in improving the Sage library. (See [Review of Python 3 features that sagelib should use systematically #29756](https://github.com/sagemath/sage/issues/29756); as of Jul 2023, the Sage library makes only very limited use of features introduced in Python 3.8.)
 - Concrete costs > generalities: For example, list bug reports, PRs with necessary workarounds, etc. that are evidence that supporting this Python version is creating extra work for developers / the community. Assume that all participants in the discussion are aware of [the various costs and risks as abstract principles](https://github.com/sagemath/sage/wiki/NEP-29:-Python-version-strategy#list-but-not-quantification-of-costs-risks-and-benefits-of-version-support-policies).
 
-It is invalid to suggest that the burden is reversed, for example by demanding that the Drop PR has to be approved and merged immediately because the work on it has been done already; or that the reviewer first has to build a detailed case against the Drop PR; or to demand that the Drop PR has to be approved because the discussion of it wastes developer time.
+It is invalid to suggest that the burden is reversed, for example:
+- by demanding that the Drop PR has to be approved and merged immediately because the work on it has been done already; 
+- or that the reviewer first has to build a detailed case against the Drop PR; 
+- or to demand that the Drop PR has to be approved because the discussion of it wastes developer time.
 
 # Discussion
 
