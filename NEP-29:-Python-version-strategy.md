@@ -101,11 +101,12 @@ List of the PRs with changes to supported system version of python3 and other pa
 - [#34268](https://github.com/sagemath/sage/issues/34268) R >= 3.5: opened Aug 2022, 6 participants, elements of the discussion: the dropped support for old LTS platforms, whether to do >= 4.0, user base of SageMathCell; merged Oct 2022. 
 - [#34857](https://github.com/sagemath/sage/issues/34857) Giac >= 1.9: opened Dec 2022, 3 participants; merged Jan 2023.
 - [#35810](https://github.com/sagemath/sage/pull/35810) GCC >= 8.4: opened Jun 2023, 2 participants; merged Aug 2023 (early 10.2).
-In all cases, discussions as normal on PRs took place, leading to a decision.
 - [#36112](https://github.com/sagemath/sage/pull/36112) meson >= 1.1.0: opened Aug 2023, 2 participants; merged Sep 2023.
 - [#36176](https://github.com/sagemath/sage/pull/36176) tox >= 4.2.7: opened Sep 2023, 2 participants; merged Sep 2023.
 - [#34106](https://github.com/sagemath/sage/issues/34106) FLINT >= 2.9: opened Jul 2022, 2 participants; merged Oct 2023.
 - [#36509](https://github.com/sagemath/sage/pull/36509) meson >= 1.2.0: opened Oct 2023, 3 participants; merged Oct 2023.
+
+In all cases, discussions as normal on PRs took place, leading to a decision.
 
 
 ## List (but not quantification) of costs, risks, and benefits of version support policies
