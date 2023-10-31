@@ -67,7 +67,7 @@ An example for a PR dropping Python 3.8 can be found at https://github.com/sagem
 - Sage 9.4 (Aug 2021) [dropped support for Python 3.6 again](https://wiki.sagemath.org/ReleaseTours/sage-9.4). 
 At this time, the [EOL of Python 3.6](https://endoflife.date/python) and the [NEP 29 drop of Python 3.7](https://numpy.org/neps/nep-0029-deprecation_policy.html#support-table) were just a few months away (Dec 2021). 
 - We dropped support for Python 3.7 a bit faster, [in Sage 9.7](https://github.com/sagemath/sage/wiki/Sage-9.7-Release-Tour#package-upgrades) (Sep 2022); the [EOL of Python 3.7 was Jun 2023](https://endoflife.date/python). (It would have been conforming to NEP 29 for the Sage project to drop Python 3.7 at the beginning of the release cycle of Sage 9.6. Alternatively, the Sage project could have decided on a release date for Sage 9.5 after the Dec 2021 NEP 29 drop date and to drop it at the beginning of the Sage 9.5 cycle for this release. In current practice, no detailed planning of release dates takes place, but [Sage 9.5 happened to be released after the NEP 29 drop date, in January 2022](https://wiki.sagemath.org/ReleaseTours/sage-9.5).) 
-- [Python 3.8 was released](https://endoflife.date/python) not 1 year after Python 3.7, but rather 1 year and 4 months; likewise for the EOLs. The same drop speed (relative to EOL) that we used for Python 3.7 would mean to drop Python 3.8 in a Sage release with release date in December 2023 or January 2024. (NEP 29 dropped Python 3.8 in Apr 2023.)
+- [Python 3.8 was released](https://endoflife.date/python) not 1 year after Python 3.7, but rather 1 year and 4 months; likewise for the EOLs. The same drop speed (relative to EOL) that we used for Python 3.7 would mean to drop Python 3.8 in a Sage release with release date in December 2023 or January 2024. (NEP 29 dropped Python 3.8 in Apr 2023.) We dropped Python 3.8 in [#35404](https://github.com/sagemath/sage/pull/35404), merged at the beginning of the Sage 10.2 release cycle, with an expected release date of November or December 2023.
 
 ### Factors
 
@@ -88,7 +88,7 @@ TBD expand, incorporate material from last section
 
 ### Decision Making
 
-List of the PRs with changes to supported system version of python3 and other packages (`git log --first-parent build/pkgs/*/{spkg-configure.m4,install-requires.txt}`) since 2020, excluding the open PR [Drop support for Python 3.8 #35404](https://github.com/sagemath/sage/pull/35404):
+List of the PRs with changes to supported system version of python3 and other packages (`git log --first-parent build/pkgs/*/{spkg-configure.m4,install-requires.txt}`) since 2020, excluding the PR [Drop support for Python 3.8 #35404](https://github.com/sagemath/sage/pull/35404) that had prompted this discussion:
 
 - [#29462](https://github.com/sagemath/sage/issues/29462) nauty >= 2.6: opened Apr 2020, 2 participants; merged Apr 2020.
 - [#30551](https://github.com/sagemath/sage/issues/30551) Python >= 3.7: opened Sep 2020, 5 participants, elements of the discussion: NEP29 schedule, SciPy/NumPy/NetworkX drop schedule, Ubuntu 18.04's default Python, availability of newer Python in installable packages or pyenv; merged May 2021.
@@ -100,8 +100,12 @@ List of the PRs with changes to supported system version of python3 and other pa
 - [#34266](https://github.com/sagemath/sage/issues/34266) GCC >= 8: opened Aug 2022 (prereq of [numpy](https://github.com/sagemath/sage/issues/34110) upgrade), 2 participants, held to beginning of 9.8 cycle; merged Sep 2022.
 - [#34268](https://github.com/sagemath/sage/issues/34268) R >= 3.5: opened Aug 2022, 6 participants, elements of the discussion: the dropped support for old LTS platforms, whether to do >= 4.0, user base of SageMathCell; merged Oct 2022. 
 - [#34857](https://github.com/sagemath/sage/issues/34857) Giac >= 1.9: opened Dec 2022, 3 participants; merged Jan 2023.
-
+- [#35810](https://github.com/sagemath/sage/pull/35810) GCC >= 8.4: opened Jun 2023, 2 participants; merged Aug 2023 (early 10.2).
 In all cases, discussions as normal on PRs took place, leading to a decision.
+- [#36112](https://github.com/sagemath/sage/pull/36112) meson >= 1.1.0: opened Aug 2023, 2 participants; merged Sep 2023.
+- [#36176](https://github.com/sagemath/sage/pull/36176) tox >= 4.2.7: opened Sep 2023, 2 participants; merged Sep 2023.
+- [#34106](https://github.com/sagemath/sage/issues/34106) FLINT >= 2.9: opened Jul 2022, 2 participants; merged Oct 2023.
+- [#36509](https://github.com/sagemath/sage/pull/36509) meson >= 1.2.0: opened Oct 2023, 3 participants; merged Oct 2023.
 
 
 ## List (but not quantification) of costs, risks, and benefits of version support policies
