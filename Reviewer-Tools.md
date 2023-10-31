@@ -1,5 +1,10 @@
 Bash scripts useful to review PRs locally. 
 
+Dependencies:
+
+- GitHub CLI: https://cli.github.com
+- jq: https://jqlang.github.io/jq
+
 ### `gh-review`
 
 Create a local branch named `p/12345/pr-description` from a GitHub PR #12345.
