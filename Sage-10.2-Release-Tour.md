@@ -8,7 +8,7 @@ You may find the kernel loading too slow. Sorry but that's what we get for free.
 ```
 export SAGE_LIVE_DOC=yes && export SAGE_JUPYTER_SERVER=http://localhost:8889 && make -j4
 ``` 
-Before browsing documentation, run a local Jupyter server by  
+and, before browsing documentation, run a local Jupyter server by  
 ```bash
 ./sage --notebook=jupyterlab \
   --ServerApp.token='secret' \
