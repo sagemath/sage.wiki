@@ -1,4 +1,4 @@
-Current development cycle (2023)
+Release candidate (2023)
 
 ## Live Documentation
 
@@ -94,7 +94,7 @@ The backslash operator has been deprecated. [#36394](https://github.com/sagemath
 
 ## Availability of Sage 10.2 and installation help
 
-Sage 10.2 has not been released yet. The first development version, 10.2.beta0, was released on Aug 27, 2023. The current development version is 10.2.beta9, released on Oct 30, 2023.
+Sage 10.2 has not been released yet. The first development version, 10.2.beta0, was released on Aug 27, 2023. The first release candidate, 10.2.rc0, was tagged on Nov 5, 2023.
 
 ### Sources
 
