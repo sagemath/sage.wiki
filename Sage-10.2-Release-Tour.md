@@ -134,6 +134,8 @@ Because of unresolved problems with standard packages GIAC ([#34269](https://git
 
 On macOS, the SciPy package may fail to build when the Xcode command-line tools version 15.0 are used together with gfortran from Homebrew's GCC package. Workaround: Configure Sage to build its own gfortran (`./configure --without-system-gfortran`), or downgrade the Xcode command-line tools. [#36599](https://github.com/sagemath/sage/pull/36599)
 
+On newer systems that ship Perl >= 5.38, the optional package polymake does not build. Workaround: Install a suitable older version of Perl, for example [using `perlbrew`, as recommended by the polymake project](https://polymake.org/doku.php/install/install#perlbrew). [#36023](https://github.com/sagemath/sage/issues/36023)
+
 On ubuntu-mantic, the Maxima package may fail to build when system ECL is in use. Workaround: Use `./configure --without-system-ecl` [#36672](https://github.com/sagemath/sage/issues/36672)
 
 ### Help
