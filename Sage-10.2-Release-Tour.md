@@ -134,6 +134,7 @@ Because of unresolved problems with standard packages GIAC ([#34269](https://git
 
 On macOS, the SciPy package may fail to build when the Xcode command-line tools version 15.0 are used together with gfortran from Homebrew's GCC package. Workaround: Configure Sage to build its own gfortran (`./configure --without-system-gfortran`), or downgrade the Xcode command-line tools. [#36599](https://github.com/sagemath/sage/pull/36599)
 
+On ubuntu-mantic, the Maxima package may fail to build when system ECL is in use. Workaround: Use `./configure --without-system-ecl` [#36672](https://github.com/sagemath/sage/issues/36672)
 
 ### Help
 
