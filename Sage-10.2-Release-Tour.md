@@ -1,6 +1,10 @@
 Release candidate (2023)
 
-## Live Documentation
+## Algebraic topology
+
+[#36310](https://github.com/sagemath/sage/pull/36310)
+
+## Live documentation
 
 Live documentation has arrived. To experience it, rebuild Sage with `export SAGE_LIVE_DOC=yes && make -j4`. Then every doc page gets "Make live" button that activates code examples. The button is half hidden at the middle of the right edge. It becomes "Ready" when the Sage kernel is fully loaded. You may experiment with the examples while modifying code in place. Code is run by the Sage kernel built from the [Sage Binder repo](https://github.com/sagemath/sage-binder-env). 
 
