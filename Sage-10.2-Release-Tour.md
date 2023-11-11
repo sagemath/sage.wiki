@@ -8,7 +8,7 @@ Release candidate (2023)
 
 ### Documentation preview in all languages
 
-Sage docs in non-English languages are available in our (documentation preview)[https://sagemath-tobias.netlify.app].
+Sage docs in non-English languages are available in our [documentation preview](https://sagemath-tobias.netlify.app).
 
 ### Live documentation
 
