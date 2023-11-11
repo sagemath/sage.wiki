@@ -91,12 +91,13 @@ In the current implementation, it does not detect "user" site packages yet. The 
 
 ### Modularization
 
-Portions of the documentation can now be [conditionalized using Sphinx tags](https://deploy-livedoc--sagemath-tobias.netlify.app/html/en/developer/sage_manuals#making-portions-of-the-reference-manual-conditional-on-optional-features) corresponding to dynamically detectable features. [#36495](https://github.com/sagemath/sage/pull/36495)
+Portions of the documentation can now be [conditionalized using Sphinx tags](https://deploy-livedoc--sagemath-tobias.netlify.app/html/en/developer/sage_manuals#making-portions-of-the-reference-manual-conditional-on-optional-features) `.. ONLY:: feature_FEATURE`, corresponding to dynamically detectable features. [#36495](https://github.com/sagemath/sage/pull/36495)
 
 The build and check phases of modularized distribution packages like `sagemath_categories` have been separated. After a package has been built, for example using `make SAGE_WHEELS=yes sagemath_categories`, the tests can be run using `make sagemath_categories-check`. [#36452](https://github.com/sagemath/sage/pull/36452)
 
-Major progress has been made in tagging doctests with `# needs` directives. 
+Major progress has been made in tagging doctests with `# needs FEATURE` directives, which enable [separate testing of the modularized distribution packages](https://deploy-livedoc--sagemath-tobias.netlify.app/html/en/developer/doctesting#section-doctesting-venv).
 
+See [Meta-ticket #29705](https://github.com/sagemath/sage/issues/29705) for the list of modularization PRs merged in the 10.2 series.
 
 ### Deprecations
 
