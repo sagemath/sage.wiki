@@ -6,9 +6,9 @@ Release candidate (2023)
 
 ## Live documentation
 
-[Live documentation](https://deploy-livedoc--sagemath-tobias.netlify.app/html/en/a_tour_of_sage/) has arrived. To have it on your system, rebuild Sage with `export SAGE_LIVE_DOC=yes && make -j4`. Then every doc page gets "Make live" button that activates code examples. The button is half hidden at the middle of the right edge. It becomes "Ready" when the Sage kernel is fully loaded. You may experiment with the examples while modifying code in place. Code is run by the Sage kernel built from the [Sage Binder repo](https://github.com/sagemath/sage-binder-env). 
+[Live documentation](https://deploy-livedoc--sagemath-tobias.netlify.app/html/en/a_tour_of_sage/) has arrived. Every doc page gets "Make live" button that activates code examples. The button is half hidden at the middle of the right edge. It becomes "Ready" when the Sage kernel is fully loaded. You may experiment with the examples while modifying code in place. Code is run by the Sage kernel built from the [Sage Binder repo](https://github.com/sagemath/sage-binder-env). You may find the kernel loading too slow. Sorry but that's what we get for free.
 
-You may find the kernel loading too slow. Sorry but that's what we get for free. A workaround is to rebuild Sage with 
+To have it on your system, rebuild Sage with `export SAGE_LIVE_DOC=yes && make -j4`. For zero latency in loading the kernel, rebuild Sage with 
 ```
 export SAGE_LIVE_DOC=yes && export SAGE_JUPYTER_SERVER=http://localhost:8889 && make -j4
 ``` 
