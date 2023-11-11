@@ -89,9 +89,12 @@ The switch allows `./configure` to detect any Python packages that it can see an
 
 In the current implementation, it does not detect "user" site packages yet. The feature is experimental because it turns on a huge number of system packages, and the only way to be sure that our version constraints are accurate is to have people actually try them. In particular, distribution package maintainers (conda, nix, arch, etc.) may want give it a try because it serves as an early warning system for version incompatibilities.
 
-### `make sagemath_categories-check`
+### Modularization
 
-The build and check phases of modularized distribution packages like `sagemath_categories` have been separated. [#36452](https://github.com/sagemath/sage/pull/36452)
+The build and check phases of modularized distribution packages like `sagemath_categories` have been separated. After a package has been built, for example using `make SAGE_WHEELS=yes sagemath_categories`, the tests can be run using `make sagemath_categories-check`. [#36452](https://github.com/sagemath/sage/pull/36452)
+
+Major progress has been made in tagging doctests with `# needs` directives. 
+
 
 ### Deprecations
 
