@@ -4,7 +4,7 @@ Release candidate (2023)
 
 [#36310](https://github.com/sagemath/sage/pull/36310)
 
-## documentation
+## Documentation
 
 ### Doc preview in all languages
 
