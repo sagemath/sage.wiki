@@ -2,7 +2,7 @@ Release candidate (2023)
 
 ## Algebraic topology
 
-[#36310](https://github.com/sagemath/sage/pull/36310)
+- Mod 2 homology and cohomology of a simplicial complex or simplicial set as a module over the mod 2 Steenrod algebra: for any element `a` of the Steenrod algebra and any (co)homology class `x`, compute `a*x` and `x*a`. [#36310](https://github.com/sagemath/sage/pull/36310)
 
 ## Elliptic curves
 
