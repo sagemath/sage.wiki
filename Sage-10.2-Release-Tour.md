@@ -4,6 +4,11 @@ Release candidate (2023)
 
 [#36310](https://github.com/sagemath/sage/pull/36310)
 
+## Elliptic curves
+
+- Isogeny-finding (including the computation of duals) now uses the quasilinear-time [BMSS algorithm](https://arxiv.org/abs/cs/0609020). [#36285](https://github.com/sagemath/sage/pull/36285)
+- Computing traces of arbitrary endomorphisms is now supported (at least over finite fields and number fields). [#35546](https://github.com/sagemath/sage/pull/35546)
+
 ## Documentation
 
 ### Doc preview in all languages
