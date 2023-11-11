@@ -4,7 +4,13 @@ Release candidate (2023)
 
 [#36310](https://github.com/sagemath/sage/pull/36310)
 
-## Live documentation
+## documentation
+
+### Documentation preview in all languages
+
+Sage docs in non-English languages are available in our (documentation preview)[https://sagemath-tobias.netlify.app].
+
+### Live documentation
 
 [Live documentation](https://deploy-livedoc--sagemath-tobias.netlify.app/html/en/a_tour_of_sage/) has arrived. Every doc page gets "Make live" button that activates code examples. The button is half hidden at the middle of the right edge. It becomes "Ready" when the Sage kernel is fully loaded. You may experiment with the examples while modifying code in place. Code is run by the Sage kernel built from the [Sage Binder repo](https://github.com/sagemath/sage-binder-env). You may find the kernel loading too slow. Sorry but that's what we get for free.
 
