@@ -26,7 +26,7 @@ Welcome to Wiki, providing current information for Sage development activities. 
 
 ## [Documentation](https://sagemath-tobias.netlify.app/)
 
-- [Reference Manual](https://sagemath-tobias.netlify.app/html/enreference/index.html) &nbsp;&bull;&nbsp; [Developer Guide](https://sagemath-tobias.netlify.app/html/en/developer/index.html) &nbsp;&bull;&nbsp; [Installation Guide](https://sagemath-tobias.netlify.app/html/en/installation/index.html)
+- [Reference Manual](https://sagemath-tobias.netlify.app/html/en/reference/index.html) &nbsp;&bull;&nbsp; [Developer Guide](https://sagemath-tobias.netlify.app/html/en/developer/index.html) &nbsp;&bull;&nbsp; [Installation Guide](https://sagemath-tobias.netlify.app/html/en/installation/index.html)
 
 ## [Release Tours](https://wiki.sagemath.org/ReleaseTours)
 
