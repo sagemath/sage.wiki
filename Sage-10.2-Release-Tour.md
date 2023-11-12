@@ -115,7 +115,7 @@ The backslash operator has been deprecated. [#36394](https://github.com/sagemath
 
 ## Availability of Sage 10.2 and installation help
 
-Sage 10.2 has not been released yet. The first development version, 10.2.beta0, was released on Aug 27, 2023. The first release candidate, 10.2.rc0, was tagged on Nov 5, 2023. The current release candidate is 10.2.rc1, tagged on Nov 10, 2023.
+Sage 10.2 has not been released yet. The first development version, 10.2.beta0, was released on Aug 27, 2023. The first release candidate, 10.2.rc0, was tagged on Nov 5, 2023. The current release candidate is 10.2.rc2, tagged on Nov 12, 2023.
 
 ### Sources
 
