@@ -84,7 +84,9 @@ For a list of all packages and their versions, see
 
 ### Open blocker PRs are applied automatically in CI workflows
 
-Occasionally, a development release may not pass tightened linter requirements, or other breakage may occur that reduces the value of our CI workflows. Developers in the Triage role can now mark a PR as a hotfix for the CI by using the "[p: blocker / 1](https://github.com/sagemath/sage/issues?q=is%3Apr+is%3Aopen+label%3A%22p%3A+blocker+%2F+1%22)" label. The hotfix PR will then be applied to all CI workflows, until it has been merged into the next beta or closed otherwise. Obviously, caution and restraint are necessary when using the label. [#36338](https://github.com/sagemath/sage/pull/36338)
+Occasionally, a development release may not pass tightened linter requirements, or other breakage may occur that reduces the value of our CI workflows. Developers in the Triage role can now mark a PR as a hotfix for the CI by using the "[p: blocker / 1](https://github.com/sagemath/sage/issues?q=is%3Apr+is%3Aopen+label%3A%22p%3A+blocker+%2F+1%22)" label. The hotfix PR will then be applied to all CI workflows, until it has been merged into the next beta or closed otherwise. [#36338](https://github.com/sagemath/sage/pull/36338)
+
+Obviously, caution and restraint are necessary when using the label. Only narrowly focused fixes are suitable to avoid surprises and merge conflicts, and the "[p: blocker / 1]" label should only be set after the PR passes tests. When adding or removing the label, developers should post a comment that explains the reason. 
 
 ### `./configure --enable-system-site-packages` (experimental)
 
