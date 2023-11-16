@@ -63,7 +63,7 @@ The optional package [`msolve`](https://msolve.lip6.fr/team/index.html) has been
 
 ### Other upgrades
 
-Nauty has been upgraded to 2.8.6. [#36541](https://github.com/sagemath/sage/pull/36541)
+Nauty has been upgraded to 2.8.6. [#36541](https://github.com/sagemath/sage/pull/36541), [#36707](https://github.com/sagemath/sage/pull/36707)
 
 Pillow has been upgraded to 10.0.1. [#36320](https://github.com/sagemath/sage/pull/36320)
 
