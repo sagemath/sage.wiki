@@ -35,6 +35,10 @@ and, before browsing documentation, run a local Jupyter server by
 
 For more details, see [#36144](https://github.com/sagemath/sage/pull/36144).
 
+### Docs in JupyterLab and Jupyter Notebook
+
+The `Help` menu now contains links to online Sage documentation. Previously the links were to local files, which did not work well with JupyterLab.
+
 ## Package upgrades and configuration changes
 
 ### Python / Cython 
