@@ -69,7 +69,7 @@ The optional package [`msolve`](https://msolve.lip6.fr/team/index.html) has been
 
 Nauty has been upgraded to 2.8.6. [#36541](https://github.com/sagemath/sage/pull/36541), [#36707](https://github.com/sagemath/sage/pull/36707)
 
-Pillow has been upgraded to 10.0.1. [#36320](https://github.com/sagemath/sage/pull/36320)
+Pillow has been upgraded to 10.1.0. [#36320](https://github.com/sagemath/sage/pull/36320), [#36731](https://github.com/sagemath/sage/pull/36731)
 
 MathJax, providing the math typesetting in the HTML documentation, can now be taken from the system. [#36098](https://github.com/sagemath/sage/pull/36098)
 
@@ -121,7 +121,7 @@ The backslash operator has been deprecated. [#36394](https://github.com/sagemath
 
 ## Availability of Sage 10.2 and installation help
 
-Sage 10.2 has not been released yet. The first development version, 10.2.beta0, was released on Aug 27, 2023. The first release candidate, 10.2.rc0, was tagged on Nov 5, 2023. The current release candidate is 10.2.rc4, tagged on Nov 17, 2023.
+Sage 10.2 has not been released yet. The first development version, 10.2.beta0, was released on Aug 27, 2023. The first release candidate, 10.2.rc0, was tagged on Nov 5, 2023. The current release candidate is 10.2.rc5, tagged on Nov 30, 2023.
 
 ### Sources
 
