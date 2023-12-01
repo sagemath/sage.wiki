@@ -67,7 +67,7 @@ The optional package [`msolve`](https://msolve.lip6.fr/team/index.html) has been
 
 ### Other upgrades
 
-Nauty has been upgraded to 2.8.6. [#36541](https://github.com/sagemath/sage/pull/36541), [#36707](https://github.com/sagemath/sage/pull/36707)
+[nauty](https://pallini.di.uniroma1.it/) has been upgraded to 2.8.6 ([changelog](https://pallini.di.uniroma1.it/changes24-28.txt)). Sage developers can now assume that all features of nauty 2.8 are available. [#36541](https://github.com/sagemath/sage/pull/36541), [#36707](https://github.com/sagemath/sage/pull/36707)
 
 Pillow has been upgraded to 10.1.0. [#36320](https://github.com/sagemath/sage/pull/36320), [#36731](https://github.com/sagemath/sage/pull/36731)
 
