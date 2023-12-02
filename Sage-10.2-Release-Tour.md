@@ -163,7 +163,7 @@ On newer systems that ship Perl >= 5.38, the optional package polymake does not 
 
 On ubuntu-mantic, the Maxima package may fail to build when system ECL is in use. Workaround: Use `./configure --without-system-ecl` [#36672](https://github.com/sagemath/sage/issues/36672)
 
-The optional packages `cylp`, `sage_numerical_backend_*`, `symengine_py`, `p_group_cohomology` have not been updated yet to work with Cython 3. This will be done early in the next release cycle.
+The optional packages `cylp`, `sage_numerical_backend_*`, `symengine_py`, `p_group_cohomology`, `surface_dynamics` have not been updated yet to work with Cython 3. This will be done early in the next release cycle.
 
 
 ### Help
