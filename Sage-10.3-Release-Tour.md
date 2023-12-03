@@ -1,4 +1,4 @@
-Next release cycle (2023)
+Current development cycle (2023)
 
 ## Package upgrades and configuration changes
 
@@ -7,7 +7,7 @@ For a list of all packages and their versions, see
 
 ## Availability of Sage 10.3 and installation help
 
-The Sage 10.3 release cycle has not been started yet. See https://github.com/sagemath/sage/wiki/Sage-10.2-Release-Tour for the release tour of Sage 10.2.
+The Sage 10.3 release cycle has just been started. See https://github.com/sagemath/sage/wiki/Sage-10.2-Release-Tour for the release tour of Sage 10.2.
 
 ### Sources
 
