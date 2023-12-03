@@ -14,7 +14,7 @@ Welcome to Wiki, providing current information for Sage development activities. 
 - [Blockers and criticals](https://github.com/sagemath/sage/pulls?q=is:pr+is:open+label:"p:+blocker+/+1","p:+critical+/+2"+sort:created-desc) &nbsp;&bull;&nbsp;
   [PRs that need review](https://github.com/sagemath/sage/pulls?q=is:pr+is:open+label:"s:+needs+review"+sort:created-desc) &nbsp;&bull;&nbsp;
   [PRs with positive review](https://github.com/sagemath/sage/pulls?q=is:pr+is:open+label:"s:+positive+review"+sort:updated-desc) 
-- [Closed PRs merged (after positive review)](https://github.com/sagemath/sage/pulls?q=is:pr+is:closed+is:merged+sort:created-desc) • [not merged](https://github.com/sagemath/sage/pulls?q=is:pr+is:closed+is:unmerged+sort:created-desc) 
+- [Closed PRs merged](https://github.com/sagemath/sage/pulls?q=is:pr+is:closed+is:merged+sort:created-desc) • [not merged](https://github.com/sagemath/sage/pulls?q=is:pr+is:closed+is:unmerged+sort:created-desc) 
 - [PRs created by me](https://github.com/sagemath/sage/pulls?q=is:pr+is:open+author:@me+sort:created-desc) • [that involve me](https://github.com/sagemath/sage/issues?q=is:pr+is:open+involves:@me+sort:created-desc) 
 - [Closed PRs created by me](https://github.com/sagemath/sage/pulls?q=is:pr+is:closed+author:@me+sort:created-desc) 
 
