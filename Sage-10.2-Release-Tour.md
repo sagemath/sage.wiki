@@ -84,7 +84,7 @@ The optional package `normaliz` has been upgraded to 3.10.1. [#36050](https://gi
 System package information for Alpine Linux has been added. [#35285](https://github.com/sagemath/sage/pull/35285)
 
 For a list of all packages and their versions, see
-* https://repology.org/projects/?inrepo=sagemath_develop
+* https://repology.org/projects/?inrepo=sagemath_stable
 
 ## New developer tools, modularization, deprecations
 
@@ -177,4 +177,4 @@ Visit [sage-support](https://groups.google.com/forum/#!forum/sage-support) for i
 
 * [GitHub issues/PRs with milestone 10.2](https://github.com/sagemath/sage/milestone/154?closed=1)
 
-* [Diff from 10.1](https://github.com/sagemath/sage/compare/10.1...develop#files_bucket)
+* [Diff from 10.1](https://github.com/sagemath/sage/compare/10.1...10.2#files_bucket)
