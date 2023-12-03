@@ -35,7 +35,7 @@ For more details, see [#36144](https://github.com/sagemath/sage/pull/36144).
 
 ### Doc preview in all languages
 
-Sage docs in non-English languages are available in our [doc preview](https://sagemath-tobias.netlify.app).
+Sage docs in non-English languages are available in the [doc preview](https://sagemath-tobias.netlify.app).
 
 ### Docs in JupyterLab and Jupyter Notebook
 
