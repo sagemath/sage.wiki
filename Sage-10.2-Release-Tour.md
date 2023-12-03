@@ -157,6 +157,10 @@ You can also [build Sage on top of conda-forge](https://doc.sagemath.org/html/en
 **Sage 10.x does not support Cygwin; use Windows Subsystem for Linux instead.** 
 Because of unresolved problems with standard packages GIAC ([#34269](https://github.com/sagemath/sage/issues/34269)), ECL ([#34127](https://github.com/sagemath/sage/issues/34127)), Maxima ([#30796](https://github.com/sagemath/sage/issues/30796)), and the rebasing facility ([#34223](https://github.com/sagemath/sage/issues/34223)), Sage 10.x does not support Cygwin. Users on Windows 10 and 11 can migrate to using [WSL as described in our installation guide](https://doc.sagemath.org/html/en/installation//index.html#windows). A convenient way to use such an installation of Sage is via VS Code's WSL remote. [#34301](https://github.com/sagemath/sage/issues/34301), [#30484](https://github.com/sagemath/sage/issues/30484)
 
+### Availability in distributions
+
+Sage 10.2 is already available in Arch Linux; see https://repology.org/project/sagemath/versions
+
 ### Known problems and workarounds
 
 On newer systems that ship Perl >= 5.38, the optional package polymake does not build. Workaround: Install a suitable older version of Perl, for example [using `perlbrew`, as recommended by the polymake project](https://polymake.org/doku.php/install/install#perlbrew). [#36023](https://github.com/sagemath/sage/issues/36023)
