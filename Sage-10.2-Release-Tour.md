@@ -1,3 +1,7 @@
+Sage 10.2 was released on Dec 3, 2023.
+
+Here is an overview of some of the main changes in this version.
+
 ## Algebraic topology
 
 - Mod 2 homology and cohomology of a simplicial complex or simplicial set as a module over the mod 2 Steenrod algebra: for any element `a` of the Steenrod algebra and any (co)homology class `x`, compute `a*x` and `x*a`. [#36310](https://github.com/sagemath/sage/pull/36310)
@@ -118,8 +122,6 @@ The functions `is_CallableSymbolicExpression`, `is_CallableSymbolicExpressionRin
 The backslash operator has been deprecated. [#36394](https://github.com/sagemath/sage/pull/36394)
 
 ## Availability of Sage 10.2 and installation help
-
-Sage 10.2 has not been released yet. The first development version, 10.2.beta0, was released on Aug 27, 2023. The first release candidate, 10.2.rc0, was tagged on Nov 5, 2023. The current release candidate is 10.2.rc5, tagged on Nov 30, 2023.
 
 ### Sources
 
