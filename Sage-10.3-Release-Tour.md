@@ -25,3 +25,5 @@ Visit [sage-support](https://groups.google.com/forum/#!forum/sage-support) for i
 ## More details
 
 * [GitHub issues/PRs with milestone 10.3](https://github.com/sagemath/sage/milestone/155)
+
+* [Diff from 10.2](https://github.com/sagemath/sage/compare/10.2...develop#files_bucket)
