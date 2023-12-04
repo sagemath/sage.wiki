@@ -11,6 +11,12 @@ Here is an overview of some of the main changes in this version.
 - Isogeny-finding (including the computation of duals) now uses the quasilinear-time [BMSS algorithm](https://arxiv.org/abs/cs/0609020). [#36285](https://github.com/sagemath/sage/pull/36285)
 - Computing traces of arbitrary endomorphisms is now supported (at least over finite fields and number fields). [#35546](https://github.com/sagemath/sage/pull/35546)
 
+## Polynomial systems
+
+- The `groebner_basis` method of polynomial ideals now supports ideals defined
+  over ℚ when using [msolve](https://msolve.lip6.fr/) as a backend. [#36103](https://github.com/sagemath/sage/pull/36103)
+
+
 ## Documentation
 
 ### Live doc
