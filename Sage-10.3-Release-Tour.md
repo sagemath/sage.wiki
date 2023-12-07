@@ -2,6 +2,13 @@ Current development cycle (2023)
 
 See https://github.com/sagemath/sage/wiki/Sage-10.2-Release-Tour for the release tour of Sage 10.2.
 
+## JupyterLab, Notebook 7, IPython 8.17
+
+JupyterLab is now a standard package. The Jupyter notebook has been upgraded to version 7.0.x, which is now based on JupyterLab technology. [#36129](https://github.com/sagemath/sage/pull/36129)
+
+IPython has been upgraded from 8.6 to 8.17.x ([changelog](https://ipython.readthedocs.io/en/stable/whatsnew/version8.html#ipython-8-17-8-17-1)). Highlights include [improved auto-suggestions](https://ipython.readthedocs.io/en/stable/whatsnew/version8.html#ipython-8-9-0). Sage developers may be interested in the API for [dynamic documentation dispatch](https://ipython.readthedocs.io/en/stable/whatsnew/version8.html#dynamic-documentation-dispatch) and [support for PEP-678 Exception Notes](https://ipython.readthedocs.io/en/stable/whatsnew/version8.html#support-for-pep-678-exception-notes)
+
+
 ## Geometry
 
 Cythonize LatticePolytope.normal_form(algorithm='palp_native'), change to default, add as a Polyhedron method] https://github.com/sagemath/sage/pull/36031
@@ -18,8 +25,6 @@ https://github.com/sagemath/sage/pull/36135
 ## Package upgrades and configuration changes
 
 FLINT 3 https://github.com/sagemath/sage/pull/35848
-
-Notebook 7, JupyterLab https://github.com/sagemath/sage/pull/36129
 
 For a list of all packages and their versions, see
 * https://repology.org/projects/?inrepo=sagemath_develop
