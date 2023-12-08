@@ -165,7 +165,7 @@ Because of unresolved problems with several standard packages and the rebasing f
 
 ### Availability in distributions
 
-Sage 10.2 is already available in Arch Linux and as a Homebrew Cask; see https://repology.org/project/sagemath/versions
+Sage 10.2 is already available in Arch Linux, Void Linux, and as a Homebrew Cask; see https://repology.org/project/sagemath/versions
 
 ### Known problems and workarounds
 
