@@ -21,6 +21,10 @@ Cythonize LatticePolytope.normal_form(algorithm='palp_native'), change to defaul
 
 https://github.com/sagemath/sage/pull/36135
 
+### Customizing GH Actions workflows in forked repositories
+
+https://github.com/sagemath/sage/pull/36686
+
 
 ## Package upgrades and configuration changes
 
@@ -31,7 +35,7 @@ For a list of all packages and their versions, see
 
 ## Availability of Sage 10.3 and installation help
 
-The Sage 10.3 release cycle has just been started. The first development release, 10.3.beta0, was released on Dec 5, 2023. 
+The Sage 10.3 release cycle has just been started. The first development release, 10.3.beta0, was released on Dec 5, 2023. The current development release is 10.3.beta1, released on Dec 10, 2023.
 
 ### Sources
 
