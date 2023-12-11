@@ -41,7 +41,7 @@ for branch in $(git branch | cut -c 3-); do
         # Check if the pull request is merged
         if [[ $pr_state == "MERGED" ]]; then
             # Delete the local branch
-            if git branch -d $branch; then
+            if git branch -D $branch; then
                 echo "Branch $branch was deleted since pull request #$branch_pr_number was merged."
             else
                 echo "Failed to delete branch $branch."
