@@ -33,6 +33,8 @@ NumPy 1.26.2, SciPy 1.11.4 https://github.com/sagemath/sage/pull/36752
 
 CVXpy 1.4.1, SCS 3.2.3, osqp_python 0.6.3, CVXOPT 1.3.2, CyLP 0.92.2, add clarabel solver https://github.com/sagemath/sage/pull/36439
 
+GAP can now be taken from the system. https://github.com/sagemath/sage/pull/36792
+
 QEPCAD B 1.74 https://github.com/sagemath/sage/issues/36835
 
 Cython 3.0.6 https://github.com/sagemath/sage/pull/36785
@@ -42,7 +44,7 @@ For a list of all packages and their versions, see
 
 ## Availability of Sage 10.3 and installation help
 
-The Sage 10.3 release cycle has just been started. The first development release, 10.3.beta0, was released on Dec 5, 2023. The current development release is 10.3.beta2, released on Dec 13, 2023.
+The Sage 10.3 release cycle has just been started. The first development release, 10.3.beta0, was released on Dec 5, 2023. The current development release is 10.3.beta3, released on Dec 18, 2023.
 
 ### Sources
 
