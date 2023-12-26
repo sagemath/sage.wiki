@@ -175,8 +175,6 @@ On ubuntu-mantic, the Maxima package may fail to build when system ECL is in use
 
 The optional packages `cylp`, `pari_jupyter`, `pyscipopt`, `p_group_cohomology`, `sage_numerical_backend_*`, `surface_dynamics`, `symengine_py` have not been updated yet to work with Cython 3. This will be done early in the next release cycle; any help is very welcome.
 
-The optional packages `e_antic` and `normaliz` have not been updated yet to work with FLINT 3. This will be done early in the next release cycle; any help is very welcome.
-
 ### Help
 
 See [README.md](https://github.com/sagemath/sage/blob/develop/README.md) in the source distribution for installation instructions.
