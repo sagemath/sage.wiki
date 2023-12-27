@@ -6,7 +6,7 @@ Welcome to Wiki, providing current information for Sage development activities. 
   [Bug reports](https://github.com/sagemath/sage/issues?q=is:issue+is:open+label:"t:+bug"+sort:created-desc) &nbsp;&bull;&nbsp;
   [Other issues](https://github.com/sagemath/sage/issues?q=is:issue+is:open+-label:"t:+bug"+sort:created-desc) 
 - [Issues converted from my trac tickets that need work](https://github.com/sagemath/sage/issues?q=is:issue+is:open+label:"s:+needs+work"+author:@me+sort:created-desc) 
-- [Issues created by me](https://github.com/sagemath/sage/issues?q=is:issue+is:open+author:@me+sort:created-desc) • [that involve me](https://github.com/sagemath/sage/issues?q=is:issue+is:open+involves:@me+sort:created-desc) 
+- [Issues created by me](https://github.com/sagemath/sage/issues?q=is:issue+is:open+author:@me+sort:created-desc) • [that involve me](https://github.com/sagemath/sage/issues?q=is:issue+is:open+involves:@me+sort:updated-desc) 
 - [Closed issues created by me](https://github.com/sagemath/sage/issues?q=is:issue+is:closed+author:@me+sort:created-desc) 
 
 ## [Pull Requests](https://github.com/sagemath/sage/pulls?q=is:pr+is:open+sort:updated-desc) 
