@@ -173,11 +173,9 @@ providing SageMath... See
 * Under Windows 10, one can run the "Windows Subsystem for Linux" to "run Linux under Windows".
 * Documented in [Sage installation guide](https://doc.sagemath.org/html/en/installation/index.html#windows) since Sage 9.6.
 
-## Cygwin (in search of maintainers)
+## Cygwin (abandoned 2023)
 
-As of 2022-08 (Sage 9.6/9.7) in search of maintainers.
-
-* pending tickets: [component: "porting: cygwin"](https://trac.sagemath.org/query?status=!closed&component=porting%3A+Cygwin)
+* removed in [#36778](https://github.com/sagemath/sage/pull/36778)
 * wiki pages on Sage's trac: [Cygwin32](https://github.com/sagemath/trac_to_gh/wiki/CygwinPort), [Cygwin64](https://github.com/sagemath/trac_to_gh/wiki/Cygwin64Port)
 
 ## SageMath installer for Windows (abandoned 2021)
