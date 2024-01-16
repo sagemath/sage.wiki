@@ -35,7 +35,7 @@ Since the 10.2 release cycle, the Sage CI on GitHub Actions applies open pull re
 
 ## Package upgrades and configuration changes
 
-FLINT 3 https://github.com/sagemath/sage/pull/35848, https://github.com/sagemath/sage/pull/36901, https://github.com/sagemath/sage/pull/36930
+[FLINT](https://flintlib.org/), the Fast Library for Number Theory, has been upgraded from 2.9.0 to the new major version 3 ([release notes 3.0.0](https://flintlib.org/doc/history.html#flint-3-0-0), [3.0.1](https://flintlib.org/doc/history.html#flint-3-0-1)). The new version has absorbed the functionality of the libraries Arb (the basis for `RealBallField` and `ComplexBallField` in Sage) and Antic (which was available as an optional Sage package), as well as Calcium (for exact real and complex arithmetic). [#35848](https://github.com/sagemath/sage/pull/35848), [#36901](https://github.com/sagemath/sage/pull/36901), [#36930](https://github.com/sagemath/sage/pull/36930)
 
 gmp 6.3.0, mpc 1.3.1, mpfr 4.2.1, mpfrcx 0.6.3, gmpy2 2.2.0a1 [#36351](https://github.com/sagemath/sage/pull/36351)
 
