@@ -39,21 +39,21 @@ FLINT 3 https://github.com/sagemath/sage/pull/35848, https://github.com/sagemath
 
 gmp 6.3.0, mpc 1.3.1, mpfr 4.2.1, mpfrcx 0.6.3, gmpy2 2.2.0a1 [#36351](https://github.com/sagemath/sage/pull/36351)
 
-NumPy 1.26.2, SciPy 1.11.4 https://github.com/sagemath/sage/pull/36752
+NumPy has been upgraded from 1.26.1 to 1.26.2 ([release notes](https://github.com/numpy/numpy/releases/tag/v1.26.2)) and SciPy from 1.11.3 to 1.11.4 ([release notes](https://docs.scipy.org/doc/scipy/release/1.11.4-notes.html)). [#36752](https://github.com/sagemath/sage/pull/36752)
 
 CVXpy 1.4.1, SCS 3.2.3, osqp_python 0.6.3, CVXOPT 1.3.2, CyLP 0.92.2, add clarabel solver https://github.com/sagemath/sage/pull/36439
 
 NetworkX 3.2.1 https://github.com/sagemath/sage/pull/36750
 
-igraph 0.10.8, python_igraph 0.11.3 https://github.com/sagemath/sage/pull/36750
+igraph 0.10.8, python_igraph 0.11.3. [#36750](https://github.com/sagemath/sage/pull/36750)
 
-GAP can now be taken from the system. https://github.com/sagemath/sage/pull/36792
+GAP can now be taken from the system. [#36792](https://github.com/sagemath/sage/pull/36792)
 
-QEPCAD B 1.74 https://github.com/sagemath/sage/issues/36835
+QEPCAD B 1.74 [#36835](https://github.com/sagemath/sage/issues/36835)
 
-Cython 3.0.7 https://github.com/sagemath/sage/pull/36785, https://github.com/sagemath/sage/pull/36928
+Cython 3.0.7 [#36785](https://github.com/sagemath/sage/pull/36785), [#36928](https://github.com/sagemath/sage/pull/36928)
 
-polymake 4.11 [#36878](https://github.com/sagemath/sage/pull/36878)
+polymake has been upgraded from 4.9 to 4.11, which improves Perl compatibility by adding support for version 5.38. [#36878](https://github.com/sagemath/sage/pull/36878)
 
 For a list of all packages and their versions, see
 * https://repology.org/projects/?inrepo=sagemath_develop
