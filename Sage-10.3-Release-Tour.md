@@ -43,7 +43,7 @@ NumPy has been upgraded from 1.26.1 to 1.26.2 ([release notes](https://github.co
 
 CVXpy 1.4.1, SCS 3.2.3, osqp_python 0.6.3, CVXOPT 1.3.2, CyLP 0.92.2, add clarabel solver https://github.com/sagemath/sage/pull/36439
 
-NetworkX 3.2.1 https://github.com/sagemath/sage/pull/36750
+NetworkX has been upgraded from version 3.1 to 3.2.1 ([release notes 3.2](https://networkx.org/documentation/stable/release/release_3.2.html), [3.2.1](https://networkx.org/documentation/stable/release/release_3.2.1.html)). [#36750](https://github.com/sagemath/sage/pull/36750)
 
 igraph 0.10.8, python_igraph 0.11.3. [#36750](https://github.com/sagemath/sage/pull/36750)
 
