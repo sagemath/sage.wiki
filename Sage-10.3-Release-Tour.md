@@ -20,6 +20,10 @@ Cythonize LatticePolytope.normal_form(algorithm='palp_native'), change to defaul
 
 ## New developer tools
 
+### OS-dependent doctest tags
+
+It is now possible to mark doctests with tags `# known bug: macos` and `# known bug: linux`. [#36989](https://github.com/sagemath/sage/pull/36989)
+
 ### `sage --package metrics`
 
 This is a new tool to assist discussions of the Sage distribution. [#36977](https://github.com/sagemath/sage/pull/36977)
