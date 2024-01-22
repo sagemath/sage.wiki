@@ -16,7 +16,23 @@ https://github.com/sagemath/sage/pull/36842
 
 Cythonize LatticePolytope.normal_form(algorithm='palp_native'), change to default, add as a Polyhedron method] https://github.com/sagemath/sage/pull/36031
 
+## Generic groups and rings
 
+- There is now a generic `has_order()` function for group elements. [#36806](https://github.com/sagemath/sage/pull/36806)
+- The `ProductTree` class now has a `.interpolation()` method, which computes an inverse to `.remainders()`. [#36456](https://github.com/sagemath/sage/pull/36456)
+
+## Number Theory
+
+- Ideals of non-maximal orders in number fields are now supported. [#35762](https://github.com/sagemath/sage/pull/35762)
+- Class groups of (definite) binary quadratic forms are now available. [#36184](https://github.com/sagemath/sage/pull/36184) [#37074](https://github.com/sagemath/sage/pull/37074)
+
+## Elliptic Curves
+
+- Elliptic-curve morphisms now have a specialized parent object. [#36972](https://github.com/sagemath/sage/pull/36972)
+- Sums of elliptic-curve morphisms are now available. [#36637](https://github.com/sagemath/sage/pull/36637)
+- Classical modular polynomials can now be obtained by simply calling `classical_modular_polynomial(l)`. [#36190](https://github.com/sagemath/sage/pull/36190)
+- The `.division_field()` method for elliptic curves now supports composite orders. [#35936](https://github.com/sagemath/sage/pull/35936)
+- Bröker's algorithm to construct supersingular elliptic curves is now available. [#36665](https://github.com/sagemath/sage/pull/36665)
 
 ## New developer tools
 
