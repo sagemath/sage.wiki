@@ -8,6 +8,10 @@ JupyterLab is now a standard package. The Jupyter notebook has been upgraded to 
 
 IPython has been upgraded from 8.6 to 8.18.x ([changelog](https://ipython.readthedocs.io/en/stable/whatsnew/version8.html#ipython-8-17-8-17-1)). Highlights include [improved auto-suggestions](https://ipython.readthedocs.io/en/stable/whatsnew/version8.html#ipython-8-9-0). Sage developers may be interested in the API for [dynamic documentation dispatch](https://ipython.readthedocs.io/en/stable/whatsnew/version8.html#dynamic-documentation-dispatch) and [support for PEP-678 Exception Notes](https://ipython.readthedocs.io/en/stable/whatsnew/version8.html#support-for-pep-678-exception-notes) [#36129](https://github.com/sagemath/sage/pull/36129), [#36823](https://github.com/sagemath/sage/pull/36823)
 
+## Matroids
+
+https://github.com/sagemath/sage/pull/36842
+
 ## Geometry
 
 Cythonize LatticePolytope.normal_form(algorithm='palp_native'), change to default, add as a Polyhedron method] https://github.com/sagemath/sage/pull/36031
@@ -54,6 +58,8 @@ QEPCAD B 1.74 [#36835](https://github.com/sagemath/sage/issues/36835)
 Cython 3.0.7 [#36785](https://github.com/sagemath/sage/pull/36785), [#36928](https://github.com/sagemath/sage/pull/36928)
 
 polymake has been upgraded from 4.9 to 4.11, which improves Perl compatibility by adding support for version 5.38. [#36878](https://github.com/sagemath/sage/pull/36878)
+
+ECL has been upgraded to version 23.9.9. [#37044](https://github.com/sagemath/sage/pull/37044)
 
 For a list of all packages and their versions, see
 * https://repology.org/projects/?inrepo=sagemath_develop
