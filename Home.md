@@ -24,9 +24,9 @@ Welcome to Wiki, providing current information for Sage development activities. 
   [Lint](https://github.com/sagemath/sage/actions/workflows/lint.yml?query=branch%3Adevelop+event%3Apush) &nbsp;&bull;&nbsp; 
   [Build documentation](https://github.com/sagemath/sage/actions/workflows/doc-build.yml?query=branch%3Adevelop+event%3Apush)  
 
-## [Documentation](https://deploy-livedoc--sagemath-tobias.netlify.app/html/en)
+## [Documentation](https://deploy-livedoc--sagemath.netlify.app/html/en)
 
-- [Reference Manual](https://deploy-livedoc--sagemath-tobias.netlify.app/html/en/reference/index.html) &nbsp;&bull;&nbsp; [Developer Guide](https://deploy-livedoc--sagemath-tobias.netlify.app/html/en/developer/index.html) &nbsp;&bull;&nbsp; [Installation Guide](https://deploy-livedoc--sagemath-tobias.netlify.app/html/en/installation/index.html)
+- [Reference Manual](https://deploy-livedoc--sagemath.netlify.app//html/en/reference/index.html) &nbsp;&bull;&nbsp; [Developer Guide](https://deploy-livedoc--sagemath.netlify.app//html/en/developer/index.html) &nbsp;&bull;&nbsp; [Installation Guide](https://deploy-livedoc--sagemath.netlify.app/.netlify.app/html/en/installation/index.html)
 
 ## [Release Tours](https://wiki.sagemath.org/ReleaseTours)
 
