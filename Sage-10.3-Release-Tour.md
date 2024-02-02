@@ -71,6 +71,8 @@ gmp 6.3.0, mpc 1.3.1, mpfr 4.2.1, mpfrcx 0.6.3, gmpy2 2.2.0a1 [#36351](https://g
 
 NumPy has been upgraded from 1.26.1 to 1.26.3 ([release notes 1.26.2](https://github.com/numpy/numpy/releases/tag/v1.26.2), [1.26.3](https://github.com/numpy/numpy/releases/tag/v1.26.3)) and SciPy from 1.11.3 to 1.11.4 ([release notes](https://docs.scipy.org/doc/scipy/release/1.11.4-notes.html)). [#36752](https://github.com/sagemath/sage/pull/36752), [#37000](https://github.com/sagemath/sage/pull/37000)
 
+OpenBLAS has been upgraded from 0.3.25 to 0.3.26 ([release notes](https://github.com/OpenMathLib/OpenBLAS/releases/tag/v0.3.26)). [#37005](https://github.com/sagemath/sage/pull/37005)
+
 CVXpy 1.4.1, SCS 3.2.3, osqp_python 0.6.3, CVXOPT 1.3.2, CyLP 0.92.2, add clarabel solver https://github.com/sagemath/sage/pull/36439
 
 NetworkX has been upgraded from version 3.1 to 3.2.1 ([release notes 3.2](https://networkx.org/documentation/stable/release/release_3.2.html), [3.2.1](https://networkx.org/documentation/stable/release/release_3.2.1.html)). [#36750](https://github.com/sagemath/sage/pull/36750)
