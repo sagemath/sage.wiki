@@ -65,7 +65,7 @@ Since the 10.2 release cycle, the Sage CI on GitHub Actions applies open pull re
 
 gmp 6.3.0, mpc 1.3.1, mpfr 4.2.1, mpfrcx 0.6.3, gmpy2 2.2.0a1 [#36351](https://github.com/sagemath/sage/pull/36351)
 
-NumPy has been upgraded from 1.26.1 to 1.26.2 ([release notes](https://github.com/numpy/numpy/releases/tag/v1.26.2)) and SciPy from 1.11.3 to 1.11.4 ([release notes](https://docs.scipy.org/doc/scipy/release/1.11.4-notes.html)). [#36752](https://github.com/sagemath/sage/pull/36752)
+NumPy has been upgraded from 1.26.1 to 1.26.3 ([release notes 1.26.2](https://github.com/numpy/numpy/releases/tag/v1.26.2), [1.26.3](https://github.com/numpy/numpy/releases/tag/v1.26.3)) and SciPy from 1.11.3 to 1.11.4 ([release notes](https://docs.scipy.org/doc/scipy/release/1.11.4-notes.html)). [#36752](https://github.com/sagemath/sage/pull/36752), [#37000](https://github.com/sagemath/sage/pull/37000)
 
 CVXpy 1.4.1, SCS 3.2.3, osqp_python 0.6.3, CVXOPT 1.3.2, CyLP 0.92.2, add clarabel solver https://github.com/sagemath/sage/pull/36439
 
