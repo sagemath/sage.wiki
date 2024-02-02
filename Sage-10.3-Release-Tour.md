@@ -36,6 +36,10 @@ Cythonize LatticePolytope.normal_form(algorithm='palp_native'), change to defaul
 
 ## New developer tools
 
+### Doctest failures are shown in the "Files changed" tab on PRs
+
+The "Build & Test" workflow on GitHub Actions, which runs automatically on every PR, now shows any doctest failures next to the doctest in the "Files changed" tab. [#36938](https://github.com/sagemath/sage/pull/36938)
+
 ### OS-dependent doctest tags
 
 It is now possible to mark doctests with tags `# known bug: macos` and `# known bug: linux`. [#36989](https://github.com/sagemath/sage/pull/36989)
