@@ -40,6 +40,10 @@ Cythonize LatticePolytope.normal_form(algorithm='palp_native'), change to defaul
 
 The "Build & Test" workflow on GitHub Actions, which runs automatically on every PR, now shows any doctest failures next to the doctest in the "Files changed" tab. [#36938](https://github.com/sagemath/sage/pull/36938)
 
+### Dev container configurations for all tested Linux platforms
+
+The directory [.devcontainer/](https://github.com/sagemath/sage/tree/develop/.devcontainer) now contains dev container configurations for all Linux platforms for which we build Docker containers on GitHub Actions. This allows them to be selected in VS Code (with the Dev Containers extension) and on GitHub when creating GitHub Codespaces. The section on portability testing in the Sage Developer Guide now shows a table with links to GitHub Packages and friendly "Run in GitHub Codespaces" buttons. There is also new documentation how to do portability work in GitHub Codespaces via Docker-in-Docker, useful for those developers who cannot run Docker on their own computers. This uses a new dev container config "tox-docker-in-docker". [#36954](https://github.com/sagemath/sage/pull/36954)
+
 ### OS-dependent doctest tags
 
 It is now possible to mark doctests with tags `# known bug: macos` and `# known bug: linux`. [#36989](https://github.com/sagemath/sage/pull/36989)
