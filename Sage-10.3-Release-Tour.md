@@ -47,7 +47,7 @@ The directory [.devcontainer/](https://github.com/sagemath/sage/tree/develop/.de
 The section on portability testing in the Sage Developer Guide now shows a [table with links to GitHub Packages](https://deploy-livedoc--sagemath.netlify.app/html/en/developer/portability_testing#using-our-pre-built-docker-images-published-on-ghcr-io) and friendly "Run in GitHub Codespaces" buttons.
 [<img width="775" alt="Screenshot 2024-02-02 at 9 31 23 PM" src="https://github.com/sagemath/sage/assets/8345221/d520d722-6a7f-4245-acbe-b096eb71410c">](https://deploy-livedoc--sagemath.netlify.app/html/en/developer/portability_testing#using-our-pre-built-docker-images-published-on-ghcr-io)
 
- There is also new documentation how to do [portability work in GitHub Codespaces via Docker-in-Docker](https://deploy-livedoc--sagemath.netlify.app/html/en/developer/portability_testing#testing-sage-on-a-different-platform-using-docker), useful for those developers who cannot run Docker on their own computers. This uses a new dev container config "tox-docker-in-docker". 
+Another new dev container configuration "tox-docker-in-docker" enables [portability work in GitHub Codespaces via Docker-in-Docker](https://deploy-livedoc--sagemath.netlify.app/html/en/developer/portability_testing#testing-sage-on-a-different-platform-using-docker), which may be valuable for those developers who cannot run Docker on their own computers.
 
 ### OS-dependent doctest tags
 
