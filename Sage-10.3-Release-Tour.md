@@ -38,13 +38,19 @@ Cythonize LatticePolytope.normal_form(algorithm='palp_native'), change to defaul
 
 ### Doctest failures are shown in the "Files changed" tab on PRs
 
-The "Build & Test" workflow on GitHub Actions, which runs automatically on every PR, now shows any doctest failures next to the doctest in the "Files changed" tab. [#36938](https://github.com/sagemath/sage/pull/36938)
+The "Build & Test" workflow on GitHub Actions, which runs automatically on every PR, now shows any doctest failures and warnings next to the doctest in the "Files changed" tab. This is similar to Codecov annotations. [#36938](https://github.com/sagemath/sage/pull/36938)
+
+Doctest failures in unmodified files appear at the end, in the section "Unchanged files with check annotations".
+
+<img width="712" alt="Screenshot 2024-02-02 at 10 21 48 PM" src="https://github.com/sagemath/sage/assets/8345221/f4c69d8f-1d7e-4469-8982-97ce544a723d">
+
 
 ### Dev container configurations for all tested Linux platforms
 
 The directory [.devcontainer/](https://github.com/sagemath/sage/tree/develop/.devcontainer) now contains dev container configurations for all Linux platforms for which we build Docker containers on GitHub Actions. This allows them to be selected in VS Code (with the Dev Containers extension) and on GitHub when creating GitHub Codespaces. [#36954](https://github.com/sagemath/sage/pull/36954)
 
 The section on portability testing in the Sage Developer Guide now shows a [table with links to GitHub Packages](https://deploy-livedoc--sagemath.netlify.app/html/en/developer/portability_testing#using-our-pre-built-docker-images-published-on-ghcr-io) and friendly "Run in GitHub Codespaces" buttons.
+
 [<img width="775" alt="Screenshot 2024-02-02 at 9 31 23 PM" src="https://github.com/sagemath/sage/assets/8345221/d520d722-6a7f-4245-acbe-b096eb71410c">](https://deploy-livedoc--sagemath.netlify.app/html/en/developer/portability_testing#using-our-pre-built-docker-images-published-on-ghcr-io)
 
 Another new dev container configuration "tox-docker-in-docker" enables [portability work in GitHub Codespaces via Docker-in-Docker](https://deploy-livedoc--sagemath.netlify.app/html/en/developer/portability_testing#testing-sage-on-a-different-platform-using-docker), which may be valuable for those developers who cannot run Docker on their own computers.
