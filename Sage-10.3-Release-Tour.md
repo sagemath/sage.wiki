@@ -145,6 +145,9 @@ You can also [build Sage on top of conda-forge](https://doc.sagemath.org/html/en
 
 ### Known problems and workarounds
 
+On ubuntu-mantic, the Maxima package may fail to build when system ECL is in use. Workaround: Use `./configure --without-system-ecl` [#36672](https://github.com/sagemath/sage/issues/36672)
+
+
 ### Help
 
 See [README.md](https://github.com/sagemath/sage/blob/develop/README.md) in the source distribution for installation instructions.
