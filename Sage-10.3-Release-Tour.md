@@ -61,7 +61,7 @@ It is now possible to mark doctests with tags `# known bug: macos` and `# known 
 
 ### `sage --package metrics`
 
-This is a new tool to assist discussions of the Sage distribution. [#36977](https://github.com/sagemath/sage/pull/36977)
+This is a new [tool to compute machine-readable aggregated metrics](https://deploy-livedoc--sagemath.netlify.app/html/en/developer/packaging#obtaining-package-metrics) for all packages in the Sage distribution or a given list of packages. Developers can use these metrics to monitor the complexity and quality of the Sage distribution. Thus this tool can assist discussions of the Sage distribution. [#36977](https://github.com/sagemath/sage/pull/36977)
 
 Another new command is `sage --package properties`. [#37018](https://github.com/sagemath/sage/pull/37018)
 
