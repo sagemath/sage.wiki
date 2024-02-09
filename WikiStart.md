@@ -26,7 +26,7 @@ The information below is outdated and is preserved for archival purposes only.
 
 Please help SageMath development by [reporting bugs that you encounter](https://doc.sagemath.org/html/en/developer/trac.html#reporting-bugs), no matter how trivial.
 
-SageMath makes use of many upstream projects, which have their own bug tracking pages. A selection: [Cython](https://github.com/cython/cython), [fflas-ffpack](https://github.com/linbox-team/fflas-ffpack/issues), [GAP](https://github.com/gap-system/gap/issues), [GCC](https://gcc.gnu.org/bugzilla/) ([instructions](https://gcc.gnu.org/bugs/)), [Givaro](https://github.com/linbox-team/givaro/issues), [JMol](https://sourceforge.net/p/jmol/bugs/), [LinBox](https://github.com/linbox-team/linbox/issues), [Maxima](https://sourceforge.net/p/maxima/bugs/), [Numpy](https://github.com/numpy/numpy/issues), [PARI/GP](https://pari.math.u-bordeaux.fr/Bugs/) ([instructions](https://pari.math.u-bordeaux.fr/Bugs/Reporting.html)), [Python](https://bugs.python.org/), [Singular](https://www.singular.uni-kl.de:8002/trac/).
+SageMath makes use of many [upstream projects](https://github.com/sagemath/sage/wiki/Upstream), which have their own bug tracking pages.
 
 ## Following the pulse of development (obsolete)
 
