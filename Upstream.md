@@ -7,6 +7,7 @@ See [Surveying the mathematical software landscape](https://github.com/sagemath/
 ## Upstream projects
 
 * Many of the [packages in the SageMath distribution](https://doc.sagemath.org/html/en/reference/spkg/) are upstream packages for the SageMath library.
+* The upstream projects have their own bug tracking pages. A selection: [Cython](https://github.com/cython/cython), [fflas-ffpack](https://github.com/linbox-team/fflas-ffpack/issues), [GAP](https://github.com/gap-system/gap/issues), [GCC](https://gcc.gnu.org/bugzilla/) ([instructions](https://gcc.gnu.org/bugs/)), [Givaro](https://github.com/linbox-team/givaro/issues), [JMol](https://sourceforge.net/p/jmol/bugs/), [LinBox](https://github.com/linbox-team/linbox/issues), [Maxima](https://sourceforge.net/p/maxima/bugs/), [Numpy](https://github.com/numpy/numpy/issues), [PARI/GP](https://pari.math.u-bordeaux.fr/Bugs/) ([instructions](https://pari.math.u-bordeaux.fr/Bugs/Reporting.html)), [Python](https://bugs.python.org/), [Singular](https://www.singular.uni-kl.de:8002/trac/).
 * Used for the infrastructure:
   * [Askbot](https://askbot.com)
   * [Google groups](https://groups.google.com/)
