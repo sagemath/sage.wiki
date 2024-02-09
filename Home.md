@@ -1,5 +1,12 @@
-Welcome to Wiki, providing current information for Sage development activities. Feel the pulse!
- 
+Welcome to the SageMath GitHub Wiki, providing current information for Sage contributors.
+
+## Suggested Activities
+
+Help by **reviewing** [PRs that need review – mathematics only, no dark arts required](https://github.com/sagemath/sage/issues?q=is%3Aopen+sort%3Aupdated-desc+-label%3A%22c%3A+build%3A+configure%22+-label%3A%22c%3A+build%22+-label%3A%22c%3A+c+lib%22+-label%3A%22c%3A+docker%22+-label%3A%22c%3A+distribution%22+-label%3A%22c%3A+cython%22+-label%3A%22c%3A+doctest+framework%22+-label%3A%22c%3A+packages%3A+experimental%22+-label%3A%22c%3A+packages%3A+optional%22+-label%3A%22c%3A+packages%3A+standard%22+-label%3A%22c%3A+pickling%22+-label%3A%22c%3A+porting%3A+aix+or+hp-ux%22+-label%3A%22c%3A+porting%3A+bsd%22+-label%3A%22c%3A+scripts%22+-label%3A%22c%3A+porting%3A+cygwin%22+-label%3A%22c%3A+porting%3A+solaris%22+-label%3A%22c%3A+porting%22+-label%3A%22c%3A+python3%22+-label%3A%22c%3A+relocation%22+-label%3A%22c%3A+user+interface%22+-label%3Adependencies+-label%3A%22c%3A+dsage%22+-label%3A%22c%3A+fast+callable%22+label%3A%22s%3A+needs+review%22+-label%3Apending+-label%3A%22r%3A+duplicate%22+-label%3A%22r%3A+invalid%22+-label%3A%22r%3A+wontfix%22+-label%3A%22r%3A+worksforme%22); see [checklist](https://doc.sagemath.org/html/en/developer/reviewer_checklist.html).
+
+Contribute to the [Release Tours for the current development series](https://wiki.sagemath.org/ReleaseTours) by collaborative **writing and editing.**
+
+
 ## [Issues](https://github.com/sagemath/sage/issues?q=is:issue+is:open+sort:updated-desc)
 
 - [Blockers and criticals](https://github.com/sagemath/sage/issues?q=is:issue+is:open+label:"p:+blocker+/+1","p:+critical+/+2"+sort:created-desc)  &nbsp;&bull;&nbsp;
@@ -17,10 +24,6 @@ Welcome to Wiki, providing current information for Sage development activities. 
 - [Closed PRs merged](https://github.com/sagemath/sage/pulls?q=is:pr+is:closed+is:merged+sort:created-desc) • [not merged](https://github.com/sagemath/sage/pulls?q=is:pr+is:closed+is:unmerged+sort:created-desc) 
 - [PRs created by me](https://github.com/sagemath/sage/pulls?q=is:pr+is:open+author:@me+sort:created-desc) • [that involve me](https://github.com/sagemath/sage/issues?q=is:pr+is:open+involves:@me+sort:updated-desc) 
 - [Closed PRs created by me](https://github.com/sagemath/sage/pulls?q=is:pr+is:closed+author:@me+sort:created-desc) 
-
-## Curated Issue/PR Queries
-
-- [PRs that need review – mathematics only, no dark arts](https://github.com/sagemath/sage/issues?q=is%3Aopen+sort%3Aupdated-desc+-label%3A%22c%3A+build%3A+configure%22+-label%3A%22c%3A+build%22+-label%3A%22c%3A+c+lib%22+-label%3A%22c%3A+docker%22+-label%3A%22c%3A+distribution%22+-label%3A%22c%3A+cython%22+-label%3A%22c%3A+doctest+framework%22+-label%3A%22c%3A+packages%3A+experimental%22+-label%3A%22c%3A+packages%3A+optional%22+-label%3A%22c%3A+packages%3A+standard%22+-label%3A%22c%3A+pickling%22+-label%3A%22c%3A+porting%3A+aix+or+hp-ux%22+-label%3A%22c%3A+porting%3A+bsd%22+-label%3A%22c%3A+scripts%22+-label%3A%22c%3A+porting%3A+cygwin%22+-label%3A%22c%3A+porting%3A+solaris%22+-label%3A%22c%3A+porting%22+-label%3A%22c%3A+python3%22+-label%3A%22c%3A+relocation%22+-label%3A%22c%3A+user+interface%22+-label%3Adependencies+-label%3A%22c%3A+dsage%22+-label%3A%22c%3A+fast+callable%22+label%3A%22s%3A+needs+review%22+-label%3Apending+-label%3A%22r%3A+duplicate%22+-label%3A%22r%3A+invalid%22+-label%3A%22r%3A+wontfix%22+-label%3A%22r%3A+worksforme%22)
 
 ## [Checks](https://github.com/sagemath/sage/actions) <!-- :sunny: :cloud: -->
 
