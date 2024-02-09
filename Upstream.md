@@ -2,13 +2,12 @@
 
 Per [Wikipedia](https://en.wikipedia.org/wiki/Upstream_(software_development)), in software development, "upstream" refers to a direction toward the original authors or maintainers of software.
 
-See [Surveying the mathematical software landscape](https://github.com/sagemath/trac_to_gh/wiki/WikiStart#Surveying-the-mathematical-software-landscape)
+See [Surveying the mathematical software landscape](https://github.com/sagemath/sage/wiki/Mathematical-Software-Landscape)
 
 ## Upstream projects
 
 * Many of the [packages in the SageMath distribution](https://doc.sagemath.org/html/en/reference/spkg/) are upstream packages for the SageMath library.
 * Used for the infrastructure:
-  * [Trac](https://trac.edgewall.org)
   * [Askbot](https://askbot.com)
   * [Google groups](https://groups.google.com/)
   * [GitHub](https://github.com/)
