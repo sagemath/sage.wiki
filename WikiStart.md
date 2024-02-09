@@ -189,13 +189,6 @@ To avoid an automatic wikilink for non-code names like GitHub, prepend it with a
 
 The list of over 600 account holders in Sage's Trac that was here is now merged to the  [contributors.xml](https://github.com/sagemath/website/blob/master/conf/contributors.xml) through [Github PR](https://github.com/sagemath/website/pull/311). The merged developers list is at [SageMath developer world map](https://www.sagemath.org/development-map.html). 
 
-## Legacy sage-trac Account Request for editing the SageMath Wiki
-
-If you need to edit the SageMath Wiki, you may request a local account on this site, by reading the [trac guidelines](https://www.sagemath.org/doc/developer/trac.html), then sending an email to sage-trac-account AT googlegroups DOT com that contains **all** of the following:
-
-* your full name
-* the default username is the first letter of the name followed by the family name (i.e. mjohnson for Mike Johnson). If you really want something else you can make a reasonable suggestion [some examples](https://trac.sagemath.org/#AccountNamesMappedtoRealNames)
-* contact email
 
 ---
 
