@@ -25,40 +25,6 @@ The information below is outdated and is preserved for archival purposes only.
 ## Reporting a bug (obsolete)
 
 Please help SageMath development by [reporting bugs that you encounter](https://doc.sagemath.org/html/en/developer/trac.html#reporting-bugs), no matter how trivial.
-If you need to open a ticket, please use the `{{{` and `}}}` tags to add code snippets and SageMath session transcripts. For example:
-
-<table>
-<thead>
-<tr>
-<th align="center">Markup</th>
-<th align="center">Displays as</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td align="center"><div align="left">
-
-```
-{{{
-sage: 1 + 2
-3
-}}}
-```
-</div>
-</td>
-<td align="center">
-<div align="left">
-
-```
-sage: 1 + 2
-3
-```
-</div></td>
-</tr>
-</tbody>
-</table>
-
-You can also use backticks (<code>\`</code>) to demarcate inline code snippets, etc. This is useful around names like `DiGraph` to avoid an automatic wikilink (DiGraph), like so: <code>\`DiGraph\`</code>.
 
 SageMath makes use of many upstream projects, which have their own bug tracking pages. A selection: [Cython](https://github.com/cython/cython), [fflas-ffpack](https://github.com/linbox-team/fflas-ffpack/issues), [GAP](https://github.com/gap-system/gap/issues), [GCC](https://gcc.gnu.org/bugzilla/) ([instructions](https://gcc.gnu.org/bugs/)), [Givaro](https://github.com/linbox-team/givaro/issues), [JMol](https://sourceforge.net/p/jmol/bugs/), [LinBox](https://github.com/linbox-team/linbox/issues), [Maxima](https://sourceforge.net/p/maxima/bugs/), [Numpy](https://github.com/numpy/numpy/issues), [PARI/GP](https://pari.math.u-bordeaux.fr/Bugs/) ([instructions](https://pari.math.u-bordeaux.fr/Bugs/Reporting.html)), [Python](https://bugs.python.org/), [Singular](https://www.singular.uni-kl.de:8002/trac/).
 
