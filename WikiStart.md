@@ -22,19 +22,6 @@ As [announced on sage-devel](https://groups.google.com/g/sage-devel/c/RSs5Ua2q80
 
 The information below is outdated and is preserved for archival purposes only.
 
-## Getting started (obsolete)
-
-The Sage Trac server (this web page) manages **tickets**, the equivalents of Issues and Pull Requests (PRs).  In addition to bug reports, also ideas for features to add to SageMath are appropriate as tickets. 
-
-To create tickets, add comments on tickets, and edit wiki pages on this site, you need either a GitHub account or a legacy sage-trac account.
-
-**Users with GitHub accounts** should use the [GitHub Login](https://trac.sagemath.org/github/login) link. (If you do not have an account on GitHub yet, choose a user name and
-[create a GitHub account](https://github.com).)
-
-**Users with legacy sage-trac accounts** (account names not starting with "gh-") should use the [Login](https://trac.sagemath.org/login) link. Do *not* to use GitHub login, as it will be treated as a separate user from their original account (unless you actively prefer to switch).
-
-The [Help/Guide](TracGuide) link in the top right corner provides help with the Trac server.
-
 ## Reporting a bug (obsolete)
 
 Please help SageMath development by [reporting bugs that you encounter](https://doc.sagemath.org/html/en/developer/trac.html#reporting-bugs), no matter how trivial.
