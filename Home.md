@@ -18,6 +18,10 @@ Welcome to Wiki, providing current information for Sage development activities. 
 - [PRs created by me](https://github.com/sagemath/sage/pulls?q=is:pr+is:open+author:@me+sort:created-desc) • [that involve me](https://github.com/sagemath/sage/issues?q=is:pr+is:open+involves:@me+sort:updated-desc) 
 - [Closed PRs created by me](https://github.com/sagemath/sage/pulls?q=is:pr+is:closed+author:@me+sort:created-desc) 
 
+## Curated Issue/PR Queries
+
+- [Open Issues and PRs – mathematics only, no dark arts](https://github.com/sagemath/sage/issues?q=is%3Aopen+sort%3Aupdated-desc+-label%3A%22c%3A+build%3A+configure%22+-label%3A%22c%3A+build%22+-label%3A%22c%3A+c+lib%22+-label%3A%22c%3A+docker%22+-label%3A%22c%3A+distribution%22+-label%3A%22c%3A+cython%22+-label%3A%22c%3A+doctest+framework%22+-label%3A%22c%3A+packages%3A+experimental%22+-label%3A%22c%3A+packages%3A+optional%22+-label%3A%22c%3A+packages%3A+standard%22+-label%3A%22c%3A+pickling%22+-label%3A%22c%3A+porting%3A+aix+or+hp-ux%22+-label%3A%22c%3A+porting%3A+bsd%22+-label%3A%22c%3A+scripts%22+-label%3A%22c%3A+porting%3A+cygwin%22+-label%3A%22c%3A+porting%3A+solaris%22+-label%3A%22c%3A+porting%22+-label%3A%22c%3A+python3%22+-label%3A%22c%3A+relocation%22+-label%3A%22c%3A+user+interface%22+-label%3Adependencies+-label%3A%22c%3A+dsage%22+-label%3A%22c%3A+fast+callable%22)
+
 ## [Checks](https://github.com/sagemath/sage/actions) <!-- :sunny: :cloud: -->
 
 - [Build & Test](https://github.com/sagemath/sage/actions/workflows/build.yml?query=branch%3Adevelop+event%3Apush) &nbsp;&bull;&nbsp; 
