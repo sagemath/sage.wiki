@@ -4,29 +4,22 @@ Welcome to the SageMath GitHub Wiki, providing current information for Sage cont
 
 Help by **reviewing** [PRs that need review – mathematics only, no dark arts required](https://github.com/sagemath/sage/issues?q=is%3Aopen+sort%3Aupdated-desc+-label%3A%22c%3A+build%3A+configure%22+-label%3A%22c%3A+build%22+-label%3A%22c%3A+c+lib%22+-label%3A%22c%3A+docker%22+-label%3A%22c%3A+distribution%22+-label%3A%22c%3A+cython%22+-label%3A%22c%3A+doctest+framework%22+-label%3A%22c%3A+packages%3A+experimental%22+-label%3A%22c%3A+packages%3A+optional%22+-label%3A%22c%3A+packages%3A+standard%22+-label%3A%22c%3A+pickling%22+-label%3A%22c%3A+porting%3A+aix+or+hp-ux%22+-label%3A%22c%3A+porting%3A+bsd%22+-label%3A%22c%3A+scripts%22+-label%3A%22c%3A+porting%3A+cygwin%22+-label%3A%22c%3A+porting%3A+solaris%22+-label%3A%22c%3A+porting%22+-label%3A%22c%3A+python3%22+-label%3A%22c%3A+relocation%22+-label%3A%22c%3A+user+interface%22+-label%3Adependencies+-label%3A%22c%3A+dsage%22+-label%3A%22c%3A+fast+callable%22+label%3A%22s%3A+needs+review%22+-label%3Apending+-label%3A%22r%3A+duplicate%22+-label%3A%22r%3A+invalid%22+-label%3A%22r%3A+wontfix%22+-label%3A%22r%3A+worksforme%22); see [checklist](https://doc.sagemath.org/html/en/developer/reviewer_checklist.html).
 
-**Catch up** on [open Issues/PRs that involve me](https://github.com/sagemath/sage/issues?q=is:open+involves:@me+sort:updated-desc), or those that have been [closed](https://github.com/sagemath/sage/issues?q=is:closed+involves:@me+sort:created-desc) in the meantime.
+**Catch up** on [open Issues/PRs that involve you](https://github.com/sagemath/sage/issues?q=is:open+involves:@me+sort:updated-desc), or those that have been [closed](https://github.com/sagemath/sage/issues?q=is:closed+involves:@me+sort:created-desc) in the meantime.
 
 Contribute to the [Release Notes](https://wiki.sagemath.org/ReleaseTours) by collaborative **writing and editing.**
 
 **Explore** the open [meta-tickets on larger tasks](https://github.com/sagemath/sage/issues?q=is%3Aopen+sort%3Aupdated-desc+meta+in%3Atitle+) or topical pages on [Algebra](https://github.com/sagemath/sage/wiki/algebra), [Coding Theory](https://github.com/sagemath/sage/wiki/SageCodingRoadMap), [Combinatorics](https://github.com/sagemath/sage/wiki/SageCombinatRoadMap), [Manifolds](https://github.com/sagemath/sage/issues/30525), [Optimization](https://github.com/sagemath/sage/issues/20302), [Polyhedral Geometry](https://github.com/sagemath/sage/wiki/SagePolyhedralGeometry), [Symbolics](https://github.com/sagemath/sage/wiki/symbolics).
 
-## [Issues](https://github.com/sagemath/sage/issues?q=is:issue+is:open+sort:updated-desc)
+## [Issues and PRs](https://github.com/sagemath/sage/issues?q=is:open+sort:updated-desc)
 
-- [Blockers and criticals](https://github.com/sagemath/sage/issues?q=is:issue+is:open+label:"p:+blocker+/+1","p:+critical+/+2"+sort:created-desc)  &nbsp;&bull;&nbsp;
+- [Blockers and criticals](https://github.com/sagemath/sage/issues?q=is:open+label:"p:+blocker+/+1","p:+critical+/+2"+sort:created-desc)  &nbsp;&bull;&nbsp;
   [Bug reports](https://github.com/sagemath/sage/issues?q=is:issue+is:open+label:"t:+bug"+sort:created-desc) &nbsp;&bull;&nbsp;
   [Other issues](https://github.com/sagemath/sage/issues?q=is:issue+is:open+-label:"t:+bug"+sort:created-desc) 
-- [Issues converted from my trac tickets that need work](https://github.com/sagemath/sage/issues?q=is:issue+is:open+label:"s:+needs+work"+author:@me+sort:created-desc) 
-- [Issues created by me](https://github.com/sagemath/sage/issues?q=is:issue+is:open+author:@me+sort:created-desc) • [that involve me](https://github.com/sagemath/sage/issues?q=is:issue+is:open+involves:@me+sort:updated-desc) 
-- [Closed issues created by me](https://github.com/sagemath/sage/issues?q=is:issue+is:closed+author:@me+sort:created-desc) 
-
-## [Pull Requests](https://github.com/sagemath/sage/pulls?q=is:pr+is:open+sort:updated-desc) 
-
-- [Blockers and criticals](https://github.com/sagemath/sage/pulls?q=is:pr+is:open+label:"p:+blocker+/+1","p:+critical+/+2"+sort:created-desc) &nbsp;&bull;&nbsp;
-  [PRs that need review](https://github.com/sagemath/sage/pulls?q=is:pr+is:open+label:"s:+needs+review"+sort:created-desc) &nbsp;&bull;&nbsp;
-  [PRs with positive review](https://github.com/sagemath/sage/pulls?q=is:pr+is:open+label:"s:+positive+review"+sort:updated-desc) 
+- [PRs that need review](https://github.com/sagemath/sage/pulls?q=is:pr+is:open+label:"s:+needs+review"+sort:created-desc) &nbsp;&bull;&nbsp;
+  [with positive review](https://github.com/sagemath/sage/pulls?q=is:pr+is:open+label:"s:+positive+review"+sort:updated-desc) 
 - [Closed PRs merged](https://github.com/sagemath/sage/pulls?q=is:pr+is:closed+is:merged+sort:created-desc) • [not merged](https://github.com/sagemath/sage/pulls?q=is:pr+is:closed+is:unmerged+sort:created-desc) 
+- [Issues created by me](https://github.com/sagemath/sage/issues?q=is:issue+is:open+author:@me+sort:created-desc) • [that involve me](https://github.com/sagemath/sage/issues?q=is:issue+is:open+involves:@me+sort:updated-desc) 
 - [PRs created by me](https://github.com/sagemath/sage/pulls?q=is:pr+is:open+author:@me+sort:created-desc) • [that involve me](https://github.com/sagemath/sage/issues?q=is:pr+is:open+involves:@me+sort:updated-desc) 
-- [Closed PRs created by me](https://github.com/sagemath/sage/pulls?q=is:pr+is:closed+author:@me+sort:created-desc) 
 
 ## [Checks](https://github.com/sagemath/sage/actions) <!-- :sunny: :cloud: -->
 
