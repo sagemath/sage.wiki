@@ -109,86 +109,10 @@ Participate in or help organize [Workshops and other activities](https://wiki.sa
 
 You can also help maintain the [Technical project infrastructure](Infrastructure).
 
-## Additional formatting hints (obsolete)
-
-You can enable syntax highlighting in these code snippets by using a hashbang (`#!`) followed by the name of the syntax. This also makes inline diff viewers if you choose the syntax name `diff`.
-<table>
-<thead>
-<tr>
-<th align="center">Markup</th>
-<th align="center">Displays as</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td align="center"><div align="left">
-
-```
-{{{
-#!python
-def spam ():
-    eggs = 3
-    return 1
-pine_for_fjords()
-}}}
-```
-</div>
-</td>
-<td align="center">
-<div align="left">
-
-```python
-def spam ():
-    eggs = 3
-    return 1
-pine_for_fjords()
-```
-</div></td>
-</tr>
-<tr>
-<td align="center"><div align="left">
-
-```
-{{{
-#!diff
-foo
-
-diff --git a/bar b/bar
---- a/bar
-+++ b/bar
-@@ -1,2 +1,3 @@
- baz
- quux
-+xyzzy
-}}}
-```
-</div>
-</td>
-<td align="center">
-<div align="left">
-
-```diff
-foo
-
-diff --git a/bar b/bar
---- a/bar
-+++ b/bar
-@@ -1,2 +1,3 @@
- baz
- quux
-+xyzzy
-```
-</div></td>
-</tr>
-</tbody>
-</table>
-
-To avoid an automatic wikilink for non-code names like GitHub, prepend it with an exclamation mark: `GitHub`. See [WikiFormatting](WikiFormatting) for more information.
 
 ## Account Names Mapped to Real Names (obsolete)
 
 The list of over 600 account holders in Sage's Trac that was here is now merged to the  [contributors.xml](https://github.com/sagemath/website/blob/master/conf/contributors.xml) through [Github PR](https://github.com/sagemath/website/pull/311). The merged developers list is at [SageMath developer world map](https://www.sagemath.org/development-map.html). 
-
 
 ---
 
