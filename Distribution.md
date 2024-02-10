@@ -43,12 +43,11 @@ Other CoCalc Docker images might ship SageMath too:
 * dockerfile: https://bitbucket.org/t3m/sagedocker/src/tip/sage/Dockerfile
 * people: Nathan Dunfield
 
-### Official SageMath Docker images (in search of maintainers)
+### Official SageMath Docker images
 
-As of 2022-08, outdated/broken and in search of new maintainers to fix [various outstanding issues](https://trac.sagemath.org/query?status=needs_info&status=needs_review&status=needs_work&status=new&status=positive_review&component=docker&col=id&col=summary&col=status&col=type&col=priority&col=milestone&col=time&col=changetime&col=author&col=reviewer&order=priority)
-
+* https://github.com/sagemath/sage/tree/develop/docker
 * url: https://hub.docker.com/u/sagemath/
-* admin: vbraun, sebasguts, nthiery, embray
+* admin: see https://github.com/sagemath/sage/blob/develop/docker/Dockerfile#L79
 
 
 # Live USB
