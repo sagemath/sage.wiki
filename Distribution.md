@@ -175,7 +175,7 @@ providing SageMath... See
 ## Cygwin (abandoned 2023)
 
 * removed in [#36778](https://github.com/sagemath/sage/pull/36778)
-* wiki pages on Sage's trac: [Cygwin32](https://github.com/sagemath/trac_to_gh/wiki/CygwinPort), [Cygwin64](https://github.com/sagemath/trac_to_gh/wiki/Cygwin64Port)
+* wiki pages on Sage's trac: [Cygwin32](https://github.com/sagemath/sage/wiki/CygwinPort), [Cygwin64](https://github.com/sagemath/trac_to_gh/wiki/Cygwin64Port)
 
 ## SageMath installer for Windows (abandoned 2021)
 
@@ -190,7 +190,7 @@ providing SageMath... See
 
 # Porting to exotic architectures
 
-* trac-wiki: [Porting SageMath to Exotic architectures](https://github.com/sagemath/trac_to_gh/wiki/ExoticPorts)
+* [Porting SageMath to Exotic architectures](https://github.com/sagemath/sage/wiki/Exotic-Ports)
 
 ## BSD (2020 most recent activity as of 2022)
 
