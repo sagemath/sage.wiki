@@ -1,5 +1,4 @@
-- [Issues](https://github.com/sagemath/sage/wiki#issues)
-- [Pull Requests](https://github.com/sagemath/sage/wiki#pull-requests)
+- [Issues / Pull Requests](https://github.com/sagemath/sage/wiki#issues-and-prs)
 - [Checks](https://github.com/sagemath/sage/wiki#checks-)
 - [Documentation](https://github.com/sagemath/sage/wiki#documentation)
 - [Release Tours](https://github.com/sagemath/sage/wiki#release-tours)
