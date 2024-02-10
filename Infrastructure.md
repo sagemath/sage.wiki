@@ -77,19 +77,6 @@ Please mark which services still need to find a new home, with the system requir
 * contact: ??
 * url: http://build.sagemath.org
 
-## patchbot.sagemath.org
-* purpose: distribute and gathers automatic ticket testing on volunteer's machines
-* hosted at: [IRMA](https://irma.math.unistra.fr/), [Université de Strasbourg](http://www.unistra.fr)
-* technology used: ubuntu, nginx, uwsgi, flask, mongodb, see [patchbot](patchbot) for more details
-* application source code: https://github.com/sagemath/sage-patchbot
-* resources needed: Minimal CPU, RAM. ~50GB disk.
-* admin: chapoton, tmonteil
-* root access: chapoton, tmonteil
-* contact: chapoton, tmonteil
-* local sage dev: chapoton
-* local tech contact: Alain Sartout
-* url: https://patchbot.sagemath.org
-
 ## rsync.sagemath.org
 * purpose: the seed for mirrors, see MirrorNetwork for more details
 * hosted at: University of Washington
@@ -150,5 +137,5 @@ Please mark which services still need to find a new home, with the system requir
 * purpose: chat system
 * state: has been replaced by https://sagemath.zulipchat.com/
 
-## git.sagemath.org, trac.sagemath.org
+## git.sagemath.org, trac.sagemath.org, patchbot.sagemath.org
 * purpose: development tools
