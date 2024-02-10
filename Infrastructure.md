@@ -59,15 +59,6 @@ Please mark which services still need to find a new home, with the system requir
 * admin: ohanar?
 * url: http://files.sagemath.org http://fileserver.sagemath.org http://old.files.sagemath.org
 
-## git.sagemath.org, trac.sagemath.org
-* purpose: development tools, they share the same host
-* hosted at: google ?
-* technology used: ubuntu, apache, git, trac
-* resources needed: ?CPU ?RAM ?DISK
-* admin: people with root access: kclawson, ohanar, vbraun, mderickx, robertwb, wstein, dimpase
-* contact: no real organisation yet, go to sage-devel
-* url: https://git.sagemath.org https://trac.sagemath.org
-
 ## [GitHub](GitHub) organization for [SageMath](SageMath)
 * url: https://github.com/sagemath
 * admin: schilly, vbraun
@@ -158,3 +149,6 @@ Please mark which services still need to find a new home, with the system requir
 ## zulip.sagemath.org
 * purpose: chat system
 * state: has been replaced by https://sagemath.zulipchat.com/
+
+## git.sagemath.org, trac.sagemath.org
+* purpose: development tools
