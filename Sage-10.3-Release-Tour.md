@@ -63,6 +63,36 @@ It is now possible to mark doctests with tags `# known bug: macos` and `# known 
 
 This is a new [tool to compute machine-readable aggregated metrics](https://deploy-livedoc--sagemath.netlify.app/html/en/developer/packaging#obtaining-package-metrics) for all packages in the Sage distribution or a given list of packages. Developers can use these metrics to monitor the complexity and quality of the Sage distribution. Thus this tool can assist discussions of the Sage distribution. [#36977](https://github.com/sagemath/sage/pull/36977)
 
+In PRs that make changes to packages, the command also runs automatically in "List changed packages" on GitHub Actions. For example, for PR [#37129](https://github.com/sagemath/sage/pull/37129), the workflow [shows](https://github.com/sagemath/sage/actions/runs/7762757272/job/21173740666?pr=37129#step:6:12) the following changes to the package metrics:
+```
+# develop				      |	# refs/pull/37129/merge
+has_file_distros_arch_txt=181		      (
+has_file_distros_conda_txt=289		      (
+has_file_distros_debian_txt=172		      (
+has_file_distros_fedora_txt=183		      (
+has_file_distros_gentoo_txt=211		      (
+has_file_distros_homebrew_txt=95	      (
+has_file_distros_macports_txt=173	      (
+has_file_distros_nix_txt=72		      (
+has_file_distros_opensuse_txt=206	      (
+has_file_distros_slackware_txt=32	      (
+has_file_distros_void_txt=221		      (
+has_file_patches=63			      (
+has_file_spkg_check=106			      (
+has_file_spkg_configure_m4=263		      (
+has_file_spkg_install=322		      |	has_file_spkg_install=303
+has_tarball_upstream_url=295		      |	has_tarball_upstream_url=296
+line_count_file_patches=31853		      (
+line_count_file_spkg_check=585		      (
+line_count_file_spkg_configure_m4=3352	      (
+line_count_file_spkg_install=4326	      |	line_count_file_spkg_install=4281
+packages=444				      (
+type_base=1				      (
+type_experimental=18			      (
+type_optional=152                             (
+type_standard=273                             (
+```
+
 Another new command is `sage --package properties`. [#37018](https://github.com/sagemath/sage/pull/37018)
 
 ### `sage -fixdistributions`
