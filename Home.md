@@ -12,6 +12,8 @@ Contribute to the [Release Notes](https://wiki.sagemath.org/ReleaseTours) by col
 
 **Explore** the open [meta-tickets on larger tasks](https://github.com/sagemath/sage/issues?q=is%3Aopen+sort%3Aupdated-desc+meta+in%3Atitle+) or topical pages on [Algebra](https://github.com/sagemath/sage/wiki/algebra), [Coding Theory](https://github.com/sagemath/sage/wiki/SageCodingRoadMap), [Combinatorics](https://github.com/sagemath/sage/wiki/SageCombinatRoadMap), [Manifolds](https://github.com/sagemath/sage/issues/30525), [Optimization](https://github.com/sagemath/sage/issues/20302), [Polyhedral Geometry](https://github.com/sagemath/sage/wiki/SagePolyhedralGeometry), [Symbolics](https://github.com/sagemath/sage/wiki/symbolics).
 
+**Unearth hidden treasures**: Fetch [git branches attached to Issues converted from Trac](https://github.com/sagemath/sage/issues?q=sort%3Aupdated-desc+is%3Aopen+Branch%2FCommit+%22Issue+created+by+migration%22+-linked%3Apr), rebase and polish them, create PRs.
+
 ## [Issues and PRs](https://github.com/sagemath/sage/issues?q=is:open+sort:updated-desc)
 
 - [Blockers and criticals](https://github.com/sagemath/sage/issues?q=is:open+label:"p:+blocker+/+1","p:+critical+/+2"+sort:created-desc)  &nbsp;&bull;&nbsp;
