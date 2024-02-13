@@ -20,8 +20,7 @@ Contribute to the [Release Notes](https://wiki.sagemath.org/ReleaseTours) by col
   [Bug reports](https://github.com/sagemath/sage/issues?q=is:issue+is:open+label:"t:+bug"+sort:created-desc) &nbsp;&bull;&nbsp;
   [Other issues](https://github.com/sagemath/sage/issues?q=is:issue+is:open+-label:"t:+bug"+sort:created-desc) 
 - [PRs that need review](https://github.com/sagemath/sage/pulls?q=is:pr+is:open+label:"s:+needs+review"+sort:created-desc) &nbsp;&bull;&nbsp;
-  [with positive review](https://github.com/sagemath/sage/pulls?q=is:pr+is:open+label:"s:+positive+review"+sort:updated-desc) 
-- [Closed PRs merged](https://github.com/sagemath/sage/pulls?q=is:pr+is:closed+is:merged+sort:created-desc) • [not merged](https://github.com/sagemath/sage/pulls?q=is:pr+is:closed+is:unmerged+sort:created-desc) 
+  [with positive review](https://github.com/sagemath/sage/pulls?q=is:pr+is:open+label:"s:+positive+review"+sort:updated-desc) &nbsp;&bull;&nbsp; [merged](https://github.com/sagemath/sage/pulls?q=is:pr+is:closed+is:merged+sort:created-desc) &nbsp;&bull;&nbsp; [closed but not merged](https://github.com/sagemath/sage/pulls?q=is:pr+is:closed+is:unmerged+sort:created-desc) 
 - [Issues created by me](https://github.com/sagemath/sage/issues?q=is:issue+is:open+author:@me+sort:created-desc) • [that involve me](https://github.com/sagemath/sage/issues?q=is:issue+is:open+involves:@me+sort:updated-desc) 
 - [PRs created by me](https://github.com/sagemath/sage/pulls?q=is:pr+is:open+author:@me+sort:created-desc) • [that involve me](https://github.com/sagemath/sage/issues?q=is:pr+is:open+involves:@me+sort:updated-desc) 
 
