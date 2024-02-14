@@ -12,7 +12,7 @@ Welcome to the SageMath GitHub Wiki, providing current information for Sage cont
 
 **Explore** the open [meta-tickets on larger tasks, projects, or topics](https://github.com/sagemath/sage/issues?q=is%3Aopen+sort%3Aupdated-desc+meta+in%3Atitle+).
 
-**Unearth hidden treasures** by fetching [git branches from Issues converted from Trac](https://github.com/sagemath/sage/issues?q=sort%3Aupdated-desc+is%3Aopen+Branch%2FCommit+%22Issue+created+by+migration%22+-linked%3Apr), rebasing and polishing them, creating PRs.
+**Unearth hidden treasures** by reviving [git branches from Issues converted from Trac](https://github.com/sagemath/sage/issues?q=sort%3Aupdated-desc+is%3Aopen+Branch%2FCommit+%22Issue+created+by+migration%22+-linked%3Apr) and creating new PRs.
 
 ## [Issues and PRs](https://github.com/sagemath/sage/issues?q=is:open+sort:updated-desc)
 
