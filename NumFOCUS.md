@@ -15,13 +15,17 @@ The sponsored projects IPython, Jupyter, Matplotlib, NetworkX, NumPy, SciPy, Sym
 
 The affiliated projects CVXPY, Cython, igraph are dependencies of SageMath.
 
+[Cython](https://cython.org/) is an essential dependency of SageMath:
+- The Sage library contains over 500 Cython modules.
+- Sage switched to the Cython 3.0 series in [Sage 10.2, released December 2023](https://github.com/sagemath/sage/wiki/Sage-10.2-Release-Tour#python--cython). 
+
 
 [Spack](https://spack.io/), package manager for HPC systems:
 - Integration with Spack could improve the reach of SageMath to use on HPC systems, although viable alternatives such as conda-forge exist.
 - Using [Spack Packages](https://packages.spack.io/) as an upstream for SageMath's dependencies:
   - Add system package information files `SAGE_ROOT/build/pkgs/*/distros/spack.txt`
   - Add portability tests for building in Spack environments, e.g. based on [`spack containerize`](https://spack.readthedocs.io/en/latest/containers.html#generating-recipes-for-docker-and-singularity)
-- Downstream packaging of SageMath in Spack Packages: Various dependencies of SageMath already exist but are not up to date (e.g. [gmp](https://packages.spack.io/package.html?name=gmp), [suite-sparse](https://packages.spack.io/package.html?name=suite-sparse) and are marked as "looking for a maintainer".
+- Downstream packaging of SageMath in Spack Packages: Various dependencies of SageMath already exist but are not up to date (e.g. [gmp](https://packages.spack.io/package.html?name=gmp), [suite-sparse](https://packages.spack.io/package.html?name=suite-sparse)) and are marked as "looking for a maintainer".
  
 # Additional requirements for Sponsored Project status
 
