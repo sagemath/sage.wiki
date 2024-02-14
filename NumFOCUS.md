@@ -6,22 +6,27 @@ Next target date: Apr 15, 2024
 
 ## Integration with the existing ecosystem of NumFOCUS tools
 
-### [NumFOCUS Sponsored Projects](https://numfocus.org/sponsored-projects)
+### Integration with [NumFOCUS Sponsored Projects](https://numfocus.org/sponsored-projects)
 
 The sponsored projects IPython, Jupyter, Matplotlib, NetworkX, NumPy, SciPy, SymPy are dependencies of SageMath. Additionally, volunteers maintain conda-forge packaging of SageMath.
 
+[IPython](https://numfocus.org/project/ipython) and [Project Jupyter](https://numfocus.org/project/project-jupyter) are essential dependencies of SageMath:
+- TODO shared history
+- https://github.com/ipython/ipython/blob/main/.github/workflows/downstream.yml
 
-### [NumFOCUS Affiliated Projects](https://numfocus.org/sponsored-projects/affiliated-projects)
+
+### Integration with [NumFOCUS Affiliated Projects](https://numfocus.org/sponsored-projects/affiliated-projects)
 
 The affiliated projects CVXPY, Cython, igraph are dependencies of SageMath.
 
 [Cython](https://cython.org/) is an essential dependency of SageMath:
 - The Sage library contains over 500 Cython modules.
+- TODO shared history
 - Sage switched to the Cython 3.0 series in [Sage 10.2, released December 2023](https://github.com/sagemath/sage/wiki/Sage-10.2-Release-Tour#python--cython). 
 
 
-[Spack](https://spack.io/), package manager for HPC systems:
-- Integration with Spack could improve the reach of SageMath to use on HPC systems, although viable alternatives such as conda-forge exist.
+Possible integration with [Spack](https://spack.io/), package manager for HPC systems:
+- This could improve the reach of SageMath to use on HPC systems, although viable alternatives such as conda-forge exist.
 - Using [Spack Packages](https://packages.spack.io/) as an upstream for SageMath's dependencies:
   - Add system package information files `SAGE_ROOT/build/pkgs/*/distros/spack.txt`
   - Add portability tests for building in Spack environments, e.g. based on [`spack containerize`](https://spack.readthedocs.io/en/latest/containers.html#generating-recipes-for-docker-and-singularity)
