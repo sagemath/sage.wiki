@@ -12,6 +12,8 @@ IPython has been upgraded from 8.6 to 8.18.x ([changelog](https://ipython.readth
 
 https://github.com/sagemath/sage/pull/36842
 
+https://github.com/sagemath/sage/pull/37148
+
 ## Geometry
 
 Cythonize LatticePolytope.normal_form(algorithm='palp_native'), change to default, add as a Polyhedron method] https://github.com/sagemath/sage/pull/36031
@@ -112,6 +114,8 @@ Since the 10.2 release cycle, the Sage CI on GitHub Actions applies open pull re
 
 [FLINT](https://flintlib.org/), the Fast Library for Number Theory, has been upgraded from 2.9.0 to the new major version 3 ([release notes 3.0.0](https://flintlib.org/doc/history.html#flint-3-0-0), [3.0.1](https://flintlib.org/doc/history.html#flint-3-0-1)). The new version has absorbed the functionality of the libraries Arb (the basis for `RealBallField` and `ComplexBallField` in Sage) and Antic (functionality for algebraic number fields and binary quadratic forms, so far not directly used by the Sage library), as well as Calcium (for [exact real and complex arithmetic](https://flintlib.org/doc/introduction_calcium.html), including transcendental extensions, so far not used by the Sage library). [#35848](https://github.com/sagemath/sage/pull/35848), [#36901](https://github.com/sagemath/sage/pull/36901), [#36930](https://github.com/sagemath/sage/pull/36930)
 
+Python 3.12 can now be taken from the system. Sage continues to ship Python 3.11.x, which will be built when no suitable system Python is found. [#36983](https://github.com/sagemath/sage/pull/36983), [#37270](https://github.com/sagemath/sage/pull/37270)
+
 gmp 6.3.0, mpc 1.3.1, mpfr 4.2.1, mpfrcx 0.6.3, gmpy2 2.2.0a1 [#36351](https://github.com/sagemath/sage/pull/36351)
 
 NumPy has been upgraded from 1.26.1 to 1.26.3 ([release notes 1.26.2](https://github.com/numpy/numpy/releases/tag/v1.26.2), [1.26.3](https://github.com/numpy/numpy/releases/tag/v1.26.3)) and SciPy from 1.11.3 to 1.11.4 ([release notes](https://docs.scipy.org/doc/scipy/release/1.11.4-notes.html)). [#36752](https://github.com/sagemath/sage/pull/36752), [#37000](https://github.com/sagemath/sage/pull/37000)
@@ -126,6 +130,8 @@ igraph 0.10.8, python_igraph 0.11.3. [#36750](https://github.com/sagemath/sage/p
 
 GAP can now be taken from the system. [#36792](https://github.com/sagemath/sage/pull/36792)
 
+Newer versions of Givaro, FFLAS-FFPACK, LinBox can now be taken from the system. [#36997](https://github.com/sagemath/sage/pull/36997)
+
 QEPCAD B 1.74 [#36835](https://github.com/sagemath/sage/issues/36835)
 
 Cython 3.0.7 [#36785](https://github.com/sagemath/sage/pull/36785), [#36928](https://github.com/sagemath/sage/pull/36928)
@@ -139,7 +145,7 @@ For a list of all packages and their versions, see
 
 ## Availability of Sage 10.3 and installation help
 
-The Sage 10.3 release cycle began in Dec 2023. The first development release, 10.3.beta0, was released on Dec 5, 2023. The current development release is 10.3.beta7, released on Feb 2, 2024.
+The Sage 10.3 release cycle began in Dec 2023. The first development release, 10.3.beta0, was released on Dec 5, 2023. The current development release is 10.3.beta8, released on Feb 13, 2024.
 
 ### Sources
 
