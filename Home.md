@@ -1,4 +1,4 @@
-Welcome to the SageMath GitHub Wiki, providing current information for Sage contributors.
+Welcome Sage contributors! Have fun with current Sage development information.
 
 ## Contributing Activities
 
