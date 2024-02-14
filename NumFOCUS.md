@@ -25,4 +25,17 @@ The affiliated projects CVXPY, Cython, igraph are dependencies of SageMath.
  
 # Additional requirements for Sponsored Project status
 
-TBD
+## Project governance
+
+
+### TODO: Describe the Maintainers role: Duties, privileges, appointment procedure
+
+- Duty (daily): Approve [workflow runs for PRs by new contributors that are waiting for approval](https://github.com/sagemath/sage/actions?query=is%3Aaction_required++)
+- Duty (weekly): Assign [closed issues, merged PRs without release milestone](https://github.com/sagemath/sage/issues?q=is%3Aissue+is%3Aclosed+no%3Amilestone+) to the current milestone
+- Duty (weekly): Monitor the long-running CI workflows of development releases (broken portability)
+- Duty (monthly): Monitor the long-running CI workflows of development releases (broken optional packages)
+- Duty (monthly): Organize preparation of [Release Tours](https://wiki.sagemath.org/ReleaseTours)
+
+### TODO: Document governance of other projects hosted on https://github.com/sagemath/
+
+
