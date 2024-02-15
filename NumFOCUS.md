@@ -29,7 +29,8 @@ Yes
 https://twitter.com/sagemath, https://mathstodon.xyz/@sagemath, https://www.facebook.com/pages/Sage-Math/26593144945, 
 
 ## Q9: Why do you want your project to join NumFOCUS?
-TBD
+
+Our project will benefit from engaging closely with projects and organizations that have modern open-source governance structures.
 
 ## Q10: Are you applying for Fiscal Sponsorship or Affiliation? For more information, see https://numfocus.org/projects-overview
 B. affiliation
