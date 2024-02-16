@@ -114,7 +114,7 @@ Since the 10.2 release cycle, the Sage CI on GitHub Actions applies open pull re
 
 [FLINT](https://flintlib.org/), the Fast Library for Number Theory, has been upgraded from 2.9.0 to the new major version 3 ([release notes 3.0.0](https://flintlib.org/doc/history.html#flint-3-0-0), [3.0.1](https://flintlib.org/doc/history.html#flint-3-0-1)). The new version has absorbed the functionality of the libraries Arb (the basis for `RealBallField` and `ComplexBallField` in Sage) and Antic (functionality for algebraic number fields and binary quadratic forms, so far not directly used by the Sage library), as well as Calcium (for [exact real and complex arithmetic](https://flintlib.org/doc/introduction_calcium.html), including transcendental extensions, so far not used by the Sage library). [#35848](https://github.com/sagemath/sage/pull/35848), [#36901](https://github.com/sagemath/sage/pull/36901), [#36930](https://github.com/sagemath/sage/pull/36930)
 
-Python 3.12 can now be taken from the system. Sage continues to ship Python 3.11.x, which will be built when no suitable system Python is found. [#36983](https://github.com/sagemath/sage/pull/36983), [#37270](https://github.com/sagemath/sage/pull/37270)
+Python 3.12 can now be taken from the system. Sage continues to ship Python 3.11.1, which will be built when no suitable system Python is found. [#36983](https://github.com/sagemath/sage/pull/36983), [#37270](https://github.com/sagemath/sage/pull/37270)
 
 gmp 6.3.0, mpc 1.3.1, mpfr 4.2.1, mpfrcx 0.6.3, gmpy2 2.2.0a1 [#36351](https://github.com/sagemath/sage/pull/36351)
 
