@@ -47,6 +47,9 @@ The sponsored projects IPython, Jupyter, Matplotlib, NetworkX, NumPy, SciPy, Sym
 - TODO shared history
 - https://github.com/ipython/ipython/blob/main/.github/workflows/downstream.yml
 
+Possible future integration with [scikit-image](https://scikit-image.org/)
+- [#37494](https://github.com/sagemath/sage/pull/37394) add scikit-image as a Sage package
+- Examples using scikit-image could refresh some SageMath tutorials, for example on linear algebra
 
 ### Details: Integration with [NumFOCUS Affiliated Projects](https://numfocus.org/sponsored-projects/affiliated-projects)
 
