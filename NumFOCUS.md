@@ -115,6 +115,8 @@ Target: 2025?
 - Duty (monthly): Monitor the long-running CI workflows of development releases (check for broken optional packages)
 - Duty (monthly): Organize preparation of [Release Tours](https://wiki.sagemath.org/ReleaseTours)
 - Duty (monthly): Open a new release milestone when it is time
+- Duty: Monitor/configure the - Duty: Configure https://groups.google.com/g/sage-devel/c/sulCa-6EZRA/m/6P6ZCCzkAAAJ
+
 
 ### TODO: Document governance of other projects hosted on https://github.com/sagemath/
 
