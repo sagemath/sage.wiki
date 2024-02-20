@@ -114,6 +114,7 @@ Target: 2025?
 - Duty (weekly): Monitor the long-running CI workflows of development releases (check for broken portability)
 - Duty (monthly): Monitor the long-running CI workflows of development releases (check for broken optional packages)
 - Duty (monthly): Organize preparation of [Release Tours](https://wiki.sagemath.org/ReleaseTours)
+- Duty (monthly): Open a new release milestone when it is time
 
 ### TODO: Document governance of other projects hosted on https://github.com/sagemath/
 
