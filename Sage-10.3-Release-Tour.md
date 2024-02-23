@@ -151,11 +151,16 @@ For a list of all packages and their versions, see
 
 ### Porting to the Pyodide (Web Assembly) platform
 
-Enabled by the [modularization of the Sage library](https://github.com/sagemath/sage/issues/29705), an effort to port a subset of SageMath to [Pyodide](https://pyodide.org/en/latest/), the Python distribution for the browser and Node.js based on WebAssembly, has started early this year. [#34539](https://github.com/sagemath/sage/issues/34539)
+An effort to port a subset of SageMath to [Pyodide](https://pyodide.org/en/latest/), the Python distribution for the browser and Node.js based on WebAssembly, has started early this year. [#34539](https://github.com/sagemath/sage/issues/34539)
 
-Several upstream projects that Sage uses already have ongoing Pyodide or WASM/Emscripten efforts: The [SymPy Live Shell](https://live.sympy.org/index.html) and the [interactive shell on the NumPy.org front page](https://numpy.org/) use [JupyterLite](https://jupyterlite.readthedocs.io/en/latest/), running Pyodide in a Web Worker in the browser. Also [PARI/GP runs in the browser](https://pari.math.u-bordeaux.fr/gpexpwasm.html) using a WASM/Emscripten port.
+Several upstream projects that Sage uses already have ongoing Pyodide or WASM/Emscripten efforts: The [SymPy Live Shell](https://live.sympy.org/index.html) and the [interactive shell on the NumPy.org front page](https://numpy.org/) use [JupyterLite](https://jupyterlite.readthedocs.io/en/latest/), running Pyodide in a Web Worker in the browser. Also [PARI/GP runs in the browser](https://pari.math.u-bordeaux.fr/gpexpwasm.html) using a WASM/Emscripten port. [Giac also has an Emscripten port](https://github.com/geogebra/giac?tab=readme-ov-file).
 
-The stable [Pyodide version 0.25.0]https://pyodide.org/en/latest/project/changelog.html#version-0-25-0) was [shipping](https://pyodide.org/en/0.25.0/usage/packages-in-pyodide.html) some packages needed for Sage already: gmpy2, matplotlib, networkx, numpy, and scipy. The upcoming [Pyodide version 0.26.0](https://pyodide.org/en/latest/project/changelog.html#unreleased) will add cysignals, pplpy, flint,  memory_allocator, primecountpy.
+The stable [Pyodide version 0.25.0](https://pyodide.org/en/latest/project/changelog.html#version-0-25-0) was [shipping](https://pyodide.org/en/0.25.0/usage/packages-in-pyodide.html) some packages needed for Sage already: glpk, gmpy2, matplotlib, networkx, numpy, and scipy. The upcoming [Pyodide version 0.26.0](https://pyodide.org/en/latest/project/changelog.html#unreleased) will add cysignals, pplpy, flint, memory_allocator, primecountpy.
+
+The porting effort is enabled by the [modularization of the Sage library](https://github.com/sagemath/sage/issues/29705).
+- The basic modularized distributions [sagemath-objects](https://pypi.org/project/sagemath-objects/) and [sagemath-categories](https://pypi.org/project/sagemath-categories/) only [depend on the already available gmpy2](https://github.com/mkoeppe/pyodide/blob/sage/packages/sagemath-categories/meta.yaml#L21). The immediate next step is to make the test suite of **sagemath-categories** pass.
+- Next, [the modularized distributions added in #35095](https://github.com/sagemath/sage/pull/35095) can be ported to Pyodide along with their respective dependencies
+
 
 ## Availability of Sage 10.3 and installation help
 
