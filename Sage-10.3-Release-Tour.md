@@ -4,7 +4,7 @@ See https://github.com/sagemath/sage/wiki/Sage-10.2-Release-Tour for the release
 
 ## JupyterLab, Notebook 7, IPython 8.18
 
-JupyterLab is now a standard package. The Jupyter notebook has been upgraded to version 7.0.x, which is now based on JupyterLab technology. [#36129](https://github.com/sagemath/sage/pull/36129)
+JupyterLab is now a standard package. Start it using `./sage -n jupyterlab`. The Jupyter notebook (`./sage -n jupyter`) has been upgraded to version 7.0.x, which is now also based on JupyterLab technology. [#36129](https://github.com/sagemath/sage/pull/36129)
 
 IPython has been upgraded from 8.6 to 8.18.x ([changelog](https://ipython.readthedocs.io/en/stable/whatsnew/version8.html#ipython-8-17-8-17-1)). Highlights include [improved auto-suggestions](https://ipython.readthedocs.io/en/stable/whatsnew/version8.html#ipython-8-9-0). Sage developers may be interested in the API for [dynamic documentation dispatch](https://ipython.readthedocs.io/en/stable/whatsnew/version8.html#dynamic-documentation-dispatch) and [support for PEP-678 Exception Notes](https://ipython.readthedocs.io/en/stable/whatsnew/version8.html#support-for-pep-678-exception-notes) [#36129](https://github.com/sagemath/sage/pull/36129), [#36823](https://github.com/sagemath/sage/pull/36823)
 
