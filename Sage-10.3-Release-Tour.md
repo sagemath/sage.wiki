@@ -1,6 +1,5 @@
-Current development cycle (2024)
-
-See https://github.com/sagemath/sage/wiki/Sage-10.2-Release-Tour for the release tour of Sage 10.2.
+These are the work-in-progress release notes for the upcoming 10.3 release (2024). 
+Current stable version: [Sage 10.2 Release Tour](https://github.com/sagemath/sage/wiki/Sage-10.2-Release-Tour) (December 2023).
 
 ## JupyterLab, Notebook 7, IPython 8.18
 
