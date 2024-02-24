@@ -16,7 +16,7 @@ https://github.com/sagemath/sage/pull/37148
 
 ## Geometry
 
-Cythonize LatticePolytope.normal_form(algorithm='palp_native'), change to default, add as a Polyhedron method] https://github.com/sagemath/sage/pull/36031
+[LatticePolytope.normal_form](https://deploy-livedoc--sagemath.netlify.app/html/en/reference/discrete_geometry/sage/geometry/lattice_polytope.html#sage.geometry.lattice_polytope.LatticePolytopeClass.normal_form) now uses a cythonized re-implementation of the PALP normal form algorithm in Sage as the default algorithm. It replaces the use of the PALP package for this purpose, which had long been known to be unreliable for dimension greater than 3. The algorithm is now also available as a [method for Polyhedron objects](https://deploy-livedoc--sagemath.netlify.app/html/en/reference/discrete_geometry/sage/geometry/polyhedron/base_zz#sage.geometry.polyhedron.base_ZZ.Polyhedron_ZZ.normal_form). [#36031](https://github.com/sagemath/sage/pull/36031)
 
 ## Generic groups and rings
 
