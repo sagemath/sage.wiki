@@ -173,6 +173,8 @@ The basic modularized distributions [sagemath-objects](https://pypi.org/project/
 
 The Sage 10.3 release cycle began in Dec 2023. The first development release, 10.3.beta0, was released on Dec 5, 2023. The first release candidate, 10.3.rc0, was made available on Feb 25, 2024.
 
+**Please read our updated [Sage Installation Guide](https://deploy-livedoc--sagemath.netlify.app/html/en/installation/index.html).**
+
 ### Sources
 
 The source code is available in the [Sage GitHub repository](https://github.com/sagemath/sage/tree/develop).
