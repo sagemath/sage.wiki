@@ -96,9 +96,10 @@ type_standard=273                             (
 
 Another new command is `sage --package properties`. [#37018](https://github.com/sagemath/sage/pull/37018)
 
-### `sage -fixdistributions`
+### Modularization tooling: [`sage --fixdistributions`](https://deploy-livedoc--sagemath.netlify.app/html/en/developer/packaging_sage_library#source-directories-of-distribution-packages)
 
-https://github.com/sagemath/sage/pull/36135
+This is a new maintenance command for adding/updating `# sage_setup: distribution` directives 
+at the top of source files. [#36135](https://github.com/sagemath/sage/pull/36135)
 
 ### `sage_setup.autogen.flint`
 
