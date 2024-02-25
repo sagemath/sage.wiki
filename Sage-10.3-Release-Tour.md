@@ -39,6 +39,8 @@ matroid database https://github.com/sagemath/sage/pull/37231
 
 ## New developer tools
 
+Please read our [updated Sage Developer Guide](https://deploy-livedoc--sagemath.netlify.app/html/en/developer/index.html).
+
 ### Doctest failures are shown in the "Files changed" tab on PRs
 
 The "Build & Test" workflow on GitHub Actions, which runs automatically on every PR, now shows any doctest failures and warnings next to the doctest in the "Files changed" tab. This is similar to Codecov annotations. [#36938](https://github.com/sagemath/sage/pull/36938)
