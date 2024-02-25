@@ -13,6 +13,8 @@ https://github.com/sagemath/sage/pull/36842
 
 https://github.com/sagemath/sage/pull/37148
 
+matroid database https://github.com/sagemath/sage/pull/37231
+
 ## Geometry
 
 [`LatticePolytope.normal_form()`](https://deploy-livedoc--sagemath.netlify.app/html/en/reference/discrete_geometry/sage/geometry/lattice_polytope.html#sage.geometry.lattice_polytope.LatticePolytopeClass.normal_form) now uses a cythonized re-implementation of the PALP normal form algorithm in Sage as the default algorithm. It replaces the use of the PALP package for this purpose, which had long been known to be unreliable for dimension greater than 3. The algorithm is now also available as a [method for `Polyhedron` objects](https://deploy-livedoc--sagemath.netlify.app/html/en/reference/discrete_geometry/sage/geometry/polyhedron/base_zz#sage.geometry.polyhedron.base_ZZ.Polyhedron_ZZ.normal_form). [#36031](https://github.com/sagemath/sage/pull/36031)
@@ -60,9 +62,9 @@ Another new dev container configuration "tox-docker-in-docker" enables [portabil
 
 It is now possible to mark doctests with tags `# known bug: macos` and `# known bug: linux`. [#36989](https://github.com/sagemath/sage/pull/36989)
 
-### `sage --package metrics`
+### New `sage --package` subcommands `metrics`, `properties`, `dependencies`
 
-This is a new [tool to compute machine-readable aggregated metrics](https://deploy-livedoc--sagemath.netlify.app/html/en/developer/packaging#obtaining-package-metrics) for all packages in the Sage distribution or a given list of packages. Developers can use these metrics to monitor the complexity and quality of the Sage distribution. Thus this tool can assist discussions of the Sage distribution. [#36977](https://github.com/sagemath/sage/pull/36977)
+`sage --package metrics` is a new [tool to compute machine-readable aggregated metrics](https://deploy-livedoc--sagemath.netlify.app/html/en/developer/packaging#obtaining-package-metrics) for all packages in the Sage distribution or a given list of packages. Developers can use these metrics to monitor the complexity and quality of the Sage distribution. Thus this tool can assist discussions of the Sage distribution. [#36977](https://github.com/sagemath/sage/pull/36977)
 
 In PRs that make changes to packages, the command also runs automatically in "List changed packages" on GitHub Actions. For example, for PR [#37129](https://github.com/sagemath/sage/pull/37129), the workflow [shows](https://github.com/sagemath/sage/actions/runs/7762757272/job/21173740666?pr=37129#step:6:12) the following changes to the package metrics:
 ```
@@ -94,7 +96,9 @@ type_optional=152                             (
 type_standard=273                             (
 ```
 
-Another new command is `sage --package properties`. [#37018](https://github.com/sagemath/sage/pull/37018)
+The new commands `sage --package dependencies` and `sage --package properties` also have convenient interactive uses for developers. The main purpose of these new commands, however, is to replace all direct access to the files in the `build/pkgs/*/` directories in our build scripts. [#37018](https://github.com/sagemath/sage/pull/37018), [#37350](https://github.com/sagemath/sage/pull/37350)
+
+When `sage --package create` is used on an existing package to re-create it with a different source type, it now deletes files that do not make sense for the new source type. For example, when switching from a `pip` package to `wheel`, it removes the `requirements.txt` file. When switching from `normal` to `wheel`, it removes the `spkg-install.in` file. [#37352](https://github.com/sagemath/sage/pull/37352)
 
 ### Modularization tooling: [`sage --fixdistributions`](https://deploy-livedoc--sagemath.netlify.app/html/en/developer/packaging_sage_library#source-directories-of-distribution-packages)
 
@@ -145,6 +149,8 @@ Cython 3.0.7 [#36785](https://github.com/sagemath/sage/pull/36785), [#36928](htt
 polymake has been upgraded from 4.9 to 4.11, which improves Perl compatibility by adding support for version 5.38. [#36878](https://github.com/sagemath/sage/pull/36878)
 
 ECL has been upgraded to version 23.9.9. [#37044](https://github.com/sagemath/sage/pull/37044)
+
+Sphinx has been upgraded to 7. [#37129](https://github.com/sagemath/sage/pull/37129), [#37334](https://github.com/sagemath/sage/pull/37334)
 
 For a list of all packages and their versions, see
 * https://repology.org/projects/?inrepo=sagemath_develop
