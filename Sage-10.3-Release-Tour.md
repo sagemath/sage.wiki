@@ -58,6 +58,8 @@ The section on portability testing in the Sage Developer Guide now shows a [tabl
 
 Another new dev container configuration "tox-docker-in-docker" enables [portability work in GitHub Codespaces via Docker-in-Docker](https://deploy-livedoc--sagemath.netlify.app/html/en/developer/portability_testing#testing-sage-on-a-different-platform-using-docker), which may be valuable for those developers who cannot run Docker on their own computers.
 
+Updating the Linux platforms that we test is made easier by the new command `tox -e update_docker_platforms`. [#36954](https://github.com/sagemath/sage/pull/36954)
+
 ### OS-dependent doctest tags
 
 It is now possible to mark doctests with tags `# known bug: macos` and `# known bug: linux`. [#36989](https://github.com/sagemath/sage/pull/36989)
