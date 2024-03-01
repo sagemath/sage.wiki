@@ -214,6 +214,8 @@ On ubuntu-mantic, the Maxima package may fail to build when system ECL is in use
 
 FLINT 3.1 is too new. If your system has this new version already, use `./configure --without-system-flint`. [#37203](https://github.com/sagemath/sage/pull/37203)
 
+OpenJPEG 2.5.x is too new. [#37505](https://github.com/sagemath/sage/pull/37505)
+
 ### Help
 
 See [README.md](https://github.com/sagemath/sage/blob/develop/README.md) in the source distribution for installation instructions.
