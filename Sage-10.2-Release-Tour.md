@@ -1,6 +1,7 @@
-Sage 10.2 was released on Dec 3, 2023.
+Sage 10.2 was released on Dec 3, 2023. This is the current stable version.
+A release candidate for the next version is available; see the [draft release notes for Sage 10.3](https://github.com/sagemath/sage/wiki/Sage-10.3-Release-Tour).
 
-Here is an overview of some of the main changes in this version.
+Here is an overview of some of the main changes in version 10.2.
 
 ## Algebraic topology
 
