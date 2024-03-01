@@ -1,4 +1,4 @@
-The SageMath project is a major integrating force in the math software landscape. Follow the ticket numbers to see how you can help; for example, by surveying software, building or extending interfaces, or contributing to distribution packaging.
+The SageMath project is a major integrating force in the mathematical software landscape. Follow the ticket numbers to see how you can help; for example, by surveying software, building or extending interfaces, or contributing to distribution packaging.
 
 |                                    | **In the SageMath distribution**         | Not in the SageMath distribution |
 |------------------------------------|:------------------------------------------:|:----------------------------------:|
