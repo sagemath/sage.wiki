@@ -1,9 +1,9 @@
 These are the work-in-progress release notes for the upcoming 10.3 release (2024). 
 Current stable version: [Sage 10.2 Release Tour](https://github.com/sagemath/sage/wiki/Sage-10.2-Release-Tour) (December 2023).
 
-## JupyterLab, Notebook 7, IPython 8.18
+## User interface: JupyterLab, Notebook 7, IPython 8.18
 
-JupyterLab is now a standard package. Start it using `./sage -n jupyterlab`. The Jupyter notebook (`./sage -n jupyter`) has been upgraded to version 7.0.x, which is now also based on JupyterLab technology. [#36129](https://github.com/sagemath/sage/pull/36129)
+[JupyterLab](https://jupyterlab.readthedocs.io/en/latest/getting_started/overview.html) is now a standard package. Start it using `./sage -n jupyterlab`. The Jupyter notebook (`./sage -n jupyter`) has been upgraded to version 7.0.x, which is now also based on JupyterLab technology. [#36129](https://github.com/sagemath/sage/pull/36129)
 
 IPython has been upgraded from 8.6 to 8.18.x ([changelog](https://ipython.readthedocs.io/en/stable/whatsnew/version8.html#ipython-8-17-8-17-1)). Highlights include [improved auto-suggestions](https://ipython.readthedocs.io/en/stable/whatsnew/version8.html#ipython-8-9-0). 
 
