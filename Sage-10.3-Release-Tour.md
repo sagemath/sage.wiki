@@ -3,13 +3,13 @@ Current stable version: [Sage 10.2 Release Tour](https://github.com/sagemath/sag
 
 ## User interface: JupyterLab, Notebook 7, IPython 8.18
 
-[JupyterLab](https://jupyterlab.readthedocs.io/en/latest/getting_started/overview.html) is now a standard package. Start it using `./sage -n jupyterlab`. 
+[JupyterLab](https://jupyterlab.readthedocs.io/en/latest/getting_started/overview.html) is now a standard package. Start it using `./sage -n jupyterlab`. [#36129](https://github.com/sagemath/sage/pull/36129)
 
 <img width="100%" alt="Screenshot 2024-03-02 at 12 37 44 PM" src="https://github.com/sagemath/sage/assets/8345221/c0f12aec-f914-4689-a62a-cb39f64ac437">
 
-The Jupyter notebook (`./sage -n jupyter`) has been upgraded to version 7.0.x, which is now also based on JupyterLab technology. [#36129](https://github.com/sagemath/sage/pull/36129)
+The Jupyter Notebook (`./sage -n jupyter`) has been upgraded to version 7.0.6 ([changelog](https://jupyter-notebook.readthedocs.io/en/latest/changelog.html#v7-0)), which is now also based on JupyterLab technology. Among the [new features of Notebook 7](https://jupyter-notebook.readthedocs.io/en/latest/notebook_7_features.html): A [new debugger](https://jupyter-notebook.readthedocs.io/en/latest/notebook_7_features.html#debugger), [support for real-time collaboration](https://jupyter-notebook.readthedocs.io/en/latest/notebook_7_features.html#real-time-collaboration), and a [responsive layout for viewing on mobile devices](https://jupyter-notebook.readthedocs.io/en/latest/notebook_7_features.html#compact-view-on-mobile-devices). [#36129](https://github.com/sagemath/sage/pull/36129)
 
-IPython has been upgraded from 8.6 to 8.18.x ([changelog](https://ipython.readthedocs.io/en/stable/whatsnew/version8.html#ipython-8-17-8-17-1)). Highlights include [improved auto-suggestions](https://ipython.readthedocs.io/en/stable/whatsnew/version8.html#ipython-8-9-0). 
+IPython has been upgraded from 8.6 to 8.18.x ([changelog](https://ipython.readthedocs.io/en/stable/whatsnew/version8.html#ipython-8-17-8-17-1)). Highlights include [improved auto-suggestions](https://ipython.readthedocs.io/en/stable/whatsnew/version8.html#ipython-8-9-0). [#36129](https://github.com/sagemath/sage/pull/36129)
 
 ![Illustration of improved auto-suggestions, from https://ipython.readthedocs.io/en/stable/whatsnew/version8.html#ipython-8-9-0](https://ipython.readthedocs.io/en/stable/_images/autosuggest.gif)
 
