@@ -156,6 +156,8 @@ ECL has been upgraded to version 23.9.9. [#37044](https://github.com/sagemath/sa
 
 Sphinx has been upgraded to 7. [#37129](https://github.com/sagemath/sage/pull/37129), [#37334](https://github.com/sagemath/sage/pull/37334)
 
+Meson has been upgraded to 1.3.1. [#37319](https://github.com/sagemath/sage/pull/37319)
+
 For a list of all packages and their versions, see
 * https://repology.org/projects/?inrepo=sagemath_develop
 
