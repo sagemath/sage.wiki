@@ -36,6 +36,8 @@ The additions include:
 
 [`LatticePolytope.normal_form()`](https://deploy-livedoc--sagemath.netlify.app/html/en/reference/discrete_geometry/sage/geometry/lattice_polytope.html#sage.geometry.lattice_polytope.LatticePolytopeClass.normal_form) now uses a cythonized re-implementation of the PALP normal form algorithm in Sage as the default algorithm. It replaces the use of the PALP package for this purpose, which had long been known to be unreliable for dimension greater than 3. The algorithm is now also available as a [method for `Polyhedron` objects](https://deploy-livedoc--sagemath.netlify.app/html/en/reference/discrete_geometry/sage/geometry/polyhedron/base_zz#sage.geometry.polyhedron.base_ZZ.Polyhedron_ZZ.normal_form). [#36031](https://github.com/sagemath/sage/pull/36031)
 
+[polymake](https://polymake.org/doku.php/start), the open source software for research in polyhedral geometry, has been upgraded from 4.9 to 4.11 (change log [4.10](https://github.com/polymake/polymake/releases/tag/V4.10), [4.11](https://github.com/polymake/polymake/releases/tag/V4.11)), which improves Perl compatibility by adding support for version 5.38. [#36878](https://github.com/sagemath/sage/pull/36878)
+
 ## Generic groups and rings
 
 - There is now a generic `has_order()` function for group elements. [#36806](https://github.com/sagemath/sage/pull/36806)
@@ -166,8 +168,6 @@ Newer versions of Givaro, FFLAS-FFPACK, LinBox can now be taken from the system.
 QEPCAD B 1.74 [#36835](https://github.com/sagemath/sage/issues/36835)
 
 Cython 3.0.7 [#36785](https://github.com/sagemath/sage/pull/36785), [#36928](https://github.com/sagemath/sage/pull/36928)
-
-polymake has been upgraded from 4.9 to 4.11, which improves Perl compatibility by adding support for version 5.38. [#36878](https://github.com/sagemath/sage/pull/36878)
 
 ECL has been upgraded to version 23.9.9. [#37044](https://github.com/sagemath/sage/pull/37044)
 
