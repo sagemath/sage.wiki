@@ -18,7 +18,7 @@ IPython has been upgraded from 8.6 to 8.18.1 ([changelog](https://ipython.readth
 
 ![Illustration of improved auto-suggestions, from https://ipython.readthedocs.io/en/stable/whatsnew/version8.html#ipython-8-9-0](https://ipython.readthedocs.io/en/stable/_images/autosuggest.gif)
 
-Sage developers may be interested in the API for [dynamic documentation dispatch](https://ipython.readthedocs.io/en/stable/whatsnew/version8.html#dynamic-documentation-dispatch) and [support for PEP-678 Exception Notes](https://ipython.readthedocs.io/en/stable/whatsnew/version8.html#support-for-pep-678-exception-notes) [#36129](https://github.com/sagemath/sage/pull/36129) [#36823](https://github.com/sagemath/sage/pull/36823)
+Sage developers may be interested in the API for [dynamic documentation dispatch](https://ipython.readthedocs.io/en/stable/whatsnew/version8.html#dynamic-documentation-dispatch) and [support for PEP-678 Exception Notes](https://ipython.readthedocs.io/en/stable/whatsnew/version8.html#support-for-pep-678-exception-notes). [#36129](https://github.com/sagemath/sage/pull/36129) [#36823](https://github.com/sagemath/sage/pull/36823)
 
 ## Matroids
 
