@@ -197,6 +197,12 @@ Meson has been upgraded to 1.3.1. [#37319](https://github.com/sagemath/sage/pull
 For a list of all packages and their versions, see
 * https://repology.org/projects/?inrepo=sagemath_develop
 
+### Build system changes
+
+The `sage-spkg` command now offers several new switches that invoke build phases of SPKGs separately. It now also handles script packages. [#36738](https://github.com/sagemath/sage/pull/36738), [#36743](https://github.com/sagemath/sage/pull/36743), [#36747](https://github.com/sagemath/sage/pull/36747)
+
+The doctester, when run during the build, now uses [gnumake-tokenpool](https://pypi.org/project/gnumake-tokenpool/) to manage its use of multiple CPUs. [#36640](https://github.com/sagemath/sage/pull/36640), [#36948](https://github.com/sagemath/sage/pull/36948)
+
 ### Porting to the Pyodide (Web Assembly) platform
 
 An effort to port a subset of SageMath to [Pyodide](https://pyodide.org/en/latest/), the Python distribution for the browser and Node.js based on WebAssembly, has started early this year. [#34539](https://github.com/sagemath/sage/issues/34539)
