@@ -32,6 +32,14 @@ The additions include:
 - [Brettell's collection of "interesting matroids"](https://homepages.ecs.vuw.ac.nz/~bretteni/code.html), which fills some gaps in the matroids found in the appendix of Oxley's _Matroid Theory_, and 
 - [Matsumoto's Database of Matroids](https://www-imai.is.s.u-tokyo.ac.jp/~ymatsu/matroid/index.html), which has been made available as the PyPI package [matroid-database](https://pypi.org/project/matroid-database/).
 
+## Graph theory
+
+NetworkX has been upgraded from version 3.1 to 3.2.1 ([release notes 3.2](https://networkx.org/documentation/stable/release/release_3.2.html), [3.2.1](https://networkx.org/documentation/stable/release/release_3.2.1.html)). [#36750](https://github.com/sagemath/sage/pull/36750)
+
+igraph has been upgraded to 0.10.8 and the corresponding package python_igraph to 0.11.3. [#36750](https://github.com/sagemath/sage/pull/36750)
+
+nauty has been upgraded to version 2.8.8 ([changelog](https://pallini.di.uniroma1.it/changes24-28.txt)). [#36771](https://github.com/sagemath/sage/pull/36771), [#36774](https://github.com/sagemath/sage/pull/36774)
+
 ## Geometry
 
 [`LatticePolytope.normal_form()`](https://deploy-livedoc--sagemath.netlify.app/html/en/reference/discrete_geometry/sage/geometry/lattice_polytope.html#sage.geometry.lattice_polytope.LatticePolytopeClass.normal_form) now uses a cythonized re-implementation of the PALP normal form algorithm in Sage as the default algorithm. It replaces the use of the PALP package for this purpose, which had long been known to be unreliable for dimension greater than 3. The algorithm is now also available as a [method for `Polyhedron` objects](https://deploy-livedoc--sagemath.netlify.app/html/en/reference/discrete_geometry/sage/geometry/polyhedron/base_zz#sage.geometry.polyhedron.base_ZZ.Polyhedron_ZZ.normal_form). [#36031](https://github.com/sagemath/sage/pull/36031)
@@ -156,10 +164,6 @@ NumPy has been upgraded from 1.26.1 to 1.26.3 ([release notes 1.26.2](https://gi
 OpenBLAS has been upgraded from 0.3.25 to 0.3.26 ([release notes](https://github.com/OpenMathLib/OpenBLAS/releases/tag/v0.3.26)). [#37005](https://github.com/sagemath/sage/pull/37005)
 
 CVXpy 1.4.1, SCS 3.2.3, osqp_python 0.6.3, CVXOPT 1.3.2, CyLP 0.92.2, add clarabel solver https://github.com/sagemath/sage/pull/36439
-
-NetworkX has been upgraded from version 3.1 to 3.2.1 ([release notes 3.2](https://networkx.org/documentation/stable/release/release_3.2.html), [3.2.1](https://networkx.org/documentation/stable/release/release_3.2.1.html)). [#36750](https://github.com/sagemath/sage/pull/36750)
-
-igraph 0.10.8, python_igraph 0.11.3. [#36750](https://github.com/sagemath/sage/pull/36750)
 
 GAP can now be taken from the system. [#36792](https://github.com/sagemath/sage/pull/36792)
 
