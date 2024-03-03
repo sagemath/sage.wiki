@@ -84,7 +84,7 @@ This removes most restrictions regarding the use of unicode in documentation and
 
 This change enables renewed translation efforts for the Sage documentation.
 
-Sphinx has been upgraded to 7. [#37129](https://github.com/sagemath/sage/pull/37129), [#37334](https://github.com/sagemath/sage/pull/37334)
+Sphinx has been upgraded to 7. [#37129](https://github.com/sagemath/sage/pull/37129) [#37334](https://github.com/sagemath/sage/pull/37334)
 
 ### Dev container configurations for all tested Linux platforms
 
