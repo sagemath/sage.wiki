@@ -129,7 +129,13 @@ type_standard=273                             (
 
 The new commands `sage --package dependencies` and `sage --package properties` also have convenient interactive uses for developers. The main purpose of these new commands, however, is to replace all direct access to the files in the `build/pkgs/*/` directories in our build scripts. [#37018](https://github.com/sagemath/sage/pull/37018), [#37350](https://github.com/sagemath/sage/pull/37350)
 
+### Improvements to `sage --package` subcommands `create`, `update`, and `update-latest`
+
 When `sage --package create` is used on an existing package to re-create it with a different source type, it now deletes files that do not make sense for the new source type. For example, when switching from a `pip` package to `wheel`, it removes the `requirements.txt` file. When switching from `normal` to `wheel`, it removes the `spkg-install.in` file. [#37352](https://github.com/sagemath/sage/pull/37352)
+
+and countless other times, I am changing all `upstream_url`s to use `VERSION` instead of the hardcoded version number. This makes it less error-prone to use `sage -package update SPKG NEW_VERSION` and `sage -package update-latest`. These commands now also display the URL from which they are downloading the tarball, and they warn if the `upstream_url` field does not contain the `VERSION` variable.
+
+The filenames of tarballs and upstream URLs of packages can now refer to the components of the package version. For example, the package `nauty` now uses the upstream URL pattern `upstream_url=https://pallini.di.uniroma1.it/nauty${VERSION_MAJOR}_${VERSION_MINOR}_${VERSION_MICRO}.tar.gz`. This simplifies making package updates. [#36774](https://github.com/sagemath/sage/pull/36774)
 
 ### Modularization tooling: [`sage --fixdistributions`](https://deploy-livedoc--sagemath.netlify.app/html/en/developer/packaging_sage_library#source-directories-of-distribution-packages)
 
