@@ -38,7 +38,7 @@ NetworkX has been upgraded from version 3.1 to 3.2.1 ([release notes 3.2](https:
 
 igraph has been upgraded to 0.10.8 and the corresponding package python_igraph to 0.11.3. [#36750](https://github.com/sagemath/sage/pull/36750)
 
-nauty has been upgraded to version 2.8.8 ([changelog](https://pallini.di.uniroma1.it/changes24-28.txt)). [#36771](https://github.com/sagemath/sage/pull/36771), [#36774](https://github.com/sagemath/sage/pull/36774)
+nauty has been upgraded to version 2.8.8 ([changelog](https://pallini.di.uniroma1.it/changes24-28.txt)), which is now also the minimum required version if nauty is taken from the system. [#36771](https://github.com/sagemath/sage/pull/36771), [#36774](https://github.com/sagemath/sage/pull/36774), [#36924](https://github.com/sagemath/sage/pull/36924)
 
 ## Geometry
 
