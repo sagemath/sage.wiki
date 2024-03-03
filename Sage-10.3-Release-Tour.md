@@ -129,7 +129,7 @@ type_standard=273                             (
 
 The new commands `sage --package dependencies` and `sage --package properties` also have convenient interactive uses for developers. The main purpose of these new commands, however, is to replace all direct access to the files in the `build/pkgs/*/` directories in our build scripts. [#37018](https://github.com/sagemath/sage/pull/37018), [#37350](https://github.com/sagemath/sage/pull/37350)
 
-### Improvements to `sage --package` subcommands `create`, `update`, and `update-latest`
+### Improvements to `sage --package` subcommands `create` and `update`
 
 When `sage --package create` is used on an existing package to re-create it with a different source type, it now deletes files that do not make sense for the new source type. For example, when switching from a `pip` package to `wheel`, it removes the `requirements.txt` file. When switching from `normal` to `wheel`, it removes the `spkg-install.in` file. [#37352](https://github.com/sagemath/sage/pull/37352)
 
