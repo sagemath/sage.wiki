@@ -78,11 +78,13 @@ Doctest failures in unmodified files appear at the end, in the section "Unchange
 
 ### Full unicode support in the documentation
 
-Sage now builds its [PDF documentation](https://deploy-livedoc--sagemath.netlify.app/html/en/reference/index-pdf) using the modern TeX engine [LuaTeX](https://www.luatex.org/). [#36861](https://github.com/sagemath/sage/pull/36861)
+Sage now builds its [PDF documentation](https://deploy-livedoc--sagemath.netlify.app/html/en/reference/index-pdf) using the modern TeX engine [LuaTeX](https://www.luatex.org/). See the [updated Sage Installation Guide section](https://deploy-livedoc--sagemath.netlify.app/html/en/installation/source#linux-system-package-installation) on the required system packages. [#36861](https://github.com/sagemath/sage/pull/36861)
 
 This removes most restrictions regarding the use of unicode in documentation and doctests. 
 
 This change enables renewed translation efforts for the Sage documentation.
+
+Sphinx has been upgraded to 7. [#37129](https://github.com/sagemath/sage/pull/37129), [#37334](https://github.com/sagemath/sage/pull/37334)
 
 ### Dev container configurations for all tested Linux platforms
 
@@ -189,8 +191,6 @@ Newer versions of Givaro, FFLAS-FFPACK, LinBox can now be taken from the system.
 QEPCAD B 1.74 [#36835](https://github.com/sagemath/sage/issues/36835)
 
 ECL has been upgraded to version 23.9.9. [#37044](https://github.com/sagemath/sage/pull/37044)
-
-Sphinx has been upgraded to 7. [#37129](https://github.com/sagemath/sage/pull/37129), [#37334](https://github.com/sagemath/sage/pull/37334)
 
 Meson has been upgraded to 1.3.1. [#37319](https://github.com/sagemath/sage/pull/37319)
 
