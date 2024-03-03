@@ -22,11 +22,15 @@ Sage developers may be interested in the API for [dynamic documentation dispatch
 
 ## Matroids
 
-https://github.com/sagemath/sage/pull/36842
+Several new methods are available for matroids: `automorphism_group()`, `girth()`, `is_paving()`, `is_sparse_paving()`. [#36962](https://github.com/sagemath/sage/pull/36962), [#37145](https://github.com/sagemath/sage/pull/37145)
 
-https://github.com/sagemath/sage/pull/37148
+Matroids constructed using `Matroid(circuits=[...])` are now backed by a new class `CircuitsMatroid`, which avoids the potentially costly conversion to a `BasisMatroid`.  The circuits description can be very succinct and can facilitate efficient implementations of some algorithms. [#37148](https://github.com/sagemath/sage/pull/37148), [#37338](https://github.com/sagemath/sage/pull/37338)
 
-matroid database https://github.com/sagemath/sage/pull/37231
+The catalog of available matroids has been reorganized and expanded. [#36842](https://github.com/sagemath/sage/pull/36842), [#37140](https://github.com/sagemath/sage/pull/37140), [#37231](https://github.com/sagemath/sage/pull/37231) 
+
+The additions include:
+- [Brettell's collection of "interesting matroids"](https://homepages.ecs.vuw.ac.nz/~bretteni/code.html), which fills some gaps in the matroids found in the appendix of Oxley's _Matroid Theory_, and 
+- [Matsumoto's Database of Matroids](https://www-imai.is.s.u-tokyo.ac.jp/~ymatsu/matroid/index.html), which has been made available as the PyPI package [matroid-database](https://pypi.org/project/matroid-database/).
 
 ## Geometry
 
