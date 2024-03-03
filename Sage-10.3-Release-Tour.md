@@ -76,6 +76,13 @@ Doctest failures in unmodified files appear at the end, in the section "Unchange
 
 <img width="712" alt="Screenshot 2024-02-02 at 10 21 48 PM" src="https://github.com/sagemath/sage/assets/8345221/f4c69d8f-1d7e-4469-8982-97ce544a723d">
 
+### Full unicode support in the documentation
+
+Sage now builds its [PDF documentation](https://deploy-livedoc--sagemath.netlify.app/html/en/reference/index-pdf) using the modern TeX engine [LuaTeX](https://www.luatex.org/). [#36861](https://github.com/sagemath/sage/pull/36861)
+
+This removes most restrictions regarding the use of unicode in documentation and doctests. 
+
+This change enables renewed translation efforts for the Sage documentation.
 
 ### Dev container configurations for all tested Linux platforms
 
