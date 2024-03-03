@@ -159,6 +159,12 @@ Python 3.12 has been available since October 2023; its [release highlights](http
 
 [FLINT](https://flintlib.org/), the Fast Library for Number Theory, has been upgraded from 2.9.0 to the new major version 3 ([release notes 3.0.0](https://flintlib.org/doc/history.html#flint-3-0-0), [3.0.1](https://flintlib.org/doc/history.html#flint-3-0-1)). The new version has absorbed the functionality of the libraries Arb (the basis for `RealBallField` and `ComplexBallField` in Sage) and Antic (functionality for algebraic number fields and binary quadratic forms, so far not directly used by the Sage library), as well as Calcium (for [exact real and complex arithmetic](https://flintlib.org/doc/introduction_calcium.html), including transcendental extensions, so far not used by the Sage library). [#35848](https://github.com/sagemath/sage/pull/35848), [#36901](https://github.com/sagemath/sage/pull/36901), [#36930](https://github.com/sagemath/sage/pull/36930), [#36449](https://github.com/sagemath/sage/pull/36449), [#37193](https://github.com/sagemath/sage/pull/37193)
 
+### Cython 3 transition
+
+Sage 10.2 made the switch to Cython 3, but several optional packages had not been ready at the time of the release. Two of them have now been updated: CyLP [#36439](https://github.com/sagemath/sage/pull/36439), Symengine [#36677](https://github.com/sagemath/sage/pull/36677), [#36847](https://github.com/sagemath/sage/pull/36847)
+
+Cython has been upgraded to 3.0.7. [#36785](https://github.com/sagemath/sage/pull/36785), [#36928](https://github.com/sagemath/sage/pull/36928)
+
 ### Other package upgrades
 
 gmp 6.3.0, mpc 1.3.1, mpfr 4.2.1, mpfrcx 0.6.3, gmpy2 2.2.0a1 [#36351](https://github.com/sagemath/sage/pull/36351)
@@ -174,8 +180,6 @@ GAP can now be taken from the system. [#36792](https://github.com/sagemath/sage/
 Newer versions of Givaro, FFLAS-FFPACK, LinBox can now be taken from the system. [#36997](https://github.com/sagemath/sage/pull/36997)
 
 QEPCAD B 1.74 [#36835](https://github.com/sagemath/sage/issues/36835)
-
-Cython 3.0.7 [#36785](https://github.com/sagemath/sage/pull/36785), [#36928](https://github.com/sagemath/sage/pull/36928)
 
 ECL has been upgraded to version 23.9.9. [#37044](https://github.com/sagemath/sage/pull/37044)
 
