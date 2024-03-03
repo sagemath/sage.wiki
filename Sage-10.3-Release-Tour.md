@@ -18,15 +18,15 @@ IPython has been upgraded from 8.6 to 8.18.1 ([changelog](https://ipython.readth
 
 ![Illustration of improved auto-suggestions, from https://ipython.readthedocs.io/en/stable/whatsnew/version8.html#ipython-8-9-0](https://ipython.readthedocs.io/en/stable/_images/autosuggest.gif)
 
-Sage developers may be interested in the API for [dynamic documentation dispatch](https://ipython.readthedocs.io/en/stable/whatsnew/version8.html#dynamic-documentation-dispatch) and [support for PEP-678 Exception Notes](https://ipython.readthedocs.io/en/stable/whatsnew/version8.html#support-for-pep-678-exception-notes) [#36129](https://github.com/sagemath/sage/pull/36129), [#36823](https://github.com/sagemath/sage/pull/36823)
+Sage developers may be interested in the API for [dynamic documentation dispatch](https://ipython.readthedocs.io/en/stable/whatsnew/version8.html#dynamic-documentation-dispatch) and [support for PEP-678 Exception Notes](https://ipython.readthedocs.io/en/stable/whatsnew/version8.html#support-for-pep-678-exception-notes) [#36129](https://github.com/sagemath/sage/pull/36129) [#36823](https://github.com/sagemath/sage/pull/36823)
 
 ## Matroids
 
-Several new methods are available for matroids: `automorphism_group()`, `girth()`, `is_paving()`, `is_sparse_paving()`. [#36962](https://github.com/sagemath/sage/pull/36962), [#37145](https://github.com/sagemath/sage/pull/37145)
+Several new methods are available for matroids: `automorphism_group()`, `girth()`, `is_paving()`, `is_sparse_paving()`. [#36962](https://github.com/sagemath/sage/pull/36962) [#37145](https://github.com/sagemath/sage/pull/37145)
 
-Matroids constructed using `Matroid(circuits=[...])` are now backed by a new class `CircuitsMatroid`, which avoids the potentially costly conversion to a `BasisMatroid`.  The circuits description can be very succinct and can facilitate efficient implementations of some algorithms. [#37148](https://github.com/sagemath/sage/pull/37148), [#37338](https://github.com/sagemath/sage/pull/37338)
+Matroids constructed using `Matroid(circuits=[...])` are now backed by a new class `CircuitsMatroid`, which avoids the potentially costly conversion to a `BasisMatroid`.  The circuits description can be very succinct and can facilitate efficient implementations of some algorithms. [#37148](https://github.com/sagemath/sage/pull/37148) [#37338](https://github.com/sagemath/sage/pull/37338)
 
-The catalog of available matroids has been reorganized and expanded. [#36842](https://github.com/sagemath/sage/pull/36842), [#37140](https://github.com/sagemath/sage/pull/37140), [#37231](https://github.com/sagemath/sage/pull/37231) 
+The catalog of available matroids has been reorganized and expanded. [#36842](https://github.com/sagemath/sage/pull/36842) [#37140](https://github.com/sagemath/sage/pull/37140) [#37231](https://github.com/sagemath/sage/pull/37231) 
 
 The additions include:
 - [Brettell's collection of "interesting matroids"](https://homepages.ecs.vuw.ac.nz/~bretteni/code.html), which fills some gaps in the matroids found in the appendix of Oxley's _Matroid Theory_, and 
@@ -38,7 +38,7 @@ NetworkX has been upgraded from version 3.1 to 3.2.1 ([release notes 3.2](https:
 
 igraph has been upgraded to 0.10.8 and the corresponding package python_igraph to 0.11.3. [#36750](https://github.com/sagemath/sage/pull/36750)
 
-nauty has been upgraded to version 2.8.8 ([changelog](https://pallini.di.uniroma1.it/changes24-28.txt)), which is now also the minimum required version if nauty is taken from the system. [#36771](https://github.com/sagemath/sage/pull/36771), [#36774](https://github.com/sagemath/sage/pull/36774), [#36924](https://github.com/sagemath/sage/pull/36924)
+nauty has been upgraded to version 2.8.8 ([changelog](https://pallini.di.uniroma1.it/changes24-28.txt)), which is now also the minimum required version if nauty is taken from the system. [#36771](https://github.com/sagemath/sage/pull/36771) [#36774](https://github.com/sagemath/sage/pull/36774) [#36924](https://github.com/sagemath/sage/pull/36924)
 
 ## Geometry
 
@@ -136,7 +136,7 @@ type_optional=152                             (
 type_standard=273                             (
 ```
 
-The new commands `sage --package dependencies` and `sage --package properties` also have convenient interactive uses for developers. The main purpose of these new commands, however, is to replace all direct access to the files in the `build/pkgs/*/` directories in our build scripts. [#37018](https://github.com/sagemath/sage/pull/37018), [#37350](https://github.com/sagemath/sage/pull/37350)
+The new commands `sage --package dependencies` and `sage --package properties` also have convenient interactive uses for developers. The main purpose of these new commands, however, is to replace all direct access to the files in the `build/pkgs/*/` directories in our build scripts. [#37018](https://github.com/sagemath/sage/pull/37018) [#37350](https://github.com/sagemath/sage/pull/37350)
 
 ### Improvements to `sage --package` subcommands `create` and `update`
 
@@ -162,23 +162,23 @@ Since the 10.2 release cycle, the Sage CI on GitHub Actions applies open pull re
 
 ### Python 3.12
 
-Python 3.12 has been available since October 2023; its [release highlights](https://docs.python.org/3/whatsnew/3.12.html#summary-release-highlights) include [more helpful error messages](https://docs.python.org/3/whatsnew/3.12.html#improved-error-messages). Sage 10.3 adds support for using a system installation of Python 3.12. The oldest version of Python that Sage supports is still 3.9, which sets the [language/library standard](https://deploy-livedoc--sagemath.netlify.app/html/en/developer/coding_in_python#python-language-standard) for any code in the Sage library. When no suitable system installation of Python is found, Sage builds its own copy of Python; the version it uses for this is Python 3.11.1.  [#36983](https://github.com/sagemath/sage/pull/36983), [#37270](https://github.com/sagemath/sage/pull/37270)
+Python 3.12 has been available since October 2023; its [release highlights](https://docs.python.org/3/whatsnew/3.12.html#summary-release-highlights) include [more helpful error messages](https://docs.python.org/3/whatsnew/3.12.html#improved-error-messages). Sage 10.3 adds support for using a system installation of Python 3.12. The oldest version of Python that Sage supports is still 3.9, which sets the [language/library standard](https://deploy-livedoc--sagemath.netlify.app/html/en/developer/coding_in_python#python-language-standard) for any code in the Sage library. When no suitable system installation of Python is found, Sage builds its own copy of Python; the version it uses for this is Python 3.11.1. [#36983](https://github.com/sagemath/sage/pull/36983) [#37270](https://github.com/sagemath/sage/pull/37270)
 
 ### FLINT 3
 
-[FLINT](https://flintlib.org/), the Fast Library for Number Theory, has been upgraded from 2.9.0 to the new major version 3 ([release notes 3.0.0](https://flintlib.org/doc/history.html#flint-3-0-0), [3.0.1](https://flintlib.org/doc/history.html#flint-3-0-1)). The new version has absorbed the functionality of the libraries Arb (the basis for `RealBallField` and `ComplexBallField` in Sage) and Antic (functionality for algebraic number fields and binary quadratic forms, so far not directly used by the Sage library), as well as Calcium (for [exact real and complex arithmetic](https://flintlib.org/doc/introduction_calcium.html), including transcendental extensions, so far not used by the Sage library). [#35848](https://github.com/sagemath/sage/pull/35848), [#36901](https://github.com/sagemath/sage/pull/36901), [#36930](https://github.com/sagemath/sage/pull/36930), [#36449](https://github.com/sagemath/sage/pull/36449), [#37193](https://github.com/sagemath/sage/pull/37193)
+[FLINT](https://flintlib.org/), the Fast Library for Number Theory, has been upgraded from 2.9.0 to the new major version 3 ([release notes 3.0.0](https://flintlib.org/doc/history.html#flint-3-0-0), [3.0.1](https://flintlib.org/doc/history.html#flint-3-0-1)). The new version has absorbed the functionality of the libraries Arb (the basis for `RealBallField` and `ComplexBallField` in Sage) and Antic (functionality for algebraic number fields and binary quadratic forms, so far not directly used by the Sage library), as well as Calcium (for [exact real and complex arithmetic](https://flintlib.org/doc/introduction_calcium.html), including transcendental extensions, so far not used by the Sage library). [#35848](https://github.com/sagemath/sage/pull/35848) [#36901](https://github.com/sagemath/sage/pull/36901) [#36930](https://github.com/sagemath/sage/pull/36930) [#36449](https://github.com/sagemath/sage/pull/36449) [#37193](https://github.com/sagemath/sage/pull/37193)
 
 ### Cython 3 transition
 
-Sage 10.2 made the switch to Cython 3, but several optional packages had not been ready at the time of the release. Two of them have now been updated: CyLP [#36439](https://github.com/sagemath/sage/pull/36439), Symengine [#36677](https://github.com/sagemath/sage/pull/36677), [#36847](https://github.com/sagemath/sage/pull/36847)
+Sage 10.2 made the switch to Cython 3, but several optional packages had not been ready at the time of the release. Two of them have now been updated: CyLP [#36439](https://github.com/sagemath/sage/pull/36439), Symengine [#36677](https://github.com/sagemath/sage/pull/36677) [#36847](https://github.com/sagemath/sage/pull/36847)
 
-Cython has been upgraded to 3.0.7. [#36785](https://github.com/sagemath/sage/pull/36785), [#36928](https://github.com/sagemath/sage/pull/36928)
+Cython has been upgraded to 3.0.7. [#36785](https://github.com/sagemath/sage/pull/36785) [#36928](https://github.com/sagemath/sage/pull/36928)
 
 ### Other package upgrades
 
 gmp 6.3.0, mpc 1.3.1, mpfr 4.2.1, mpfrcx 0.6.3, gmpy2 2.2.0a1 [#36351](https://github.com/sagemath/sage/pull/36351)
 
-NumPy has been upgraded from 1.26.1 to 1.26.3 ([release notes 1.26.2](https://github.com/numpy/numpy/releases/tag/v1.26.2), [1.26.3](https://github.com/numpy/numpy/releases/tag/v1.26.3)) and SciPy from 1.11.3 to 1.11.4 ([release notes](https://docs.scipy.org/doc/scipy/release/1.11.4-notes.html)). [#36752](https://github.com/sagemath/sage/pull/36752), [#37000](https://github.com/sagemath/sage/pull/37000)
+NumPy has been upgraded from 1.26.1 to 1.26.3 ([release notes 1.26.2](https://github.com/numpy/numpy/releases/tag/v1.26.2), [1.26.3](https://github.com/numpy/numpy/releases/tag/v1.26.3)) and SciPy from 1.11.3 to 1.11.4 ([release notes](https://docs.scipy.org/doc/scipy/release/1.11.4-notes.html)). [#36752](https://github.com/sagemath/sage/pull/36752) [#37000](https://github.com/sagemath/sage/pull/37000)
 
 OpenBLAS has been upgraded from 0.3.25 to 0.3.26 ([release notes](https://github.com/OpenMathLib/OpenBLAS/releases/tag/v0.3.26)). [#37005](https://github.com/sagemath/sage/pull/37005)
 
@@ -199,9 +199,9 @@ For a list of all packages and their versions, see
 
 ### Build system changes
 
-The `sage-spkg` command now offers several new switches that invoke build phases of SPKGs separately. It now also handles script packages. [#36738](https://github.com/sagemath/sage/pull/36738), [#36743](https://github.com/sagemath/sage/pull/36743), [#36747](https://github.com/sagemath/sage/pull/36747)
+The `sage-spkg` command now offers several new switches that invoke build phases of SPKGs separately. It now also handles script packages. [#36738](https://github.com/sagemath/sage/pull/36738) [#36743](https://github.com/sagemath/sage/pull/36743) [#36747](https://github.com/sagemath/sage/pull/36747)
 
-The doctester, when run during the build, now uses [gnumake-tokenpool](https://pypi.org/project/gnumake-tokenpool/) to manage its use of multiple CPUs. [#36640](https://github.com/sagemath/sage/pull/36640), [#36948](https://github.com/sagemath/sage/pull/36948)
+The doctester, when run during the build, now uses [gnumake-tokenpool](https://pypi.org/project/gnumake-tokenpool/) to manage its use of multiple CPUs. [#36640](https://github.com/sagemath/sage/pull/36640) [#36948](https://github.com/sagemath/sage/pull/36948)
 
 ### Porting to the Pyodide (Web Assembly) platform
 
