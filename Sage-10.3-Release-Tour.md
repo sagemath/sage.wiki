@@ -258,9 +258,11 @@ You can also [build Sage on top of conda-forge](https://doc.sagemath.org/html/en
 
 On ubuntu-mantic, the Maxima package may fail to build when system ECL is in use. Workaround: Use `./configure --without-system-ecl` [#36672](https://github.com/sagemath/sage/issues/36672)
 
-FLINT 3.1 is too new. If your system has this new version already, use `./configure --without-system-flint`. [#37203](https://github.com/sagemath/sage/pull/37203)
+FLINT 3.1 is too new. Workaround: If your system has this new version already, use `./configure --without-system-flint`. [#37203](https://github.com/sagemath/sage/pull/37203)
 
-OpenJPEG 2.5.x is too new. [#37505](https://github.com/sagemath/sage/pull/37505)
+OpenJPEG 2.5.x is too new. Workaround: [#37505](https://github.com/sagemath/sage/pull/37505)
+
+No latex display in the Jupyter notebook when offline. Workaround: Use `./sage -pip uninstall jupyterlab-mathjax2`. [#36914](https://github.com/sagemath/sage/issues/36914)
 
 ### Help
 
