@@ -109,6 +109,7 @@ Target: 2025?
 ### TODO: Describe the Maintainers role: Duties, privileges, appointment procedure
 
 - Duty (daily): Approve [workflow runs for PRs by new contributors that are waiting for approval](https://github.com/sagemath/sage/actions?query=is%3Aaction_required++)
+  - to batch-delete workflow runs that never got approved and do not need to be run any more: `gh run list --status action_required --branch pol-quotient-deg --limit 200 --json databaseId --jq '.[].databaseId' | xargs -n 1 gh run delete`
 - Duty (weekly): Assign [closed issues, merged PRs without release milestone](https://github.com/sagemath/sage/issues?q=is%3Aissue+is%3Aclosed+no%3Amilestone+) to the current milestone
 - Duty (weekly): Monitor the workflows [CI Linux](https://github.com/sagemath/sage/actions/workflows/ci-linux.yml) (default), [push to Docker Hub](https://github.com/sagemath/sage/actions/workflows/push_to_docker_hub.yml), [publish to GH Releases and PyPI](https://github.com/sagemath/sage/actions/workflows/dist.yml); hot-fix and restart if necessary
 - Duty (weekly): Monitor the long-running CI workflows of development releases (check for broken portability)
