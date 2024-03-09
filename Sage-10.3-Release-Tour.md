@@ -260,7 +260,7 @@ On ubuntu-mantic, the Maxima package may fail to build when system ECL is in use
 
 FLINT 3.1 is too new. Workaround: If your system has this new version already, use `./configure --without-system-flint`. [#37203](https://github.com/sagemath/sage/pull/37203)
 
-OpenJPEG 2.5.x is too new. Workaround: [#37505](https://github.com/sagemath/sage/pull/37505)
+OpenJPEG 2.5.1 is broken and leads to a build failure in Pillow. Upgrade OpenJPEG to 2.5.2 or use [#37505](https://github.com/sagemath/sage/pull/37505) as a workaround.
 
 No latex display in the Jupyter notebook when offline. Workaround: Use `./sage -pip uninstall jupyterlab-mathjax2`. [#36914](https://github.com/sagemath/sage/issues/36914)
 
