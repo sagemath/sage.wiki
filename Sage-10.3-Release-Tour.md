@@ -219,7 +219,7 @@ The basic modularized distributions [sagemath-objects](https://pypi.org/project/
 
 ## Availability of Sage 10.3 and installation help
 
-The Sage 10.3 release cycle began in Dec 2023. The first development release, 10.3.beta0, was released on Dec 5, 2023. The first release candidate, 10.3.rc0, was made available on Feb 25, 2024. The current release candidate is 10.3.rc1, from Feb 29, 2024.
+The Sage 10.3 release cycle began in Dec 2023. The first development release, 10.3.beta0, was released on Dec 5, 2023. The first release candidate, 10.3.rc0, was made available on Feb 25, 2024. The current release candidate is 10.3.rc3, from Mar 10, 2024.
 
 **Please read our updated [Sage Installation Guide](https://deploy-livedoc--sagemath.netlify.app/html/en/installation/index.html).**
 
@@ -257,8 +257,6 @@ You can also [build Sage on top of conda-forge](https://doc.sagemath.org/html/en
 ### Known problems and workarounds
 
 On ubuntu-mantic, the Maxima package may fail to build when system ECL is in use. Workaround: Use `./configure --without-system-ecl` [#36672](https://github.com/sagemath/sage/issues/36672)
-
-FLINT 3.1 is too new. Workaround: If your system has this new version already, use `./configure --without-system-flint`. [#37203](https://github.com/sagemath/sage/pull/37203)
 
 OpenJPEG 2.5.1 is broken and leads to a build failure in Pillow. Upgrade OpenJPEG to 2.5.2 or use [#37505](https://github.com/sagemath/sage/pull/37505) as a workaround.
 
