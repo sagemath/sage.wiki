@@ -99,9 +99,7 @@ https://github.com/sagemath/sage/blob/develop/CODE_OF_CONDUCT.md was adopted in 
 ## Q21: Questions or Comments:
 Draft application, not submitted yet
 
-# Additional requirements for Sponsored Project status
-
-Target: 2025?
+# Additional requirements for Sponsored Project status (not part of the application; possible target: 2025)
 
 ## Project governance
 
