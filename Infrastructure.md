@@ -49,16 +49,6 @@ Please mark which services still need to find a new home, with the system requir
 * contact: schilly for the website
 * url: https://doc.sagemath.org https://planet.sagemath.org https://www.sagemath.org
 
-## files.sagemath.org, fileserver.sagemath.org, old.files.sagemath.org
-* purpose: main files, spkgs, and backup of "other" files
-* what's at files.sagemath.org is *exactly* rsync.sagemath.org::sage
-* old.files.sagemath.org has the old stable releases
-* are the old development tarballs are still archived somewhere?
-* hosted at: UW. Other places are the mirrors of it.
-* contact: schilly, vbraun
-* admin: ohanar?
-* url: http://files.sagemath.org http://fileserver.sagemath.org http://old.files.sagemath.org
-
 ## [GitHub](GitHub) organization for [SageMath](SageMath)
 * url: https://github.com/sagemath
 * admin: schilly, vbraun
@@ -139,3 +129,12 @@ Please mark which services still need to find a new home, with the system requir
 
 ## git.sagemath.org, trac.sagemath.org, patchbot.sagemath.org
 * purpose: development tools
+
+## files.sagemath.org, fileserver.sagemath.org, old.files.sagemath.org
+* purpose: main files, spkgs, and backup of "other" files
+* what's at files.sagemath.org is *exactly* rsync.sagemath.org::sage
+* old.files.sagemath.org has the old stable releases
+* are the old development tarballs are still archived somewhere?
+* hosted at: UW. Other places are the mirrors of it.
+* contact: schilly, vbraun
+* admin: ohanar?
