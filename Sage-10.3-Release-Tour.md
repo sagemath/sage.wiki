@@ -68,6 +68,10 @@ nauty has been upgraded to version 2.8.8 ([changelog](https://pallini.di.uniroma
 
 Please read our [updated Sage Developer Guide](https://deploy-livedoc--sagemath.netlify.app/html/en/developer/index.html).
 
+### Sphinx role `:issue:` replaces `:trac:`
+
+In docstrings, reference to a GitHub Issue (or a PR) is made with `:issue:`. Thus write ``` :issue:`12345` ```, for example. Old `:trac:` were all replaced with `:issue:`. In code comments, write like `Issue #12345` (note the capital `I`). [#37390](https://github.com/sagemath/sage/pull/37390)
+
 ### Doctest failures are shown in the "Files changed" tab on PRs
 
 The "Build & Test" workflow on GitHub Actions, which runs automatically on every PR, now shows any doctest failures and warnings next to the doctest in the "Files changed" tab. This is similar to Codecov annotations. [#36938](https://github.com/sagemath/sage/pull/36938)
