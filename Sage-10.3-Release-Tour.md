@@ -14,7 +14,7 @@ Among the [new features of Notebook 7](https://jupyter-notebook.readthedocs.io/e
 - [support for real-time collaboration](https://jupyter-notebook.readthedocs.io/en/latest/notebook_7_features.html#real-time-collaboration), and 
 - a [responsive layout for viewing on mobile devices](https://jupyter-notebook.readthedocs.io/en/latest/notebook_7_features.html#compact-view-on-mobile-devices). 
 
-IPython has been upgraded from 8.6 to 8.18.1 ([changelog](https://ipython.readthedocs.io/en/stable/whatsnew/version8.html#ipython-8-17-8-17-1)). Highlights include [improved auto-suggestions](https://ipython.readthedocs.io/en/stable/whatsnew/version8.html#ipython-8-9-0). [#36129](https://github.com/sagemath/sage/pull/36129)
+IPython has been upgraded from 8.6 to 8.18.1 ([changelog](https://ipython.readthedocs.io/en/stable/whatsnew/version8.html#ipython-8-18-8-18-1)). Highlights include [improved auto-suggestions](https://ipython.readthedocs.io/en/stable/whatsnew/version8.html#ipython-8-9-0). [#36129](https://github.com/sagemath/sage/pull/36129)
 
 ![Illustration of improved auto-suggestions, from https://ipython.readthedocs.io/en/stable/whatsnew/version8.html#ipython-8-9-0](https://ipython.readthedocs.io/en/stable/_images/autosuggest.gif)
 
@@ -211,7 +211,7 @@ Several of SageMath's distribution packages have been updated to define project 
 
 ### Porting to the Pyodide (Web Assembly) platform
 
-An effort to port a subset of SageMath to [Pyodide](https://pyodide.org/en/latest/), the Python distribution for the browser and Node.js based on WebAssembly, has started early this year. [#34539](https://github.com/sagemath/sage/issues/34539)
+An effort to port a subset of SageMath to [Pyodide](https://pyodide.org/en/latest/), the Python distribution for the browser and Node.js based on WebAssembly, has started early in 2024. [#34539](https://github.com/sagemath/sage/issues/34539)
 
 Several upstream projects that Sage uses already have ongoing Pyodide or WASM/Emscripten efforts: The [SymPy Live Shell](https://live.sympy.org/index.html) and the [interactive shell on the NumPy.org front page](https://numpy.org/) use [JupyterLite](https://jupyterlite.readthedocs.io/en/latest/), running Pyodide in a Web Worker in the browser. Also [PARI/GP runs in the browser](https://pari.math.u-bordeaux.fr/gpexpwasm.html) using a WASM/Emscripten port. [Giac also has an Emscripten port](https://github.com/geogebra/giac?tab=readme-ov-file).
 
