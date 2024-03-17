@@ -50,6 +50,7 @@ nauty has been upgraded to version 2.8.8 ([changelog](https://pallini.di.uniroma
 
 - There is now a generic `has_order()` function for group elements. [#36806](https://github.com/sagemath/sage/pull/36806)
 - The `ProductTree` class now has a `.interpolation()` method, which computes an inverse to `.remainders()`. [#36456](https://github.com/sagemath/sage/pull/36456)
+- Lazy series now support infinite sums and products [#35362](https://github.com/sagemath/sage/pull/35362), integration [#36233](https://github.com/sagemath/sage/pull/36233) and have been enhanced in various other ways.
 
 ## Number Theory
 
@@ -63,6 +64,10 @@ nauty has been upgraded to version 2.8.8 ([changelog](https://pallini.di.uniroma
 - Classical modular polynomials can now be obtained by simply calling `classical_modular_polynomial(l)`. [#36190](https://github.com/sagemath/sage/pull/36190)
 - The `.division_field()` method for elliptic curves now supports composite orders. [#35936](https://github.com/sagemath/sage/pull/35936)
 - Bröker's algorithm to construct supersingular elliptic curves is now available. [#36665](https://github.com/sagemath/sage/pull/36665)
+
+## Combinatorics
+
+- computing the number of integer vectors modulo the action of a permutation group now uses the Pólya cycle index theorem and is therefore much faster [#36814](https://github.com/sagemath/sage/pull/36814)
 
 ## New developer tools
 
