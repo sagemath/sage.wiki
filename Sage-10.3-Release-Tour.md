@@ -65,6 +65,7 @@ nauty has been upgraded to version 2.8.8 ([changelog](https://pallini.di.uniroma
 - Classical modular polynomials can now be obtained by simply calling `classical_modular_polynomial(l)`. [#36190](https://github.com/sagemath/sage/pull/36190)
 - The `.division_field()` method for elliptic curves now supports composite orders. [#35936](https://github.com/sagemath/sage/pull/35936)
 - Bröker's algorithm to construct supersingular elliptic curves is now available. [#36665](https://github.com/sagemath/sage/pull/36665)
+- There are now methods to compute an isogeny kernel polynomial from an irreducible divisor or an irrational point. [#37125](https://github.com/sagemath/sage/pull/37125)
 
 ## Combinatorics
 
