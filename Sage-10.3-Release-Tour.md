@@ -1,5 +1,6 @@
-These are the work-in-progress release notes for the upcoming 10.3 release (2024). 
-Current stable version: [Sage 10.2 Release Tour](https://github.com/sagemath/sage/wiki/Sage-10.2-Release-Tour) (December 2023).
+Sage 10.3 was released on Mar 19, 2024. This is the current stable version.
+
+Here is an overview of some of the main changes in version 10.3.
 
 ## User interface: JupyterLab, Notebook 7, IPython 8.18
 
@@ -204,7 +205,7 @@ ECL has been upgraded to version 23.9.9. [#37044](https://github.com/sagemath/sa
 Meson has been upgraded to 1.3.1. [#37319](https://github.com/sagemath/sage/pull/37319)
 
 For a list of all packages and their versions, see
-* https://repology.org/projects/?inrepo=sagemath_develop
+* https://repology.org/projects/?inrepo=sagemath_stable
 
 ### Build system changes
 
@@ -227,8 +228,6 @@ The basic modularized distributions [sagemath-objects](https://pypi.org/project/
 
 
 ## Availability of Sage 10.3 and installation help
-
-The Sage 10.3 release cycle began in Dec 2023. The first development release, 10.3.beta0, was released on Dec 5, 2023. The first release candidate, 10.3.rc0, was made available on Feb 25, 2024. The current release candidate is 10.3.rc3, from Mar 10, 2024.
 
 **Please read our updated [Sage Installation Guide](https://deploy-livedoc--sagemath.netlify.app/html/en/installation/index.html).**
 
@@ -282,4 +281,4 @@ Visit [sage-support](https://groups.google.com/forum/#!forum/sage-support) for i
 
 * [GitHub issues/PRs with milestone 10.3](https://github.com/sagemath/sage/milestone/155)
 
-* [Diff from 10.2](https://github.com/sagemath/sage/compare/10.2...develop#files_bucket)
+* [Diff from 10.2](https://github.com/sagemath/sage/compare/10.2...10.3#files_bucket)
