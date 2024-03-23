@@ -271,6 +271,8 @@ OpenJPEG 2.5.1 is broken and leads to a build failure in Pillow. Upgrade OpenJPE
 
 No latex display in the Jupyter notebook when offline. Workaround: Use `./sage -pip uninstall jupyterlab-mathjax2`. [#36914](https://github.com/sagemath/sage/issues/36914)
 
+The optional package PySCIPOpt does not build.  Workaround: Use `./sage -pip install pyscipopt` or use [#37392](https://github.com/sagemath/sage/pull/37392)
+
 ### Help
 
 See [README.md](https://github.com/sagemath/sage/blob/develop/README.md) in the source distribution for installation instructions.
