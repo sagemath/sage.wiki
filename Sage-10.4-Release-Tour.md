@@ -1,9 +1,15 @@
 These are the work-in-progress release notes for the upcoming 10.4 release (2024). 
-Current stable version: [Sage 10.3 Release Tour](https://github.com/sagemath/sage/wiki/Sage-10.3-Release-Tour) (March 2024).
+For the current stable version, see the [Sage 10.3 Release Tour](https://github.com/sagemath/sage/wiki/Sage-10.3-Release-Tour) (March 2024).
+
+## Documentation
+
+### Example code is now available in pure Python form
+
+[#37083](https://github.com/sagemath/sage/pull/37083)
 
 ## New developer tools
 
-Please read our [updated Sage Developer Guide](https://deploy-livedoc--sagemath.netlify.app/html/en/developer/index.html).
+Please read our [updated Sage Developer Guide](https://deploy-livedoc--sagemath.netlify.app/html/en/developer/index.html). [#30201](https://github.com/sagemath/sage/issues/30201)
 
 ## Package upgrades, configuration changes, porting
 
@@ -13,9 +19,9 @@ For a list of all packages and their versions, see
 
 ## Availability of Sage 10.4 and installation help
 
-The Sage 10.4 release cycle has not been started yet.
+The Sage 10.4 release cycle started in March 2024. The first development release, 10.4.beta0, was tagged on 2024-03-25.
 
-**Please read our updated [Sage Installation Guide](https://deploy-livedoc--sagemath.netlify.app/html/en/installation/index.html).**
+**Please read our updated [Sage Installation Guide](https://deploy-livedoc--sagemath.netlify.app/html/en/installation/index.html).** 
 
 ### Sources
 
