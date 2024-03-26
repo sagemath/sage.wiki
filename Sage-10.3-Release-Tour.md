@@ -262,6 +262,9 @@ You can also [build Sage on top of conda-forge](https://doc.sagemath.org/html/en
 
 **Sage 10.x does not support Cygwin; use Windows Subsystem for Linux instead.** The support code for Cygwin has been removed in the Sage 10.3 development cycle. Users on Windows 10 and 11 should migrate to using [WSL as described in our installation guide](https://doc.sagemath.org/html/en/installation//index.html#windows). A convenient way to use such an installation of Sage is via VS Code's Dev Containers or WSL remote.
 
+### Availability in distributions
+
+Thanks to the work of downstream packagers, Sage 10.3 is already available in Arch Linux, Void Linux, and nixpkgs (unstable), as well as a Homebrew Cask (which installs the [Sage_macOS application bundle from the 3-manifolds project](https://github.com/3-manifolds/Sage_macOS/releases)). See https://repology.org/project/sagemath/versions
 
 ### Known problems and workarounds
 
