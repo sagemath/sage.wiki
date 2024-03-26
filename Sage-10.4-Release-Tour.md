@@ -8,6 +8,10 @@ For the current stable version, see the [Sage 10.3 Release Tour](https://github.
 ![](https://private-user-images.githubusercontent.com/8345221/297650828-4252ae92-eeb7-417a-ba24-c141726f714d.gif?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MTE0MTI5MDgsIm5iZiI6MTcxMTQxMjYwOCwicGF0aCI6Ii84MzQ1MjIxLzI5NzY1MDgyOC00MjUyYWU5Mi1lZWI3LTQxN2EtYmEyNC1jMTQxNzI2ZjcxNGQuZ2lmP1gtQW16LUFsZ29yaXRobT1BV1M0LUhNQUMtU0hBMjU2JlgtQW16LUNyZWRlbnRpYWw9QUtJQVZDT0RZTFNBNTNQUUs0WkElMkYyMDI0MDMyNiUyRnVzLWVhc3QtMSUyRnMzJTJGYXdzNF9yZXF1ZXN0JlgtQW16LURhdGU9MjAyNDAzMjZUMDAyMzI4WiZYLUFtei1FeHBpcmVzPTMwMCZYLUFtei1TaWduYXR1cmU9YzE3NDRhYzVhYjc2YjgwODMxZjY3ODVmMDA0N2FhNTY5NmIyYzAxMzFmODg3YTE4ZmJlMTE0OTJkODJlNTBhNSZYLUFtei1TaWduZWRIZWFkZXJzPWhvc3QmYWN0b3JfaWQ9MCZrZXlfaWQ9MCZyZXBvX2lkPTAifQ.F5tJBH_MMF1WZLfUl4U0sGYx24DEP_DPu2ZIwVGrIHM)
 [#37083](https://github.com/sagemath/sage/pull/37083)
 
+### Package list by category
+
+[#37315](https://github.com/sagemath/sage/pull/37315)
+
 ## New developer tools
 
 Please read our [updated Sage Developer Guide](https://deploy-livedoc--sagemath.netlify.app/html/en/developer/index.html). [#30201](https://github.com/sagemath/sage/issues/30201)
