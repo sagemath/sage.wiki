@@ -22,6 +22,8 @@ Please read our [updated Sage Developer Guide](https://deploy-livedoc--sagemath.
 
 ## Package upgrades, configuration changes, porting
 
+NTL has been upgraded from 11.4.3 to 11.5.1. [#37251](https://github.com/sagemath/sage/pull/37251) 
+
 For a list of all packages and their versions, see
 * https://repology.org/projects/?inrepo=sagemath_develop
 
