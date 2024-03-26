@@ -12,6 +12,10 @@ For the current stable version, see the [Sage 10.3 Release Tour](https://github.
 
 [#37315](https://github.com/sagemath/sage/pull/37315)
 
+### Translations
+
+Greek [#37198](https://github.com/sagemath/sage/pull/37198)
+
 ## New developer tools
 
 Please read our [updated Sage Developer Guide](https://deploy-livedoc--sagemath.netlify.app/html/en/developer/index.html). [#30201](https://github.com/sagemath/sage/issues/30201)
@@ -26,7 +30,7 @@ For a list of all packages and their versions, see
 
 The Sage 10.4 release cycle started in March 2024. The first development release, 10.4.beta0, was tagged on 2024-03-25.
 
-**Please read our updated [Sage Installation Guide](https://deploy-livedoc--sagemath.netlify.app/html/en/installation/index.html).** 
+**Please read our updated [Sage Installation Guide](https://deploy-livedoc--sagemath.netlify.app/html/en/installation/index.html).** [#37184](https://github.com/sagemath/sage/pull/37184) [#37309](https://github.com/sagemath/sage/pull/37309)
 
 ### Sources
 
