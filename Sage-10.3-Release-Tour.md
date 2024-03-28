@@ -71,6 +71,10 @@ nauty has been upgraded to version 2.8.8 ([changelog](https://pallini.di.uniroma
 
 - computing the number of integer vectors modulo the action of a permutation group now uses the Pólya cycle index theorem and is therefore much faster [#36814](https://github.com/sagemath/sage/pull/36814)
 
+## Knot Theory
+
+- The optional package `database_knotinfo` has been updated from `2023.6.1` to `2024.2.1` (see [#37014](https://github.com/sagemath/sage/pull/37014)). Now, this is the first compatible version giving access to knots with 13 crossings.
+
 ## New developer tools
 
 Please read our [updated Sage Developer Guide](https://deploy-livedoc--sagemath.netlify.app/html/en/developer/index.html).
