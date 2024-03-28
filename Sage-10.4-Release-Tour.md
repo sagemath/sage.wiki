@@ -10,11 +10,21 @@ For the current stable version, see the [Sage 10.3 Release Tour](https://github.
 
 ### Package list by category
 
-The package lists in the Reference Manual have now been reorganized by categories. [#37315](https://github.com/sagemath/sage/pull/37315)
+The package lists in the Reference Manual have been reorganized by categories. [#37315](https://github.com/sagemath/sage/pull/37315)
+
+Standard packages:
 - [Mathematics](https://deploy-livedoc--sagemath.netlify.app/html/en/reference/spkg/#mathematics)
 - [Front-end, graphics, document preparation](https://deploy-livedoc--sagemath.netlify.app/html/en/reference/spkg/#front-end-graphics-document-preparation)
 - [Other dependencies](https://deploy-livedoc--sagemath.netlify.app/html/en/reference/spkg/#other-dependencies)
 
+Optional Packages:
+- [Mathematics](https://deploy-livedoc--sagemath.netlify.app/html/en/reference/spkg/#id1)
+- [Front-end, graphics, document preparation](https://deploy-livedoc--sagemath.netlify.app/html/en/reference/spkg/#id2)
+- [Other dependencies](https://deploy-livedoc--sagemath.netlify.app/html/en/reference/spkg/#id3)
+
+Experimental Packages:
+- [Mathematics](https://deploy-livedoc--sagemath.netlify.app/html/en/reference/spkg/#id4)
+- [Other dependencies](https://deploy-livedoc--sagemath.netlify.app/html/en/reference/spkg/#id5)
 
 ### Translations
 
