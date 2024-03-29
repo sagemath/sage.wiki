@@ -272,6 +272,8 @@ Thanks to the work of downstream packagers, Sage 10.3 is already available in Ar
 
 ### Known problems and workarounds
 
+On macOS with the newest Xcode Command Line Tools (`gcc --version` shows "Apple clang version 15.0.0 (clang-1500.3.9.4)"), the Sage library fails to build. Workaround: Use [#37646](https://github.com/sagemath/sage/pull/37646)
+
 On ubuntu-mantic, the Maxima package may fail to build when system ECL is in use. Workaround: Use `./configure --without-system-ecl` [#36672](https://github.com/sagemath/sage/issues/36672)
 
 OpenJPEG 2.5.1 is broken and leads to a build failure in Pillow. Upgrade OpenJPEG to 2.5.2 or use [#37505](https://github.com/sagemath/sage/pull/37505) as a workaround.
