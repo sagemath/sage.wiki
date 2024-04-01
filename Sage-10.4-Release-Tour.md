@@ -3,6 +3,10 @@ For the current stable version, see the [Sage 10.3 Release Tour](https://github.
 
 ## Documentation
 
+### Links to source code
+
+[#37589](https://github.com/sagemath/sage/pull/37589)
+
 ### Example code is now available in pure Python form
 
 ![tabs-animation](https://github.com/sagemath/sage/assets/8345221/9085b1c8-52d9-477c-81f4-6f8e8a52539a)
@@ -33,11 +37,21 @@ Greek [#37198](https://github.com/sagemath/sage/pull/37198)
 
 ## New developer tools
 
-Please read our [updated Sage Developer Guide](https://deploy-livedoc--sagemath.netlify.app/html/en/developer/index.html). [#30201](https://github.com/sagemath/sage/issues/30201)
+Please read our [updated Sage Developer Guide](https://deploy-livedoc--sagemath.netlify.app/html/en/developer/index.html). [#30201](https://github.com/sagemath/sage/issues/30201) [#37399](https://github.com/sagemath/sage/pull/37399) [#37401](https://github.com/sagemath/sage/pull/37401)  [#37444](https://github.com/sagemath/sage/pull/37444) [#37485](https://github.com/sagemath/sage/pull/37485) [#37487](https://github.com/sagemath/sage/pull/37487) [#37508](https://github.com/sagemath/sage/pull/37508)
+
+## Linking to external package documentation
+
+[#37598](https://github.com/sagemath/sage/pull/37598)
+
+[#37575](https://github.com/sagemath/sage/pull/37575)
 
 ## Package upgrades, configuration changes, porting
 
 NTL has been upgraded from 11.4.3 to 11.5.1. [#37251](https://github.com/sagemath/sage/pull/37251) 
+
+PySCIPOpt [#37392](https://github.com/sagemath/sage/pull/37392)
+
+gnumake_tokenpool [#37498](https://github.com/sagemath/sage/pull/37498)
 
 For a list of all packages and their versions, see
 * https://repology.org/projects/?inrepo=sagemath_develop
@@ -47,7 +61,7 @@ For a list of all packages and their versions, see
 
 The Sage 10.4 release cycle started in March 2024. The first development release, 10.4.beta0, was tagged on 2024-03-25. The current development release is 10.4.beta1, tagged on 2024-03-31.
 
-**Please read our updated [Sage Installation Guide](https://deploy-livedoc--sagemath.netlify.app/html/en/installation/index.html).** [#37184](https://github.com/sagemath/sage/pull/37184) [#37309](https://github.com/sagemath/sage/pull/37309)
+**Please read our updated [Sage Installation Guide](https://deploy-livedoc--sagemath.netlify.app/html/en/installation/index.html).** [#37184](https://github.com/sagemath/sage/pull/37184) [#37309](https://github.com/sagemath/sage/pull/37309) [#37411](https://github.com/sagemath/sage/pull/37411)
 
 ### Sources
 
@@ -81,8 +95,6 @@ You can also [build Sage on top of conda-forge](https://doc.sagemath.org/html/en
 
 
 ### Known problems and workarounds
-
-On macOS with the newest Xcode Command Line Tools (`gcc --version` shows "Apple clang version 15.0.0 (clang-1500.3.9.4)"), the Sage library fails to build. Workaround: Use [#37646](https://github.com/sagemath/sage/pull/37646)
 
 On ubuntu-mantic, the Maxima package may fail to build when system ECL is in use. Workaround: Use `./configure --without-system-ecl` [#36672](https://github.com/sagemath/sage/issues/36672)
 
