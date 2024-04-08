@@ -37,13 +37,23 @@ Please read our [updated Sage Developer Guide](https://deploy-livedoc--sagemath.
 
 [#37575](https://github.com/sagemath/sage/pull/37575)
 
+Linking to Sage repository files: [#37546](https://github.com/sagemath/sage/pull/37546)
+
 ## Package upgrades, configuration changes, porting
 
 NTL has been upgraded from 11.4.3 to 11.5.1. [#37251](https://github.com/sagemath/sage/pull/37251) 
 
+SciPy has been upgrade to 1.12 ([release notes](https://scipy.github.io/devdocs/release/1.12.0-notes.html)). [#37266](https://github.com/sagemath/sage/pull/37266)
+
+The new optional package [python_flint](https://github.com/flintlib/python-flint) provides alternative bindings to the FLINT library. We have added it as preparation for an upgrade of SymPy. [https://github.com/sagemath/sage/pull/37224](#37224)
+
 PySCIPOpt [#37392](https://github.com/sagemath/sage/pull/37392)
 
+The polynomial system solver msolve has been upgraded from 0.5.0 to 0.6.5. [#37673](https://github.com/sagemath/sage/pull/37673)
+
 gnumake_tokenpool [#37498](https://github.com/sagemath/sage/pull/37498)
+
+jupyter-sphinx 0.5.3. [#37637](https://github.com/sagemath/sage/pull/37637)
 
 For a list of all packages and their versions, see
 * https://repology.org/projects/?inrepo=sagemath_develop
