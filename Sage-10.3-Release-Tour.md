@@ -70,10 +70,25 @@ nauty has been upgraded to version 2.8.8 ([changelog](https://pallini.di.uniroma
 ## Combinatorics
 
 - computing the number of integer vectors modulo the action of a permutation group now uses the Pólya cycle index theorem and is therefore much faster [#36814](https://github.com/sagemath/sage/pull/36814)
+- Tabloid modules $T^{\lambda}$ and Specht modules as submodules of $T^{\lambda}$ for the symmetric group are now implemented for straight shapes. [#36748](https://github.com/sagemath/sage/pull/36748)
+- Auslander-Reiten quivers can be constructed [#37182](https://github.com/sagemath/sage/pull/37182)
 
 ## Knot Theory
 
 - The optional package `database_knotinfo` has been updated from `2023.6.1` to `2024.2.1` (see [#37014](https://github.com/sagemath/sage/pull/37014)). Now, this is the first compatible version giving access to knots with 13 crossings.
+
+## Algebra
+
+- Submodules with an indexed basis can now compute intersections, sums, and equality. [#36988](https://github.com/sagemath/sage/pull/36988)
+- 0 dimensional modules now know they have one element (generically). [#36985](https://github.com/sagemath/sage/pull/36985)
+- Filtered modules can compute their Hilbert series. [#37015](https://github.com/sagemath/sage/pull/
+- Implemented the Aomoto complex of the Orlik-Solomon algebra. [#37015](https://github.com/sagemath/sage/pull/37015)
+- Representations of Lie algebras defined by an explicit morphism are implemented. [#36169](https://github.com/sagemath/sage/pull/36169)
+- The Chevalley-Eilenberg complex can now be constructed with coefficients in a module. [#36171](https://github.com/sagemath/sage/pull/36171)
+- Multiple methods to compute the dimensions and representations of symmetric group over positive characteristic:
+  - Implementing cellular bases. [#36718](https://github.com/sagemath/sage/pull/36718) [#36790](https://github.com/sagemath/sage/pull/36790)
+  - Using the bilinear form on the tabloid basis. [#36724](https://github.com/sagemath/sage/pull/36724)
+- Lazy series can now perform integration and be constructed from the Taylor series of a function. [#36233](https://github.com/sagemath/sage/pull/36233)
 
 ## New developer tools
 
