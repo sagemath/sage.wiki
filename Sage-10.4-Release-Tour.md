@@ -23,6 +23,8 @@ The package lists in the Reference Manual have been reorganized by categories. [
 | [Front-end, graphics, document preparation](https://deploy-livedoc--sagemath.netlify.app/html/en/reference/spkg/#front-end-graphics-document-preparation) | [Front-end, graphics, document preparation](https://deploy-livedoc--sagemath.netlify.app/html/en/reference/spkg/#id2) | |
 | [Other dependencies](https://deploy-livedoc--sagemath.netlify.app/html/en/reference/spkg/#other-dependencies) | [Other dependencies](https://deploy-livedoc--sagemath.netlify.app/html/en/reference/spkg/#id3) | [Other dependencies](https://deploy-livedoc--sagemath.netlify.app/html/en/reference/spkg/#id5) |
 
+The [dependency graph](https://github.com/sagemath/sage/network/dependencies) and SBOM provided by GitHub for SageMath now includes all Python packages that Sage uses. [#36999](https://github.com/sagemath/sage/pull/36999)
+
 ### Translations
 
 Greek [#37198](https://github.com/sagemath/sage/pull/37198)
