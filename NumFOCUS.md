@@ -79,7 +79,10 @@ SageMath is mathematical software with an integration mission.
 as per https://github.com/sagemath/sage/graphs/contributors?from=2023-02-09&to=2024-01-13&type=c
 
 ## Q15: What is your project doing to attract and/or mentor new contributors and maintainers?
-Organize virtual and in-person workshops, participate in Google Summer of Code
+1. The project participates regularly in Google Summer of Code (https://wiki.sagemath.org/GSoC).
+2. Groups of individuals in our project organize virtual and in-person workshops (several per year; see https://wiki.sagemath.org/Workshops for a list) that often include introductory lectures or hands-on tutorials.
+3. Individuals in academic positions train their students and postdocs to become contributors.
+4. Individuals participate in academic conferences and include tutorials or demonstrations either as parts of their academic presentations or as standalone presentations.
 
 ## Q16: Where do you host conversations about project development and governance (e.g. mailing lists, forums, etc.), and how many participants do you have?
 https://groups.google.com/g/sage-devel, TBD participants
