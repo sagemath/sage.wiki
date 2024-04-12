@@ -1,7 +1,11 @@
 These are the work-in-progress release notes for the upcoming 10.4 release (2024). 
 For the current stable version, see the [Sage 10.3 Release Tour](https://github.com/sagemath/sage/wiki/Sage-10.3-Release-Tour) (March 2024).
 
-## 
+## Linear algebra
+
+Jordan decomposition of a matrix and is_semisimple() test [#37710](https://github.com/sagemath/sage/pull/37710)
+
+Tensor products of combinatorial free modules now have a functorial construction. [#37451](https://github.com/sagemath/sage/pull/37451)
 
 ## Documentation
 
@@ -35,7 +39,7 @@ Greek [#37198](https://github.com/sagemath/sage/pull/37198)
 
 Please read our [updated Sage Developer Guide](https://deploy-livedoc--sagemath.netlify.app/html/en/developer/index.html). [#30201](https://github.com/sagemath/sage/issues/30201) [#37399](https://github.com/sagemath/sage/pull/37399) [#37401](https://github.com/sagemath/sage/pull/37401)  [#37444](https://github.com/sagemath/sage/pull/37444) [#37485](https://github.com/sagemath/sage/pull/37485) [#37487](https://github.com/sagemath/sage/pull/37487) [#37508](https://github.com/sagemath/sage/pull/37508)
 
-## Linking to external package documentation
+### Linking to external package documentation
 
 [#37598](https://github.com/sagemath/sage/pull/37598)
 
@@ -43,11 +47,35 @@ Please read our [updated Sage Developer Guide](https://deploy-livedoc--sagemath.
 
 Linking to Sage repository files: [#37546](https://github.com/sagemath/sage/pull/37546)
 
+### Modularization changes
+
+Guided by the technical constraints outlined in the June 2023 sage-devel post [Modularization project: IV. The rules](https://groups.google.com/g/sage-devel/c/ozh-7ZZ848s), we define distribution packages (pip-installable packages) **sagemath-{brial, combinat, eclib, flint, gap, giac, glpk, graphs, groups, homfly, lcalc, libbraiding, libecm, linbox, modules, mpmath, ntl, pari, plot, polyhedra, schemes, singular, standard-no-symbolics, symbolics}**.
+
+Most source files of the Sage library now carry `# sage_setup: distribution` directives, which indicate which distribution package will ship this source file. [#36964](https://github.com/sagemath/sage/pull/36964)
+
+As most of the tests of the Sage library are doctests that refer to the bindings in the `sage.all` namespace, we have created files that provide the top level namespaces for doctesting the modularized distribution packages. [#36676](https://github.com/sagemath/sage/pull/36676)
+
+For example, the namespace package `sage.misc` is filled by modules from several distribution packages, so we use modules named:
+- [src/sage/misc/all__sagemath_environment.py](https://github.com/sagemath/sage/blob/develop/src/sage/misc/all__sagemath_environment.py)
+- [src/sage/misc/all__sagemath_objects.py](https://github.com/sagemath/sage/blob/develop/src/sage/misc/all__sagemath_objects.py)
+- [src/sage/misc/all__sagemath_repl.py](https://github.com/sagemath/sage/blob/develop/src/sage/misc/all__sagemath_repl.py)
+- etc.
+
+The file `src/sage/misc/all.py` imports `*` from these modules.
+
+See the Developer Guide section on [modularized doctesting](https://doc.sagemath.org/html/en/developer/packaging_sage_library.html#testing-distribution-packages) for more information.
+
+## Modernized package metadata
+
+[#36951](https://github.com/sagemath/sage/pull/36951)
+
 ## Package upgrades, configuration changes, porting
 
 NTL has been upgraded from 11.4.3 to 11.5.1. [#37251](https://github.com/sagemath/sage/pull/37251) 
 
 SciPy has been upgrade to 1.12 ([release notes](https://scipy.github.io/devdocs/release/1.12.0-notes.html)). [#37266](https://github.com/sagemath/sage/pull/37266)
+
+cypari2 2.1.5, memory_allocator 0.1.4 [#37665](https://github.com/sagemath/sage/pull/37665)
 
 The new optional package [python_flint](https://github.com/flintlib/python-flint) provides alternative bindings to the FLINT library. We have added it as preparation for an upgrade of SymPy. [https://github.com/sagemath/sage/pull/37224](#37224)
 
