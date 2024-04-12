@@ -63,7 +63,7 @@ For a list of all packages and their versions, see
 
 ## Availability of Sage 10.4 and installation help
 
-The Sage 10.4 release cycle started in March 2024. The first development release, 10.4.beta0, was tagged on 2024-03-25. The current development release is 10.4.beta2, tagged on 2024-04-08.
+The Sage 10.4 release cycle started in March 2024. The first development release, 10.4.beta0, was tagged on 2024-03-25. The current development release is 10.4.beta3, tagged on 2024-04-12.
 
 **Please read our updated [Sage Installation Guide](https://deploy-livedoc--sagemath.netlify.app/html/en/installation/index.html).** [#37184](https://github.com/sagemath/sage/pull/37184) [#37309](https://github.com/sagemath/sage/pull/37309) [#37411](https://github.com/sagemath/sage/pull/37411)
 
