@@ -127,6 +127,6 @@ Draft application, not submitted yet
 - [Governance proposal: Maintainer/code-owner model for .ci, .devcontainer, .github/workflows, tox.ini](https://groups.google.com/g/sage-devel/c/dEa3i2Fn3ZY) (sage-devel 2024-04)
 
 
-### TODO: Document governance of other projects hosted on https://github.com/sagemath/
+### TODO: Document governance of other projects hosted on https://github.com/sagemath/ and https://gitlab.com/sagemath
 
 
