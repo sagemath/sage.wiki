@@ -88,13 +88,13 @@ https://groups.google.com/g/sage-devel, TBD participants
 GPL v2+, GPL v3+
 
 ## Q18: Projects must adopt the NumFOCUS Code of Conduct or one similar in spirit. Please tell us how you plan to meet this requirement: https://numfocus.org/code-of-conduct
-https://github.com/sagemath/sage/blob/develop/CODE_OF_CONDUCT.md was adopted in 2014
+A code of conduct was adopted by vote in the community in 2014. The current version of the code of conduct,  https://github.com/sagemath/sage/blob/develop/CODE_OF_CONDUCT.md, is a minor revision that was approved by the Sage community by a vote which ended on March 31, 2024. The revision also added an enforcement manual, https://github.com/sagemath/sage/blob/develop/CODE_OF_CONDUCT_COMMITTEE.md
 
 ## Q19: Your Name (First & Last):
-
+Matthias Köppe
 
 ## Q20: Your Email:
-
+mkoeppe@math.ucdavis.edu
 
 ## Q21: Questions or Comments:
 Draft application, not submitted yet
