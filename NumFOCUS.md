@@ -118,6 +118,11 @@ Draft application, not submitted yet
 - Duty: Create new labels when appropriate
 - Duty: Monitor/configure the GH Actions workflow that updates labels https://groups.google.com/g/sage-devel/c/sulCa-6EZRA/m/6P6ZCCzkAAAJ
 
+### TODO: Document governance of the main repository https://github.com/sagemath/sage
+
+- [Sage developer guide, section "Reviewing Code"](https://doc.sagemath.org/html/en/developer/review.html), includes description of the release process and therefore implicitly the role of the Release Manager in the project
+- [Governance proposal: Maintainer/code-owner model for .ci, .devcontainer, .github/workflows, tox.ini](https://groups.google.com/g/sage-devel/c/dEa3i2Fn3ZY) (sage-devel 2024-04)
+
 
 ### TODO: Document governance of other projects hosted on https://github.com/sagemath/
 
