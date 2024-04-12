@@ -88,7 +88,7 @@ as per https://github.com/sagemath/sage/graphs/contributors?from=2023-02-09&to=2
 https://groups.google.com/g/sage-devel, TBD participants
 
 ## Q17: What license(s) does your project currently use?
-GPL v2+, GPL v3+
+GPL v2+, GPL v3+, Creative Commons 3.0 BY-SA License
 
 ## Q18: Projects must adopt the NumFOCUS Code of Conduct or one similar in spirit. Please tell us how you plan to meet this requirement: https://numfocus.org/code-of-conduct
 A code of conduct was adopted by vote in the community in 2014. The current version of the code of conduct,  https://github.com/sagemath/sage/blob/develop/CODE_OF_CONDUCT.md, is a minor revision that was approved by the Sage community by a vote which ended on March 31, 2024. The revision also added an enforcement manual, https://github.com/sagemath/sage/blob/develop/CODE_OF_CONDUCT_COMMITTEE.md
