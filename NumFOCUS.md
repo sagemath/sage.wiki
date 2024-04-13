@@ -102,7 +102,7 @@ mkoeppe@math.ucdavis.edu
 ## Q21: Questions or Comments:
 Draft application, not submitted yet
 
-# Additional requirements for Sponsored Project status (not part of the application; possible target: 2025)
+# Additional items that would be required for an application for Sponsored Project status (not part of the application; possible target: 2025)
 
 ## Project governance
 
