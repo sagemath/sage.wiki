@@ -17,7 +17,12 @@ https://github.com/sagemath/sage
 https://www.sagemath.org/
 
 ## Q5: Please provide a summary description of your project in a few sentences:
-Comprehensive mathematical software system
+SageMath is a comprehensive mathematical software system, developed since 2005. 
+Its scope ranges from general untyped symbolic computation to research-level
+computational tools in numerous areas of mathematics. Sage makes use of hundreds
+of third-party, separately maintained packages written either in Python/Cython 
+or in other languages (C, C++, Common Lisp). The Sage library consists of about
+3000 first-party Python and Cython modules.
 
 ## Q6: Does your project have a logo?
 Yes
@@ -32,7 +37,7 @@ https://twitter.com/sagemath, https://mathstodon.xyz/@sagemath, https://www.face
 
 Our project will benefit from engaging closely with projects and organizations that have modern open-source governance structures.
 
-Our project, although based on Python, was for most of its existence designed maintained as a standalone application with its own separate ecosystem. In the past few years, however, our project has worked on transforming itself to a system of reusable Python libraries. To advertise this successful transition and new development focus of the project, the NumFOCUS Affiliation will be most valuable for our project. 
+Our project, although based on Python, was for most of its existence designed and maintained as a standalone application with its own separate ecosystem. In the past few years, however, our project has worked on transforming itself to a system of reusable Python libraries. To advertise this successful transition and new development focus of the project, the NumFOCUS Affiliation will be most valuable for our project. 
 
 ## Q10: Are you applying for Fiscal Sponsorship or Affiliation? For more information, see https://numfocus.org/projects-overview
 B. affiliation
@@ -45,9 +50,8 @@ Cython, CVXpy, igraph, IPython, Jupyter, Matplotlib, NetworkX, NumPy, SciPy, Sym
 
 The sponsored projects IPython, Jupyter, Matplotlib, NetworkX, NumPy, SciPy, SymPy are dependencies of SageMath. Additionally, volunteers maintain conda-forge packaging of SageMath.
 
-[IPython](https://numfocus.org/project/ipython) and [Project Jupyter](https://numfocus.org/project/project-jupyter) are essential dependencies of SageMath:
-- TODO shared history
-- https://github.com/ipython/ipython/blob/main/.github/workflows/downstream.yml
+[IPython](https://numfocus.org/project/ipython) and [Project Jupyter](https://numfocus.org/project/project-jupyter) are essential dependencies of SageMath.
+- Recently, integration testing with Sage was added to the IPython repository (https://github.com/ipython/ipython/blob/main/.github/workflows/downstream.yml)
 
 Possible future integration with [scikit-image](https://scikit-image.org/)
 - [#37494](https://github.com/sagemath/sage/pull/37394) add scikit-image as a Sage package
@@ -59,9 +63,8 @@ The affiliated projects CVXPY, Cython, igraph are dependencies of SageMath.
 
 [Cython](https://cython.org/) is an essential dependency of SageMath:
 - The Sage library contains over 500 Cython modules.
-- TODO shared history
-- Sage switched to the Cython 3.0 series in [Sage 10.2, released December 2023](https://github.com/sagemath/sage/wiki/Sage-10.2-Release-Tour#python--cython). 
-
+- Incubation in the Sage project contributed to the evolution from Pyrex (Cython's predecessor) to Cython, according to W. Stein's first-hand account in https://groups.google.com/g/sage-devel/c/kygNe70f3x0/m/Ej9s98QgAQAJ
+- Sage switched to the Cython 3.0 series in [Sage 10.2, released December 2023](https://github.com/sagemath/sage/wiki/Sage-10.2-Release-Tour#python--cython)
 
 Possible integration with [Spack](https://spack.io/), package manager for HPC systems:
 - This could improve the reach of SageMath to use on HPC systems, although viable alternatives such as conda-forge exist.
@@ -72,7 +75,7 @@ Possible integration with [Spack](https://spack.io/), package manager for HPC sy
  
 ## Q12: Describe how your project furthers the NumFOCUS mission: https://numfocus.org/community/mission
 
-SageMath is mathematical software with an integration mission.
+SageMath is mathematical software with an integration mission. SageMath brings together many different projects under a high-level mathematical interface and rigorously tests and documents the interplay between different implementations and the mathematical abstractions and applications. 
 
 ## Q13: How many active contributors does your project currently have?
 70
