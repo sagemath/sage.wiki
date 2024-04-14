@@ -77,10 +77,32 @@ Possible integration with [Spack](https://spack.io/), package manager for HPC sy
 
 SageMath is mathematical software with an integration mission. SageMath brings together many different projects under a high-level mathematical interface and rigorously tests and documents the interplay between different implementations and the mathematical abstractions and applications. 
 
-## Q13: How many active contributors does your project currently have?
+## Q13(new): Please list your project's maintainers (i.e., anyone with write access to the repository).
+1) their username on the repository hosting service (e.g., Github, Gitlab, or Bitbucket);
+2) their affiliations (e.g., UC Berkeley or Argonne National Labs); and
+3) the date of their last commit to the codebase.
+
+- Matthias Köppe, @mkoeppe, UC Davis, 2024-04-13
+- Frédéric Chapoton, @fchapoton, Université de Strasbourg, 2024-04-10
+- Volker Braun, @vbraun, Talque.com, 2024-04-07
+- Julian Rüth, @saraedum, Miaplaza Inc., 2024-04-04
+- Travis Scrimshaw, @tscrim, Hokkaido University, 2024-04-03
+- Kwankyu Lee, @kwankyu, Chosun University, 2024-03-29
+- John H. Palmieri, @jhpalmieri, University of Washington, 2024-03-27
+- David Roe, @roed314, MIT, 2023-03-03
+- Nicolas M. Thiéry, @nthiery, Université Paris Saclay, 2022-03-09
+- William Stein, @williamstein, SageMath Inc., 2014-09-01
+- Harald Schilly, @haraldschilly, SageMath Inc., 2010-03-24
+
+## Q14(new): Does your project have any significant contributors who are not maintainers? 
+Please list up to 5, providing the same information as requested in the previous question.
+
+Yes, numerous, see https://github.com/sagemath/sage/graphs/contributors
+
+## Q13(old): How many active contributors does your project currently have?
 70
 
-## Q14: Any comments you’d like to make on the number of your active contributors:
+## Q14(old): Any comments you’d like to make on the number of your active contributors:
 as per https://github.com/sagemath/sage/graphs/contributors?from=2023-02-09&to=2024-01-13&type=c
 
 ## Q15: What is your project doing to attract and/or mentor new contributors and maintainers?
@@ -109,14 +131,17 @@ GPL v2+, GPL v3+, Creative Commons 3.0 BY-SA License
 ## Q18: Projects must adopt the NumFOCUS Code of Conduct or one similar in spirit. Please tell us how you plan to meet this requirement: https://numfocus.org/code-of-conduct
 A code of conduct was adopted by vote in the community in 2014. The current version of the code of conduct,  https://github.com/sagemath/sage/blob/develop/CODE_OF_CONDUCT.md, is a minor revision that was approved by the Sage community by a vote which ended on March 31, 2024. The revision also added an enforcement manual, https://github.com/sagemath/sage/blob/develop/CODE_OF_CONDUCT_COMMITTEE.md
 
-## Q19: Your Name (First & Last):
+## Q19(new): Please provide a link to your Code of Conduct:
+https://github.com/sagemath/sage/blob/develop/CODE_OF_CONDUCT.md
+
+## Q20: Your Name (First & Last):
 Matthias Köppe
 
 ## Q20: Your Email:
 mkoeppe@math.ucdavis.edu
 
 ## Q21: Questions or Comments:
-Draft application, not submitted yet
+
 
 # Additional items that would be required for an application for Sponsored Project status (not part of the application; possible target: 2025)
 
