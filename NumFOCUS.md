@@ -90,6 +90,7 @@ as per https://github.com/sagemath/sage/graphs/contributors?from=2023-02-09&to=2
 
 Public discussions take place in https://groups.google.com/g/sage-devel, a list with about 2600 subscribers. Actual participation in questions of project governance is much sparser. Examples:
 
+- An April 2024 governance proposal for a part of the main repository (https://groups.google.com/g/sage-devel/c/dEa3i2Fn3ZY) attracted 2 commenters.
 - In a March 2024 vote on the revised Code of Conduct, 11 votes were received.
 - A March 2024 vote on the use of labels on GitHub PRs received 14 votes. https://groups.google.com/g/sage-devel/c/OKwwUGyKveo
 - A January 2024 discussion on seeking NumFOCUS affiliation had a total of 7 participants. https://groups.google.com/g/sage-devel/c/kygNe70f3x0
