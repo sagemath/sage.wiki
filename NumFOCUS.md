@@ -94,11 +94,10 @@ Public discussions take place in https://groups.google.com/g/sage-devel, a list 
 - A March 2024 vote on the use of labels on GitHub PRs received 14 votes. https://groups.google.com/g/sage-devel/c/OKwwUGyKveo
 - A January 2024 discussion on seeking NumFOCUS affiliation had a total of 7 participants. https://groups.google.com/g/sage-devel/c/kygNe70f3x0
 - A January 2024 discussion on conflict resolution had 11 participants. https://groups.google.com/g/sage-devel/c/XON6NTJa33o
-- A series of 5 posts in June 2023 on a structural change to the Sage library (modularization) attracted a total of 9 commenters.   (https://groups.google.com/g/sage-devel/c/lb1Eq8o0a5I); an earlier series in September-–November 2021 (https://groups.google.com/g/sage-devel/c/T0A4JCOg9DY, https://groups.google.com/g/sage-devel/c/AaKxoNQAWMg, https://groups.google.com/g/sage-devel/c/p4MO6L95s7E, https://groups.google.com/g/sage-devel/c/rpwoN3WwHao, https://groups.google.com/g/sage-devel/c/cTifWZOAfH8, https://groups.google.com/g/sage-devel/c/0q4abzOCsIM) attracted a total of 7 participants.
-- A May 2023 discussion and attempted vote on NEP 29 attracted a total of 10 participants. https://groups.google.com/g/sage-devel/c/3Zoq0CNE1hE
+- A series of 5 posts in June 2023 on a structural change to the Sage library (modularization) attracted a total of 9 commenters.   (https://groups.google.com/g/sage-devel/c/lb1Eq8o0a5I); an earlier series in September-–November 2021 (https://groups.google.com/g/sage-devel/c/T0A4JCOg9DY, https://groups.google.com/g/sage-devel/c/AaKxoNQAWMg, https://groups.google.com/g/sage-devel/c/p4MO6L95s7E, https://groups.google.com/g/sage-devel/c/rpwoN3WwHao, https://groups.google.com/g/sage-devel/c/cTifWZOAfH8, https://groups.google.com/g/sage-devel/c/0q4abzOCsIM) attracted a total of 7 participants, and a March 2021 discussion on modularization and downstream packaging (https://groups.google.com/g/sage-devel/c/PVj0lfFcMlg) involved 6 participants.
+- A May 2023 discussion and attempted vote on NEP 29 attracted a total of 10 participants (https://groups.google.com/g/sage-devel/c/3Zoq0CNE1hE).
 - In September/October 2022 the topic of a migration of Sage development from Trac to GitHub attracted about 15 participants in discussions (https://groups.google.com/g/sage-devel/c/hX6ojxlNwOU, https://groups.google.com/g/sage-devel/c/ayOL8_bzOfk) and 57 votes (https://groups.google.com/g/sage-devel/c/7h5JoRgHpxY).
 - An August 2021 proposal to absorb the Pynac library attracted 6 commenters. https://groups.google.com/g/sage-devel/c/ofi0eFhXqII
-
 
 ## Q17: What license(s) does your project currently use?
 GPL v2+, GPL v3+, Creative Commons 3.0 BY-SA License
