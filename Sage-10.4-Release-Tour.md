@@ -1,3 +1,4 @@
+
 These are the work-in-progress release notes for the upcoming 10.4 release (2024). 
 For the current stable version, see the [Sage 10.3 Release Tour](https://github.com/sagemath/sage/wiki/Sage-10.3-Release-Tour) (March 2024).
 
@@ -11,7 +12,9 @@ Tensor products of combinatorial free modules now have a functorial construction
 
 ### Links to source code
 
-[#37589](https://github.com/sagemath/sage/pull/37589)
+The Reference Manual in HTML format now provides links for each class, function, and method back to the source code on GitHub. This makes it convenient to make small edits to the docstring directly on GitHub, or just to inspect the source code. [#37589](https://github.com/sagemath/sage/pull/37589)
+
+<img width="634" alt="Screenshot 2024-04-25 at 4 06 29 PM" src="https://github.com/sagemath/sage/assets/8345221/382e6346-67b9-4273-9828-66de8402c0d7">
 
 ### Example code is now available in pure Python form
 
