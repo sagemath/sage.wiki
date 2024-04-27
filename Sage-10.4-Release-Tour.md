@@ -111,7 +111,7 @@ cypari2 2.1.5, memory_allocator 0.1.4 [#37665](https://github.com/sagemath/sage/
 
 The new optional package [python_flint](https://github.com/flintlib/python-flint) provides alternative bindings to the FLINT library. We have added it as preparation for an upgrade of SymPy. [https://github.com/sagemath/sage/pull/37224](#37224)
 
-PySCIPOpt [#37392](https://github.com/sagemath/sage/pull/37392)
+The SCIP Optimization Suite has been updated to version 9. This includes updates of `scip` to 9, `scip_sdp` to 4.4, `soplex` to 7, `papilo` to 2.2, PySCIPOpt to 5, and of the dependency `onetbb` to 2021.11. [#37392](https://github.com/sagemath/sage/pull/37392) [#37494](https://github.com/sagemath/sage/pull/37494)
 
 The polynomial system solver msolve has been upgraded from 0.5.0 to 0.6.5. [#37673](https://github.com/sagemath/sage/pull/37673)
 
