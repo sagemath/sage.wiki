@@ -101,6 +101,8 @@ The file `src/sage/misc/all.py` imports `*` from these modules.
 
 See the Developer Guide section on [modularized doctesting](https://doc.sagemath.org/html/en/developer/packaging_sage_library.html#testing-distribution-packages) for more information.
 
+GH Actions: Build macOS arm64 wheels [#37503](https://github.com/sagemath/sage/pull/37503)
+
 ## Modernized package metadata
 
 [#36951](https://github.com/sagemath/sage/pull/36951)
