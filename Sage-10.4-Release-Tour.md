@@ -71,6 +71,10 @@ Greek [#37198](https://github.com/sagemath/sage/pull/37198)
 
 Please read our [updated Sage Developer Guide](https://deploy-livedoc--sagemath.netlify.app/html/en/developer/index.html). [#30201](https://github.com/sagemath/sage/issues/30201) [#37399](https://github.com/sagemath/sage/pull/37399) [#37401](https://github.com/sagemath/sage/pull/37401)  [#37444](https://github.com/sagemath/sage/pull/37444) [#37485](https://github.com/sagemath/sage/pull/37485) [#37487](https://github.com/sagemath/sage/pull/37487) [#37508](https://github.com/sagemath/sage/pull/37508)
 
+### Automatic PR size labeler
+
+[#37262](https://github.com/sagemath/sage/pull/37262)
+
 ### Linking to external package documentation
 
 [#37598](https://github.com/sagemath/sage/pull/37598)
