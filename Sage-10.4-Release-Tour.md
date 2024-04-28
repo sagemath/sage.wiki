@@ -38,7 +38,7 @@ Add matroid method `relabel` [#37775](https://github.com/sagemath/sage/pull/3777
 
 ## Arithmetic geometry
 
-A curve is now attached with its Jacobian (implemented using the function field machinery): [#35467](https://github.com/sagemath/sage/pull/35467)
+A curve has now its Jacobian attached (implemented using the function field machinery): [#35467](https://github.com/sagemath/sage/pull/35467)
 ```sage
 sage: A2.<x,y> = AffineSpace(QQ, 2)
 sage: f = y^3 + x^4 - 5*x^2*y + 2*x*y - x^2 - 5*y - 4*x + 1
