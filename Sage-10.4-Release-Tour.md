@@ -59,7 +59,7 @@ sage: p = G.point(D)  # a rational point of the Jacobian represented by D
 sage: 2*p + 3*p == 5*p
 True
 ```
-Elliptic and hyperelliptic curves have had their own Jacobians. The "new" Jacobian is accessible from points of the "native" Jacobian  : 
+Elliptic and hyperelliptic curves have had their own Jacobians. The "new" Jacobian is accessible from points of the "native" Jacobian: 
 ```sage
 sage: k.<a> = GF((5,2))
 sage: E = EllipticCurve(k,[1,0]); E
