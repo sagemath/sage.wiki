@@ -127,11 +127,20 @@ Please read our [updated Sage Developer Guide](https://deploy-livedoc--sagemath.
 
 ### Linking to external package documentation
 
-[#37598](https://github.com/sagemath/sage/pull/37598)
+Sage now provides a standardized way for developers to enrich the Sage documentation by linking to the online documentation of many external packages. [#37598](https://github.com/sagemath/sage/pull/37598) [#37575](https://github.com/sagemath/sage/pull/37575)
 
-[#37575](https://github.com/sagemath/sage/pull/37575)
+The [section on hyperlinks in the Sage Developer Guide](https://deploy-livedoc--sagemath.netlify.app/html/en/developer/sage_manuals#hyperlinks) explains the two mechanisms: 
+- For various packages that, like Sage, use Sphinx as the documentation system, we can refer to the modules, classes, methods, functions just like we do within the Sage library. This is now preconfigured for [CVXOPT](https://deploy-livedoc--sagemath.netlify.app/html/en/reference/spkg/cvxopt#spkg-cvxopt), 
+[CVXpy](https://deploy-livedoc--sagemath.netlify.app/html/en/reference/spkg/cvxpy#spkg-cvxpy), [cypari2](https://deploy-livedoc--sagemath.netlify.app/html/en/reference/spkg/cypari#spkg-cypari), 
+[cysignals](https://deploy-livedoc--sagemath.netlify.app/html/en/reference/spkg/cysignals#spkg-cysignals), [FLINT](https://deploy-livedoc--sagemath.netlify.app/html/en/reference/spkg/flint#spkg-flint), [gmpy2](https://deploy-livedoc--sagemath.netlify.app/html/en/reference/spkg/gmpy2#spkg-gmpy2), [ipywidgets](https://deploy-livedoc--sagemath.netlify.app/html/en/reference/spkg/ipywidgets#spkg-ipywidgets), [Matplotlib](https://deploy-livedoc--sagemath.netlify.app/html/en/reference/spkg/matplotlib#spkg-matplotlib), 
+[mpmath](https://deploy-livedoc--sagemath.netlify.app/html/en/reference/spkg/mpmath#spkg-mpmath), 
+[NetworkX](https://deploy-livedoc--sagemath.netlify.app/html/en/reference/spkg/networkx#spkg-networkx), [NumPy](https://deploy-livedoc--sagemath.netlify.app/html/en/reference/spkg/numpy#spkg-numpy), [pplpy](https://deploy-livedoc--sagemath.netlify.app/html/en/reference/spkg/pplpy#spkg-pplpy), [rpy2](https://deploy-livedoc--sagemath.netlify.app/html/en/reference/spkg/rpy2#spkg-rpy2)
+, [SciPy](https://deploy-livedoc--sagemath.netlify.app/html/en/reference/spkg/scipy#spkg-scipy), and 
+[SymPy](https://deploy-livedoc--sagemath.netlify.app/html/en/reference/spkg/sympy#spkg-sympy), and it is easy to add support for more.
 
-Linking to Sage repository files: [#37546](https://github.com/sagemath/sage/pull/37546)
+- For the packages [ECL](https://deploy-livedoc--sagemath.netlify.app/html/en/reference/spkg/ecl#spkg-ecl), [GAP](https://deploy-livedoc--sagemath.netlify.app/html/en/reference/spkg/gap#spkg-gap), [Giac](https://deploy-livedoc--sagemath.netlify.app/html/en/reference/spkg/giac#spkg-giac), [Maxima](https://deploy-livedoc--sagemath.netlify.app/html/en/reference/spkg/maxima#spkg-maxima), [Meson](https://deploy-livedoc--sagemath.netlify.app/html/en/reference/spkg/meson#spkg-meson), [Pari](https://deploy-livedoc--sagemath.netlify.app/html/en/reference/spkg/pari#spkg-pari), [polymake](https://deploy-livedoc--sagemath.netlify.app/html/en/reference/spkg/polymake#spkg-polymake), [PPL](https://deploy-livedoc--sagemath.netlify.app/html/en/reference/spkg/ppl#spkg-ppl), [QEPCAD](https://deploy-livedoc--sagemath.netlify.app/html/en/reference/spkg/qepcad#spkg-qepcad), [SCIP](https://deploy-livedoc--sagemath.netlify.app/html/en/reference/spkg/scip#spkg-scip), [Singular](https://deploy-livedoc--sagemath.netlify.app/html/en/reference/spkg/singular#spkg-singular), [SoPlex](https://deploy-livedoc--sagemath.netlify.app/html/en/reference/spkg/soplex#spkg-soplex), we have defined Sphinx roles to facilitate creating documentation links; the Developer Guide gives clear examples for each package.
+
+Linking to Sage repository files has been standardized using the new Sphinx role `:sage_root:`. [#37546](https://github.com/sagemath/sage/pull/37546)
 
 ### Modularization changes
 
