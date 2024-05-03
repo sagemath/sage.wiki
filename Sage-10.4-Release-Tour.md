@@ -191,7 +191,7 @@ The file `src/sage/misc/all.py` imports `*` from these modules.
 
 See the Developer Guide section on [modularized doctesting](https://doc.sagemath.org/html/en/developer/packaging_sage_library.html#testing-distribution-packages) for more information.
 
-GH Actions: Build macOS arm64 wheels [#37503](https://github.com/sagemath/sage/pull/37503)
+Our GH Actions running on every release now build platform-independent wheels for the distribution packages [sagemath-environment](https://pypi.org/project/sagemath-environment/10.4b5/#files), [sage-setup](https://pypi.org/project/sage-setup/10.4b5/#files), [sage-sws2rst](https://pypi.org/project/sage-sws2rst/10.4b5/#files). For the modularized distributions [sagemath-objects](https://pypi.org/project/sagemath-objects/10.4b5/#files) and [sagemath-categories](https://pypi.org/project/sagemath-categories/10.4b5/#files), for which we provide platform wheels, macOS arm64 wheels are now additionally built. [#37099](https://github.com/sagemath/sage/pull/37099) [#37503](https://github.com/sagemath/sage/pull/37503)
 
 ## Modernized package metadata
 
