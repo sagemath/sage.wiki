@@ -146,6 +146,12 @@ Greek [#37198](https://github.com/sagemath/sage/pull/37198)
 
 Please read our [updated Sage Developer Guide](https://deploy-livedoc--sagemath.netlify.app/html/en/developer/index.html). [#30201](https://github.com/sagemath/sage/issues/30201) [#37399](https://github.com/sagemath/sage/pull/37399) [#37401](https://github.com/sagemath/sage/pull/37401)  [#37444](https://github.com/sagemath/sage/pull/37444) [#37485](https://github.com/sagemath/sage/pull/37485) [#37487](https://github.com/sagemath/sage/pull/37487) [#37508](https://github.com/sagemath/sage/pull/37508)
 
+### Improvements to the automatic tests of PRs
+
+The Build&Test workflow, automatically run on every pull request, now gives a much faster feedback to developers. Both the static check with Pyright and the doctests of the files changed in the PR (`sage -t --new`) now run in separate jobs, and the green checkmark or the red X are now shown within 10–20 minutes. [#36498](https://github.com/sagemath/sage/pull/36498)
+
+The annotations of doctest failures in the "Files changed" tab become available when the run of the whole testsuite (`sage -t --long`) has been completed. Crashes during doctests, for example segmentation faults, are now annotated in the source code as well. [#37738](https://github.com/sagemath/sage/pull/37738)
+
 ### Automatic PR size labeler
 
 [#37262](https://github.com/sagemath/sage/pull/37262)
@@ -204,6 +210,8 @@ The new optional package [python_flint](https://github.com/flintlib/python-flint
 The SCIP Optimization Suite has been updated to version 9. This includes updates of `scip` to 9, `scip_sdp` to 4.4, `soplex` to 7, `papilo` to 2.2, PySCIPOpt to 5, and of the dependency `onetbb` to 2021.11. [#37392](https://github.com/sagemath/sage/pull/37392) [#37494](https://github.com/sagemath/sage/pull/37494)
 
 The polynomial system solver msolve has been upgraded from 0.5.0 to 0.6.5. [#37673](https://github.com/sagemath/sage/pull/37673)
+
+The optional package FriCAS has been upgraded to 1.3.10 and now uses SBCL (if a suitable version is installed as a system package) instead of ECL as the Common Lisp implementation. [#37041](https://github.com/sagemath/sage/pull/37041)
 
 gnumake_tokenpool [#37498](https://github.com/sagemath/sage/pull/37498)
 
