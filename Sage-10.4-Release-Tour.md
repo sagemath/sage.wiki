@@ -217,6 +217,8 @@ gnumake_tokenpool [#37498](https://github.com/sagemath/sage/pull/37498)
 
 jupyter-sphinx 0.5.3. [#37637](https://github.com/sagemath/sage/pull/37637)
 
+pip 24, setuptools 69.5.1, hatchling 1.22.5, hatch_fancy_pypi_readme 24.1.0, platformdirs 4.2.0, packaging 24.0, trove_classifiers 2024.4.10, wheel 0.43.0. [#37277](https://github.com/sagemath/sage/pull/37277)
+
 For a list of all packages and their versions, see
 * https://repology.org/projects/?inrepo=sagemath_develop
 
