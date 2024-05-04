@@ -193,7 +193,7 @@ See the Developer Guide section on [modularized doctesting](https://doc.sagemath
 
 Our GH Actions running on every release now build platform-independent wheels for the distribution packages [sagemath-environment](https://pypi.org/project/sagemath-environment/10.4b5/#files), [sage-setup](https://pypi.org/project/sage-setup/10.4b5/#files), [sage-sws2rst](https://pypi.org/project/sage-sws2rst/10.4b5/#files). For the modularized distributions [sagemath-objects](https://pypi.org/project/sagemath-objects/10.4b5/#files) and [sagemath-categories](https://pypi.org/project/sagemath-categories/10.4b5/#files), for which we provide platform wheels, macOS arm64 wheels are now additionally built. [#37099](https://github.com/sagemath/sage/pull/37099) [#37503](https://github.com/sagemath/sage/pull/37503)
 
-## Modernized package metadata
+### Modernized package metadata
 
 [#36951](https://github.com/sagemath/sage/pull/36951)
 
@@ -217,10 +217,18 @@ gnumake_tokenpool [#37498](https://github.com/sagemath/sage/pull/37498)
 
 jupyter-sphinx 0.5.3. [#37637](https://github.com/sagemath/sage/pull/37637)
 
-pip 24, setuptools 69.5.1, hatchling 1.22.5, hatch_fancy_pypi_readme 24.1.0, platformdirs 4.2.0, packaging 24.0, trove_classifiers 2024.4.10, wheel 0.43.0. [#37277](https://github.com/sagemath/sage/pull/37277)
+The Sage distribution now builds wheels of Python packages using `build`, version 1.2.1, which has been made a standard package. Other Python build and packaging tools upgraded include: pip 24, setuptools 69.5.1, hatchling 1.22.5, hatch_fancy_pypi_readme 24.1.0, platformdirs 4.2.0, packaging 24.0, trove_classifiers 2024.4.10, wheel 0.43.0. [#35618](https://github.com/sagemath/sage/pull/35618) [#37277](https://github.com/sagemath/sage/pull/37277) [#37300](https://github.com/sagemath/sage/pull/37300)
 
 For a list of all packages and their versions, see
 * https://repology.org/projects/?inrepo=sagemath_develop
+
+## Deprecations
+
+Classes `sage.groups.old.Group` [#37449](https://github.com/sagemath/sage/pull/37449), `sage.rings.ring.CommutativeAlgebra` [#37464](https://github.com/sagemath/sage/pull/37464)
+
+Functions `is_Cone`, `is_Polyhedron`, `is_LatticePolytope` [#37057](https://github.com/sagemath/sage/pull/37057)
+
+Previously deprecated functionality has been removed in [#37855](https://github.com/sagemath/sage/pull/37855) [#37856](https://github.com/sagemath/sage/pull/37856) [#37868](https://github.com/sagemath/sage/pull/37868) [#37870](https://github.com/sagemath/sage/pull/37870)
 
 
 ## Availability of Sage 10.4 and installation help
