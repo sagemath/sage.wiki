@@ -228,7 +228,7 @@ Classes `sage.groups.old.Group` [#37449](https://github.com/sagemath/sage/pull/3
 
 Functions `is_Cone`, `is_Polyhedron`, `is_LatticePolytope` [#37057](https://github.com/sagemath/sage/pull/37057)
 
-Previously deprecated functionality has been removed in [#37855](https://github.com/sagemath/sage/pull/37855) [#37856](https://github.com/sagemath/sage/pull/37856) [#37868](https://github.com/sagemath/sage/pull/37868) [#37870](https://github.com/sagemath/sage/pull/37870)
+Previously deprecated functionality has been removed in [#37722](https://github.com/sagemath/sage/pull/37722) [#37855](https://github.com/sagemath/sage/pull/37855) [#37856](https://github.com/sagemath/sage/pull/37856) [#37868](https://github.com/sagemath/sage/pull/37868) [#37870](https://github.com/sagemath/sage/pull/37870)
 
 
 ## Availability of Sage 10.4 and installation help
