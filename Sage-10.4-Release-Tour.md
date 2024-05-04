@@ -48,7 +48,7 @@ Jordan decomposition of a matrix and is_semisimple() test [#37710](https://githu
 
 Tensor products of combinatorial free modules now have a functorial construction. [#37451](https://github.com/sagemath/sage/pull/37451)
 
-Free modules of finite rank (defined in `sage.tensor`) have also seen a few improvements:
+Free modules of finite rank without distinguished basis (defined in `sage.tensor`) have also seen a few improvements:
 - `FiniteRankFreeModule.isomorphism_with_fixed_basis` now gives an instance of the new class `SetIsomorphism`, and its inverse is defined. [#37512](https://github.com/sagemath/sage/pull/37512)
 - The new method `FiniteRankFreeModuleMorphism.display` shows the matrix with rows and columns decorated with the names of the basis elements. [#37825](https://github.com/sagemath/sage/pull/37825)
 - `FreeModuleAutomorphism` now has more methods providing invariants. [#37826](https://github.com/sagemath/sage/pull/37826)
