@@ -157,7 +157,7 @@ The annotations of doctest failures in the "Files changed" tab become available 
 
 ### Automatic PR size labeler
 
-[#37262](https://github.com/sagemath/sage/pull/37262)
+The size of our pull requests is now classified by a new type of labels with the `v:` prefix (see [#37262](https://github.com/sagemath/sage/pull/37262))
 
 ### Linking to external package documentation
 
