@@ -123,11 +123,12 @@ The Reference Manual in HTML format now provides links for each class, function,
 
 <img width="634" alt="Screenshot 2024-04-25 at 4 06 29 PM" src="https://github.com/sagemath/sage/assets/8345221/382e6346-67b9-4273-9828-66de8402c0d7">
 
-### Example code is now available in pure Python form
+### Tabs in EXAMPLES
+
+Example code is now available also in pure Python form, along with Sage code (and live Sage code if live doc is available), in tabs for each EXAMPLES block. [#37083](https://github.com/sagemath/sage/pull/37083)
 
 ![tabs-animation](https://github.com/sagemath/sage/assets/8345221/9085b1c8-52d9-477c-81f4-6f8e8a52539a)
 
-[#37083](https://github.com/sagemath/sage/pull/37083)
 
 ### Package list by category
 
