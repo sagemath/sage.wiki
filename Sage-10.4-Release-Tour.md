@@ -151,6 +151,10 @@ The [dependency graph](https://github.com/sagemath/sage/network/dependencies) an
 
 Greek [#37198](https://github.com/sagemath/sage/pull/37198)
 
+### Documentation server for JupyterLab
+
+If the Sage documentation has been built locally, `sage -n jupyterlab` now launches a documentation server that makes the documentation available within JupyterLab. [#34794](https://github.com/sagemath/sage/issues/34794)
+
 ## New developer tools
 
 Please read our [updated Sage Developer Guide](https://deploy-livedoc--sagemath.netlify.app/html/en/developer/index.html). [#30201](https://github.com/sagemath/sage/issues/30201) [#37399](https://github.com/sagemath/sage/pull/37399) [#37401](https://github.com/sagemath/sage/pull/37401)  [#37444](https://github.com/sagemath/sage/pull/37444) [#37485](https://github.com/sagemath/sage/pull/37485) [#37487](https://github.com/sagemath/sage/pull/37487) [#37508](https://github.com/sagemath/sage/pull/37508)
@@ -215,9 +219,15 @@ For now a string of the form `pkg:pypi/DISTRO-NAME` is simply a nickname for the
 
 ## Package upgrades, configuration changes, porting
 
+The LinBox suite has been upgraded to givaro 4.2.0, fflas-ffpack 2.5.0, linbox 1.7.0. [#37938](https://github.com/sagemath/sage/pull/37938)
+
+Singular has been upgraded to version 4.4.0. [#37492](https://github.com/sagemath/sage/pull/37492) [#37570](https://github.com/sagemath/sage/pull/37570)
+
 NTL has been upgraded from 11.4.3 to 11.5.1. [#37251](https://github.com/sagemath/sage/pull/37251) 
 
 SciPy has been upgrade to 1.12 ([release notes](https://scipy.github.io/devdocs/release/1.12.0-notes.html)). [#37266](https://github.com/sagemath/sage/pull/37266)
+
+Cython 3.0.10 [#37584](https://github.com/sagemath/sage/pull/37584)
 
 cypari2 2.1.5, memory_allocator 0.1.4 [#37665](https://github.com/sagemath/sage/pull/37665)
 
@@ -235,7 +245,11 @@ jupyter-sphinx 0.5.3. [#37637](https://github.com/sagemath/sage/pull/37637)
 
 gc 8.2.6 [#37249](https://github.com/sagemath/sage/pull/37249)
 
-The Sage distribution now builds wheels of Python packages using `build`, version 1.2.1, which has been made a standard package. Other Python build and packaging tools upgraded include: pip 24, setuptools 69.5.1, hatchling 1.22.5, hatch_fancy_pypi_readme 24.1.0, platformdirs 4.2.0, packaging 24.0, trove_classifiers 2024.4.10, wheel 0.43.0. [#35618](https://github.com/sagemath/sage/pull/35618) [#37277](https://github.com/sagemath/sage/pull/37277) [#37300](https://github.com/sagemath/sage/pull/37300)
+The Sage distribution now builds wheels of Python packages using `build`, version 1.2.1, which has been made a standard package. Other Python build and packaging tools upgraded include: `pip` 24, `setuptools` 69.5.1, `hatchling` 1.22.5, `hatch_fancy_pypi_readme` 24.1.0, `platformdirs` 4.2.0, `packaging` 24.0, `trove_classifiers` 2024.4.10, `wheel` 0.43.0. [#35618](https://github.com/sagemath/sage/pull/35618) [#37277](https://github.com/sagemath/sage/pull/37277) [#37300](https://github.com/sagemath/sage/pull/37300)
+
+GCC 14.x is now accepted from the system. [#37537](https://github.com/sagemath/sage/pull/37537) [#37646](https://github.com/sagemath/sage/pull/37646)
+
+Sage continues to support system Python installations of versions 3.9.x to 3.12.x. The version of Python that is installed when no suitable system Python is available has been updated to 3.11.8. [#37914](https://github.com/sagemath/sage/pull/37914)
 
 For a list of all packages and their versions, see
 * https://repology.org/projects/?inrepo=sagemath_develop
