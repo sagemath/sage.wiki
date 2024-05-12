@@ -174,6 +174,8 @@ The Build&Test workflow, automatically run on every pull request, now gives a mu
 
 The annotations of doctest failures in the "Files changed" tab become available when the run of the whole testsuite (`sage -t --long`) has been completed. Crashes during doctests, for example segmentation faults, are now annotated in the source code as well. [#37738](https://github.com/sagemath/sage/pull/37738)
 
+The "CI Fix" mechanism has been switched from the "p: blocker" label to the new "p: CI Fix" label. [#37950](https://github.com/sagemath/sage/pull/37950)
+
 ### Automatic PR size labeler
 
 The size of our pull requests is now classified by a new type of labels with the `v:` prefix (see [#37262](https://github.com/sagemath/sage/pull/37262))
