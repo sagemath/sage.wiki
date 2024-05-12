@@ -54,14 +54,19 @@ Tensor products of combinatorial free modules now have a functorial construction
 Free modules of finite rank without distinguished basis (defined in `sage.tensor`) have also seen a few improvements:
 - `FiniteRankFreeModule.isomorphism_with_fixed_basis` now gives an instance of the new class `SetIsomorphism`, and its inverse is defined. [#37512](https://github.com/sagemath/sage/pull/37512)
 - The new method `FiniteRankFreeModuleMorphism.display` shows the matrix with rows and columns decorated with the names of the basis elements. [#37825](https://github.com/sagemath/sage/pull/37825)
-- `FreeModuleAutomorphism` now has more methods providing invariants. [#37826](https://github.com/sagemath/sage/pull/37826)
-
+- `FreeModuleAutomorphism` and `FiniteRankFreeModuleEndomorphism` (a new subclass of `FiniteRankFreeModuleMorphism`) now define more methods providing invariants `det`, `charpoly`, `fcp`, `trace`, etc. [#37826](https://github.com/sagemath/sage/pull/37826), delegating to the methods of the representing matrices in some basis [#37831](https://github.com/sagemath/sage/pull/37831)
 
 ## Matroids
 
 Add matroid method `relabel` [#37775](https://github.com/sagemath/sage/pull/37775)
 
 `LinearMatroid.representation` now supports constructing a free module morphism instead of a matrix. [#37692](https://github.com/sagemath/sage/pull/37692)
+
+Performance improvements in `GraphicMatroid` [#37839](https://github.com/sagemath/sage/pull/37839)
+
+## Polyhedral geometry
+
+Maximal angles between convex cones [#37854](https://github.com/sagemath/sage/pull/37854)
 
 
 ## Arithmetic geometry
@@ -228,6 +233,8 @@ gnumake_tokenpool [#37498](https://github.com/sagemath/sage/pull/37498)
 
 jupyter-sphinx 0.5.3. [#37637](https://github.com/sagemath/sage/pull/37637)
 
+gc 8.2.6 [#37249](https://github.com/sagemath/sage/pull/37249)
+
 The Sage distribution now builds wheels of Python packages using `build`, version 1.2.1, which has been made a standard package. Other Python build and packaging tools upgraded include: pip 24, setuptools 69.5.1, hatchling 1.22.5, hatch_fancy_pypi_readme 24.1.0, platformdirs 4.2.0, packaging 24.0, trove_classifiers 2024.4.10, wheel 0.43.0. [#35618](https://github.com/sagemath/sage/pull/35618) [#37277](https://github.com/sagemath/sage/pull/37277) [#37300](https://github.com/sagemath/sage/pull/37300)
 
 For a list of all packages and their versions, see
@@ -237,9 +244,9 @@ For a list of all packages and their versions, see
 
 Classes `sage.groups.old.Group` [#37449](https://github.com/sagemath/sage/pull/37449), `sage.rings.ring.CommutativeAlgebra` [#37464](https://github.com/sagemath/sage/pull/37464)
 
-Functions `is_Cone`, `is_Polyhedron`, `is_LatticePolytope` [#37057](https://github.com/sagemath/sage/pull/37057)
+Functions `is_Cone`, `is_Polyhedron`, `is_LatticePolytope` [#37057](https://github.com/sagemath/sage/pull/37057), `is_Monoid`, `is_FreeMonoid`, `is_FreeAbelianMonoid` [#37897](https://github.com/sagemath/sage/pull/37897)
 
-Previously deprecated functionality has been removed in [#37722](https://github.com/sagemath/sage/pull/37722) [#37855](https://github.com/sagemath/sage/pull/37855) [#37856](https://github.com/sagemath/sage/pull/37856) [#37868](https://github.com/sagemath/sage/pull/37868) [#37870](https://github.com/sagemath/sage/pull/37870)
+Previously deprecated functionality has been removed in [#37722](https://github.com/sagemath/sage/pull/37722) [#37855](https://github.com/sagemath/sage/pull/37855) [#37856](https://github.com/sagemath/sage/pull/37856) [#37867](https://github.com/sagemath/sage/pull/37867) [#37868](https://github.com/sagemath/sage/pull/37868) [#37869](https://github.com/sagemath/sage/pull/37869) [#37870](https://github.com/sagemath/sage/pull/37870)
 
 
 ## Availability of Sage 10.4 and installation help
