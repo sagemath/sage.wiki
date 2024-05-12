@@ -201,6 +201,13 @@ Our GH Actions running on every release now build platform-independent wheels fo
 
 [#36951](https://github.com/sagemath/sage/pull/36951)
 
+### Improvements to `sage --package create --pypi`
+
+It is now possible to refer to Python packages via their PURL (see [draft PEP 725](https://peps.python.org/pep-0725/#concrete-package-specification-through-purl)) instead of their SPKG name. 
+For now a string of the form `pkg:pypi/DISTRO-NAME` is simply a nickname for the (unique) SPKG that has DISTRO-NAME in their `version_requirements.txt` or `requirements.txt` file. The scheme can also be omitted: `pypi/DISTRO-NAME` also works. We also map `pkg:generic/PACKAGE-NAME` to `PACKAGE_NAME`. [#37500](https://github.com/sagemath/sage/pull/37500)
+
+`sage --package create --pypi` now also fills `dependencies` from the PyPI metadata of wheel packages. When some of the Python dependencies obtained in this way do not have SPKGs yet, they are also automatically created. [#37500](https://github.com/sagemath/sage/pull/37500)
+
 ## Package upgrades, configuration changes, porting
 
 NTL has been upgraded from 11.4.3 to 11.5.1. [#37251](https://github.com/sagemath/sage/pull/37251) 
@@ -237,7 +244,7 @@ Previously deprecated functionality has been removed in [#37722](https://github.
 
 ## Availability of Sage 10.4 and installation help
 
-The Sage 10.4 release cycle started in March 2024. The first development release, 10.4.beta0, was tagged on 2024-03-25. The current development release is 10.4.beta5, tagged on 2024-05-02.
+The Sage 10.4 release cycle started in March 2024. The first development release, 10.4.beta0, was tagged on 2024-03-25. The current development release is 10.4.beta6, tagged on 2024-05-12.
 
 **Please read our updated [Sage Installation Guide](https://deploy-livedoc--sagemath.netlify.app/html/en/installation/index.html).** [#37184](https://github.com/sagemath/sage/pull/37184) [#37309](https://github.com/sagemath/sage/pull/37309) [#37411](https://github.com/sagemath/sage/pull/37411)
 
