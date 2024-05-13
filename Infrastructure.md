@@ -95,7 +95,6 @@ Please mark which services still need to find a new home, with the system requir
 * available urls: http://aleph.sagemath.org, https://sagecell.sagemath.org
 
 ## wiki.sagemath.org
-* purpose: the wiki you are reading!
 * [#33725](https://github.com/sagemath/sage/issues/33725): Migrate wiki.sagemath.org to more suitable places
 * hosted at: [LIPN (CS lab)](https://lipn.univ-paris13.fr/), University Paris North (Villetaneuse)
 * contact: sagemath-admins@googlegroups.com
