@@ -147,6 +147,7 @@ mkoeppe@math.ucdavis.edu
 
 ## Project governance
 
+see also https://github.com/sagemath/sage/wiki/Infrastructure
 
 ### TODO: Describe the Maintainers role: Duties, privileges, appointment procedure
 
