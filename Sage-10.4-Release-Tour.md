@@ -143,7 +143,6 @@ Example code is now available also in pure Python form, along with Sage code (an
 
 ![tabs-animation](https://github.com/sagemath/sage/assets/8345221/9085b1c8-52d9-477c-81f4-6f8e8a52539a)
 
-
 ### Package list by category
 
 The package lists in the Reference Manual have been reorganized by categories. [#37315](https://github.com/sagemath/sage/pull/37315)
@@ -162,7 +161,8 @@ Greek [#37198](https://github.com/sagemath/sage/pull/37198)
 
 ### Documentation server for JupyterLab
 
-If the Sage documentation has been built locally, `sage -n jupyterlab` now launches a documentation server that makes the documentation available within JupyterLab. [#34794](https://github.com/sagemath/sage/issues/34794)
+If the Sage documentation has been built locally, `sage -n jupyterlab` now launches a documentation server that makes the documentation available in the Help menu within JupyterLab. Otherwise the online official documentation http://doc.sagemath.org is used instead. [#37878](https://github.com/sagemath/sage/pull/37878)
+
 
 ## New developer tools
 
