@@ -58,9 +58,9 @@ Free modules of finite rank without distinguished basis (defined in `sage.tensor
 
 ## Matroids
 
-Add matroid method `relabel` [#37775](https://github.com/sagemath/sage/pull/37775)
+Matroids got `relabel` method. [#37775](https://github.com/sagemath/sage/pull/37775)
 
-`LinearMatroid.representation` now supports constructing a free module morphism instead of a matrix, and the `Matroid` constructor accepts such morphisms as input. [#37692](https://github.com/sagemath/sage/pull/37692), [#37940](https://github.com/sagemath/sage/pull/37940)
+`LinearMatroid.representation` now supports constructing a free module morphism instead of a matrix, and the `Matroid` constructor accepts such morphisms as input. [#37692](https://github.com/sagemath/sage/pull/37692) [#37940](https://github.com/sagemath/sage/pull/37940)
 ```sage
 sage: M = matroids.catalog.Fano()
 sage: A = M.representation(order=True); A
@@ -71,7 +71,7 @@ sage: Matroid(A)
 Binary matroid of rank 3 on 7 elements, type (3, 0)
 ```
 
-Performance improvements in `GraphicMatroid` [#37839](https://github.com/sagemath/sage/pull/37839)
+We improved performance of `GraphicMatroid`. [#37839](https://github.com/sagemath/sage/pull/37839)
 
 ## Polyhedral geometry
 
