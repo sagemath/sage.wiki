@@ -161,7 +161,7 @@ Greek [#37198](https://github.com/sagemath/sage/pull/37198)
 
 ### Documentation server for JupyterLab
 
-If the Sage documentation has been built locally, `sage -n jupyterlab` now launches a documentation server that makes the documentation available in the Help menu within JupyterLab. Otherwise the online official documentation http://doc.sagemath.org is used instead. [#37878](https://github.com/sagemath/sage/pull/37878)
+If the Sage documentation has been built locally, `sage -n jupyterlab` now launches a documentation server that makes the documentation available in the Help menu in JupyterLab. Otherwise the online official documentation http://doc.sagemath.org is used as before. [#37878](https://github.com/sagemath/sage/pull/37878)
 
 
 ## New developer tools
