@@ -157,7 +157,7 @@ The [dependency graph](https://github.com/sagemath/sage/network/dependencies) an
 
 ### Translations
 
-Greek [#37198](https://github.com/sagemath/sage/pull/37198)
+["Καλώς ήρθατε στο Sage"](https://deploy-livedoc--sagemath.netlify.app/html/el/a_tour_of_sage/) a Greek version of "A Tour of Sage" was added to our documentation. [#37198](https://github.com/sagemath/sage/pull/37198)
 
 ### Documentation server for JupyterLab
 
