@@ -199,27 +199,7 @@ Linking to Sage repository files has been standardized using the new Sphinx role
 
 ### Modularization changes
 
-Guided by the technical constraints outlined in the June 2023 sage-devel post [Modularization project: IV. The rules](https://groups.google.com/g/sage-devel/c/ozh-7ZZ848s), we define distribution packages (pip-installable packages) **sagemath-{brial, combinat, eclib, flint, gap, giac, glpk, graphs, groups, homfly, lcalc, libbraiding, libecm, linbox, modules, mpmath, ntl, pari, plot, polyhedra, schemes, singular, standard-no-symbolics, symbolics}**.
-
-Most source files of the Sage library now carry `# sage_setup: distribution` directives, which indicate which distribution package will ship this source file. [#36964](https://github.com/sagemath/sage/pull/36964)
-
-As most of the tests of the Sage library are doctests that refer to the bindings in the `sage.all` namespace, we have created files that provide the top level namespaces for doctesting the modularized distribution packages. [#36676](https://github.com/sagemath/sage/pull/36676)
-
-For example, the namespace package `sage.misc` is filled by modules from several distribution packages, so we use modules named:
-- [src/sage/misc/all__sagemath_environment.py](https://github.com/sagemath/sage/blob/develop/src/sage/misc/all__sagemath_environment.py)
-- [src/sage/misc/all__sagemath_objects.py](https://github.com/sagemath/sage/blob/develop/src/sage/misc/all__sagemath_objects.py)
-- [src/sage/misc/all__sagemath_repl.py](https://github.com/sagemath/sage/blob/develop/src/sage/misc/all__sagemath_repl.py)
-- etc.
-
-The file `src/sage/misc/all.py` imports `*` from these modules.
-
-See the Developer Guide section on [modularized doctesting](https://doc.sagemath.org/html/en/developer/packaging_sage_library.html#testing-distribution-packages) for more information.
-
 Our GH Actions running on every release now build platform-independent wheels for the distribution packages [sagemath-environment](https://pypi.org/project/sagemath-environment/10.4b5/#files), [sage-setup](https://pypi.org/project/sage-setup/10.4b5/#files), [sage-sws2rst](https://pypi.org/project/sage-sws2rst/10.4b5/#files). For the modularized distributions [sagemath-objects](https://pypi.org/project/sagemath-objects/10.4b5/#files) and [sagemath-categories](https://pypi.org/project/sagemath-categories/10.4b5/#files), for which we provide platform wheels, macOS arm64 wheels are now additionally built. [#37099](https://github.com/sagemath/sage/pull/37099) [#37503](https://github.com/sagemath/sage/pull/37503)
-
-### Modernized package metadata
-
-[#36951](https://github.com/sagemath/sage/pull/36951)
 
 ### Improvements to `sage --package create --pypi`
 
