@@ -278,7 +278,6 @@ Sage builds successfully on the following platforms:
   * **ubuntu**-bionic-gcc_8
   * **debian**-bullseye
 * **macOS (Intel)** (x86_64) - with [Homebrew](https://brew.sh/) or without
-  * macOS 11.x (Big Sur)
   * macOS 12.x (Monterey)
   * macOS 13.x (Ventura)
   * macOS 14.x (Sonoma)
