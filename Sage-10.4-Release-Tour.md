@@ -244,6 +244,8 @@ GCC 14.x is now accepted from the system. The `gcc`/`gfortran` packages have bee
 
 Sage continues to support system Python installations of versions 3.9.x to 3.12.x. The version of Python that is installed when no suitable system Python is available has been updated to 3.11.8. [#37914](https://github.com/sagemath/sage/pull/37914)
 
+Sage now uses cryptographically secure SHA-256 hashes for authenticating downloaded upstream tarballs. [#37726](https://github.com/sagemath/sage/pull/37726)
+
 For a list of all packages and their versions, see
 * https://repology.org/projects/?inrepo=sagemath_develop
 
