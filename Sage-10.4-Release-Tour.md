@@ -220,10 +220,6 @@ NTL has been upgraded from 11.4.3 to 11.5.1. [#37251](https://github.com/sagemat
 
 SciPy has been upgraded to 1.12 ([release notes](https://scipy.github.io/devdocs/release/1.12.0-notes.html)). [#37266](https://github.com/sagemath/sage/pull/37266)
 
-Cython 3.0.10 [#37584](https://github.com/sagemath/sage/pull/37584)
-
-cypari2 2.1.5, memory_allocator 0.1.4 [#37665](https://github.com/sagemath/sage/pull/37665)
-
 FLINT has been upgraded to 3.1.3. The new optional package [python_flint](https://github.com/flintlib/python-flint) provides alternative bindings to the FLINT library. We have added it as preparation for an upgrade of SymPy. [#37203](https://github.com/sagemath/sage/pull/37203) [https://github.com/sagemath/sage/pull/37224](#37224)
 
 The SCIP Optimization Suite has been updated to version 9. This includes updates of `scip` to 9, `scip_sdp` to 4.4, `soplex` to 7, `papilo` to 2.2, PySCIPOpt to 5, and of the dependency `onetbb` to 2021.11. [#37392](https://github.com/sagemath/sage/pull/37392) [#37494](https://github.com/sagemath/sage/pull/37494)
@@ -238,11 +234,23 @@ jupyter-sphinx 0.5.3. [#37637](https://github.com/sagemath/sage/pull/37637)
 
 gc 8.2.6 [#37249](https://github.com/sagemath/sage/pull/37249)
 
-The Sage distribution now builds wheels of Python packages using `build`, version 1.2.1, which has been made a standard package. Other Python build and packaging tools upgraded include: `pip` 24, `setuptools` 69.5.1, `hatchling` 1.22.5, `hatch_fancy_pypi_readme` 24.1.0, `platformdirs` 4.2.0, `packaging` 24.0, `trove_classifiers` 2024.4.10, `wheel` 0.43.0. [#35618](https://github.com/sagemath/sage/pull/35618) [#37277](https://github.com/sagemath/sage/pull/37277) [#37300](https://github.com/sagemath/sage/pull/37300)
+### GCC
 
 GCC 14.x is now accepted from the system. The `gcc`/`gfortran` packages have been upgraded from 12.3.0 to 13.2.0. [#37537](https://github.com/sagemath/sage/pull/37537) [#37646](https://github.com/sagemath/sage/pull/37646) [#38008](https://github.com/sagemath/sage/pull/38008)
 
+### Python and Cython
+
 Sage continues to support system Python installations of versions 3.9.x to 3.12.x. The version of Python that is installed when no suitable system Python is available has been updated to 3.11.8. [#37914](https://github.com/sagemath/sage/pull/37914)
+
+The Sage distribution now builds wheels of Python packages using `build`, version 1.2.1, which has been made a standard package. Other Python build and packaging tools upgraded include: `pip` 24, `setuptools` 69.5.1, `hatchling` 1.22.5, `hatch_fancy_pypi_readme` 24.1.0, `platformdirs` 4.2.0, `packaging` 24.0, `trove_classifiers` 2024.4.10, `wheel` 0.43.0. [#35618](https://github.com/sagemath/sage/pull/35618) [#37277](https://github.com/sagemath/sage/pull/37277) [#37300](https://github.com/sagemath/sage/pull/37300)
+
+`configure --disable-editable` now implies `--enable-wheels`; Sage no longer supports the outdated, `distutils`-style direct installation of the Sage library in `site-packages`. [#37973](https://github.com/sagemath/sage/pull/37973)
+
+Cython has been upgraded to 3.0.10. [#37584](https://github.com/sagemath/sage/pull/37584)
+
+cypari2 2.1.5, memory_allocator 0.1.4 [#37665](https://github.com/sagemath/sage/pull/37665)
+
+### More details
 
 Sage now uses cryptographically secure SHA-256 hashes for authenticating downloaded upstream tarballs. [#37726](https://github.com/sagemath/sage/pull/37726)
 
