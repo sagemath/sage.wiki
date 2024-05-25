@@ -212,7 +212,7 @@ For now a string of the form `pkg:pypi/DISTRO-NAME` is simply a nickname for the
 
 ## Package upgrades, configuration changes, porting
 
-The LinBox suite has been upgraded to givaro 4.2.0, fflas-ffpack 2.5.0, linbox 1.7.0. [#37938](https://github.com/sagemath/sage/pull/37938)
+The LinBox suite has been upgraded to givaro 4.2.0, fflas-ffpack 2.5.0, linbox 1.7.0. [#37938](https://github.com/sagemath/sage/pull/37938) [#38020](https://github.com/sagemath/sage/pull/38020) [#38025](https://github.com/sagemath/sage/pull/38025)
 
 Singular has been upgraded to version 4.4.0. [#37492](https://github.com/sagemath/sage/pull/37492) [#37570](https://github.com/sagemath/sage/pull/37570)
 
