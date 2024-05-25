@@ -286,9 +286,6 @@ Sage builds successfully on the following platforms:
   * **archlinux**
   * **gentoo**
   * **opensuse**-{[15.5](https://doc.opensuse.org/release-notes/x86_64/openSUSE/Leap/15.5/)-gcc_11-python3.11, [tumbleweed](https://get.opensuse.org/tumbleweed/)}
-* **Linux 32-bit** (i386/i686)
-  * **ubuntu**-bionic-gcc_8
-  * **debian**-bullseye
 * **macOS (Intel)** (x86_64) - with [Homebrew](https://brew.sh/) or without
   * macOS 12.x (Monterey)
   * macOS 13.x (Ventura)
@@ -306,6 +303,8 @@ Support of `ubuntu-trusty` and `debian-buster` has been dropped, as the platform
 ### Known problems and workarounds
 
 On ubuntu-mantic, the Maxima package may fail to build when system ECL is in use. Workaround: Use `./configure --without-system-ecl` [#36672](https://github.com/sagemath/sage/issues/36672)
+
+On 32-bit Linux platforms (i386/i686), the build of LinBox fails. [#38000](https://github.com/sagemath/sage/issues/38000)
 
 OpenJPEG 2.5.1 is broken and leads to a build failure in Pillow. Upgrade OpenJPEG to 2.5.2 or use [#37505](https://github.com/sagemath/sage/pull/37505) as a workaround.
 
