@@ -216,13 +216,13 @@ Singular has been upgraded to version 4.4.0. [#37492](https://github.com/sagemat
 
 NTL has been upgraded from 11.4.3 to 11.5.1. [#37251](https://github.com/sagemath/sage/pull/37251) 
 
-SciPy has been upgrade to 1.12 ([release notes](https://scipy.github.io/devdocs/release/1.12.0-notes.html)). [#37266](https://github.com/sagemath/sage/pull/37266)
+SciPy has been upgraded to 1.12 ([release notes](https://scipy.github.io/devdocs/release/1.12.0-notes.html)). [#37266](https://github.com/sagemath/sage/pull/37266)
 
 Cython 3.0.10 [#37584](https://github.com/sagemath/sage/pull/37584)
 
 cypari2 2.1.5, memory_allocator 0.1.4 [#37665](https://github.com/sagemath/sage/pull/37665)
 
-The new optional package [python_flint](https://github.com/flintlib/python-flint) provides alternative bindings to the FLINT library. We have added it as preparation for an upgrade of SymPy. [https://github.com/sagemath/sage/pull/37224](#37224)
+FLINT has been upgraded to 3.1.3. The new optional package [python_flint](https://github.com/flintlib/python-flint) provides alternative bindings to the FLINT library. We have added it as preparation for an upgrade of SymPy. [#37203](https://github.com/sagemath/sage/pull/37203) [https://github.com/sagemath/sage/pull/37224](#37224)
 
 The SCIP Optimization Suite has been updated to version 9. This includes updates of `scip` to 9, `scip_sdp` to 4.4, `soplex` to 7, `papilo` to 2.2, PySCIPOpt to 5, and of the dependency `onetbb` to 2021.11. [#37392](https://github.com/sagemath/sage/pull/37392) [#37494](https://github.com/sagemath/sage/pull/37494)
 
