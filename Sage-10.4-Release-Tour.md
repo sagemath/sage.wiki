@@ -240,7 +240,7 @@ gc 8.2.6 [#37249](https://github.com/sagemath/sage/pull/37249)
 
 The Sage distribution now builds wheels of Python packages using `build`, version 1.2.1, which has been made a standard package. Other Python build and packaging tools upgraded include: `pip` 24, `setuptools` 69.5.1, `hatchling` 1.22.5, `hatch_fancy_pypi_readme` 24.1.0, `platformdirs` 4.2.0, `packaging` 24.0, `trove_classifiers` 2024.4.10, `wheel` 0.43.0. [#35618](https://github.com/sagemath/sage/pull/35618) [#37277](https://github.com/sagemath/sage/pull/37277) [#37300](https://github.com/sagemath/sage/pull/37300)
 
-GCC 14.x is now accepted from the system. [#37537](https://github.com/sagemath/sage/pull/37537) [#37646](https://github.com/sagemath/sage/pull/37646)
+GCC 14.x is now accepted from the system. The `gcc`/`gfortran` packages have been upgraded from 12.3.0 to 13.2.0. [#37537](https://github.com/sagemath/sage/pull/37537) [#37646](https://github.com/sagemath/sage/pull/37646) [#38008](https://github.com/sagemath/sage/pull/38008)
 
 Sage continues to support system Python installations of versions 3.9.x to 3.12.x. The version of Python that is installed when no suitable system Python is available has been updated to 3.11.8. [#37914](https://github.com/sagemath/sage/pull/37914)
 
@@ -269,7 +269,7 @@ The source code is available in the [Sage GitHub repository](https://github.com/
 Sage builds successfully on the following platforms:
 * **Linux 64-bit** (x86_64)
   * **ubuntu**-{[xenial](https://launchpad.net/ubuntu/xenial)-toolchain-gcc_9, [bionic](https://launchpad.net/ubuntu/bionic)-gcc_8, [focal](https://launchpad.net/ubuntu/focal), [jammy](https://launchpad.net/ubuntu/jammy),  [lunar](https://launchpad.net/ubuntu/lunar), [mantic](https://launchpad.net/ubuntu/mantic), [noble](https://launchpad.net/ubuntu/noble)} 
-  * **debian**-{[buster](https://wiki.debian.org/DebianBuster)-gcc_spkg, [bullseye](https://wiki.debian.org/DebianBullseye), [bookworm](https://wiki.debian.org/DebianBookworm), [trixie](https://wiki.debian.org/DebianTrixie), [sid](https://wiki.debian.org/DebianUnstable)}
+  * **debian**-{[bullseye](https://wiki.debian.org/DebianBullseye), [bookworm](https://wiki.debian.org/DebianBookworm), [trixie](https://wiki.debian.org/DebianTrixie), [sid](https://wiki.debian.org/DebianUnstable)}
   * **linuxmint**-{[20.1](https://www.linuxmint.com/rel_ulyssa_cinnamon_whatsnew.php), [20.2](https://linuxmint.com/rel_uma_cinnamon.php), [21](https://linuxmint.com/rel_vanessa_cinnamon.php), [21.1](https://www.linuxmint.com/rel_vera_cinnamon_whatsnew.php), [21.2](https://www.linuxmint.com/rel_victoria_cinnamon_whatsnew.php)}
   * **fedora**-{[30](https://docs.fedoraproject.org/en-US/fedora/f30/release-notes/), [31](https://docs.fedoraproject.org/en-US/fedora/f31/release-notes/), [32](https://docs.fedoraproject.org/en-US/fedora/f32/release-notes/), [33](https://docs.fedoraproject.org/en-US/fedora/f33/release-notes/), [34](https://docs.fedoraproject.org/en-US/fedora/f34/release-notes/), [35](https://docs.fedoraproject.org/en-US/fedora/f35/release-notes/), [36](https://docs.fedoraproject.org/en-US/fedora/f36/release-notes/), [37](https://docs.fedoraproject.org/en-US/fedora/f37/release-notes/), [38](https://docs.fedoraproject.org/en-US/fedora/f38/release-notes/), [39](https://docs.fedoraproject.org/en-US/fedora/f39/release-notes/), [40](https://docs.fedoraproject.org/en-US/fedora/latest/release-notes/)}
   * **centos**-{7-devtoolset-gcc_11, [stream-8](https://www.centos.org/centos-stream/)-python3.9, [stream-9](https://www.centos.org/centos-stream/)-python3.9}
@@ -291,7 +291,7 @@ You can also [build Sage on top of conda-forge](https://doc.sagemath.org/html/en
 
 **Sage 10.x does not support Cygwin; use Windows Subsystem for Linux instead.** The support code for Cygwin was removed in the Sage 10.3 development cycle. Users on Windows 10 and 11 should migrate to using [WSL as described in our installation guide](https://doc.sagemath.org/html/en/installation//index.html#windows). A convenient way to use such an installation of Sage is via VS Code's Dev Containers or WSL remote.
 
-Support of `ubuntu-trusty` has been dropped, as the platform has reached its end of life. [#37351](https://github.com/sagemath/sage/pull/37351)
+Support of `ubuntu-trusty` and `debian-buster` has been dropped, as the platforms have reached their end of life. [#37351](https://github.com/sagemath/sage/pull/37351) [#38008](https://github.com/sagemath/sage/pull/38008)
 
 ### Known problems and workarounds
 
