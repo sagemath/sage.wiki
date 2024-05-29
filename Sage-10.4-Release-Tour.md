@@ -59,6 +59,11 @@ Free modules of finite rank without distinguished basis (defined in `sage.tensor
 ## Matroids
 
 The `SetSystem` representation is now more informative. [#37904](https://github.com/sagemath/sage/pull/37904)
+```
+sage: M = matroids.CompleteGraphic(7)
+sage: M.bases()
+SetSystem of 16807 sets over 21 elements
+```
 
 Matroids got `relabel` method. [#37775](https://github.com/sagemath/sage/pull/37775)
 
