@@ -140,7 +140,7 @@ Group of rational points of Jacobian over Finite Field in a of size 5^2 (Hess mo
 
 ### Links to source code
 
-The Reference Manual in HTML format now provides links for each class, function, and method back to the source code on GitHub. This makes it convenient to make small edits to the docstring directly on GitHub, or just to inspect the source code. [#37589](https://github.com/sagemath/sage/pull/37589)
+The Reference Manual in HTML format now provides links for each class, function, and method back to the source code on GitHub. This makes it convenient to make small edits to the docstring directly on GitHub, or just to inspect the source code. [#37589](https://github.com/sagemath/sage/pull/37589) [#38121](https://github.com/sagemath/sage/pull/38121)
 
 <img width="634" alt="Screenshot 2024-04-25 at 4 06 29 PM" src="https://github.com/sagemath/sage/assets/8345221/382e6346-67b9-4273-9828-66de8402c0d7">
 
@@ -179,7 +179,7 @@ Please read our [updated Sage Developer Guide](https://deploy-livedoc--sagemath.
 
 The **Lint** workflow, automatically run on every pull request, now additionally runs the Python linter [Ruff](https://docs.astral.sh/ruff/). Any codestyle warnings are annotated in the "Files changed" tab. The minimal configuration used by the CI can be also used locally with `./sage -tox -e ruff-minimal` and also runs as part of the default tests in `./sage -tox`. A full configuration can be run using `./sage -tox -e ruff`. [#37453](https://github.com/sagemath/sage/pull/37453)
 
-The **Build&Test** workflow, automatically run on every pull request, now gives a much faster feedback to developers. Both the static check with Pyright and the doctests of the files changed in the PR (`sage -t --new`) now run in separate jobs, and the green checkmark or the red X are now shown within 10–20 minutes. [#36498](https://github.com/sagemath/sage/pull/36498) [#38046](https://github.com/sagemath/sage/pull/38046)
+The **Build&Test** workflow, automatically run on every pull request, now gives a much faster feedback to developers. Both the static check with Pyright and the doctests of the files changed in the PR (`sage -t --new`) now run in separate jobs, and the green checkmark or the red X are now shown within 10–20 minutes. [#36498](https://github.com/sagemath/sage/pull/36498) [#37926](https://github.com/sagemath/sage/pull/37926) [#37988](https://github.com/sagemath/sage/pull/37988) [#38046](https://github.com/sagemath/sage/pull/38046)
 
 The annotations of doctest failures in the "Files changed" tab become available when the run of the whole testsuite (`sage -t --long`) has been completed. Crashes during doctests, for example segmentation faults, are now annotated in the source code as well. [#37738](https://github.com/sagemath/sage/pull/37738)
 
@@ -239,7 +239,9 @@ gnumake_tokenpool [#37498](https://github.com/sagemath/sage/pull/37498)
 
 jupyter-sphinx 0.5.3. [#37637](https://github.com/sagemath/sage/pull/37637)
 
-gc 8.2.6 [#37249](https://github.com/sagemath/sage/pull/37249)
+gc 8.2.6, libatomic_ops 7.8.2 [#37249](https://github.com/sagemath/sage/pull/37249) [#37931](https://github.com/sagemath/sage/pull/37931)
+
+ECL 24.5.10 [#38009](https://github.com/sagemath/sage/pull/38009)
 
 ### GCC
 
@@ -261,6 +263,8 @@ cypari2 2.1.5, memory_allocator 0.1.4 [#37665](https://github.com/sagemath/sage/
 
 Sage now uses cryptographically secure SHA-256 hashes for authenticating downloaded upstream tarballs. [#37726](https://github.com/sagemath/sage/pull/37726)
 
+The optional parts of the Sage library that use the optional packages `bliss`, `coxeter3`, `mcqd`, `meataxe`, `sirocco`, `tdlib` are no longer built automatically. Please use `./configure --enable-sagemath_bliss` etc. before building, or use `./sage -i sagemath_bliss` or `make sagemath_bliss`. [#37857](https://github.com/sagemath/sage/pull/37857)
+
 For a list of all packages and their versions, see
 * https://repology.org/projects/?inrepo=sagemath_develop
 
@@ -277,13 +281,15 @@ Numerous `is_...` functions have been deprecated in favor of using either `isins
 - `is_Category`, `is_Endset`, `is_Homset`, `is_Parent`, `is_RingHomset`, `is_SimplicialComplexHomset` [#37922](https://github.com/sagemath/sage/pull/37922), 
 - `is_FGP_Module`, `is_FilteredVectorSpace`, `is_FreeQuadraticModule`, `is_FreeModule`, `is_FreeModuleHomspace`, `is_MatrixSpace`, `is_Module`, `is_VectorSpace`, `is_VectorSpaceHomspace` [#37924](https://github.com/sagemath/sage/pull/37924), 
 - `is_AffineScheme`, `is_AffineSpace`, `is_AlgebraicScheme`, `is_AmbientSpace` `is_Berkovich`, `is_Berkovich_Cp`, `is_CPRFanoToricVariety`, `is_DivisorGroup`, `is_EllipticCurve`, `is_HyperellipticCurve`,  `is_ProductProjectiveSpaces`, `is_ProjectiveSpace`, `is_QuarticCurve`, `is_Scheme`, `is_SchemeHomset`, `is_ToricVariety` [#38022](https://github.com/sagemath/sage/pull/38022)
+- `is_Automaton`, `is_FiniteStateMachine`, `is_FSMProcessIterator`, `is_FSMState`, `is_FSMTransition`, `is_Transducer` [#38032](https://github.com/sagemath/sage/pull/38032) 
+- `is_ArithmeticSubgroup`, `is_CongruenceSubgroup`, `is_DirichletGroup`, `is_Gamma`, `is_Gamma0`, `is_Gamma1`, `is_GammaH`, `is_ModularAbelianVariety`, `is_ModularFormsSpace`, `is_ModularSymbolsSpace`, `is_SL2Z` [#38035](https://github.com/sagemath/sage/pull/38035)
 
-Previously deprecated functionality has been removed. [#37722](https://github.com/sagemath/sage/pull/37722) [#37855](https://github.com/sagemath/sage/pull/37855) [#37856](https://github.com/sagemath/sage/pull/37856) [#37867](https://github.com/sagemath/sage/pull/37867) [#37868](https://github.com/sagemath/sage/pull/37868) [#37869](https://github.com/sagemath/sage/pull/37869) [#37870](https://github.com/sagemath/sage/pull/37870)
+Previously deprecated functionality has been removed. [#37722](https://github.com/sagemath/sage/pull/37722) [#37855](https://github.com/sagemath/sage/pull/37855) [#37856](https://github.com/sagemath/sage/pull/37856) [#37867](https://github.com/sagemath/sage/pull/37867) [#37868](https://github.com/sagemath/sage/pull/37868) [#37869](https://github.com/sagemath/sage/pull/37869) [#37870](https://github.com/sagemath/sage/pull/37870) [#38095](https://github.com/sagemath/sage/pull/38095) [#38099](https://github.com/sagemath/sage/pull/38099)
 
 
 ## Availability of Sage 10.4 and installation help
 
-The Sage 10.4 release cycle started in March 2024. The first development release, 10.4.beta0, was tagged on 2024-03-25. The current development release is 10.4.beta7, tagged on 2024-05-25.
+The Sage 10.4 release cycle started in March 2024. The first development release, 10.4.beta0, was tagged on 2024-03-25. The current development release is 10.4.beta8, tagged on 2024-06-01.
 
 **Please read our updated [Sage Installation Guide](https://deploy-livedoc--sagemath.netlify.app/html/en/installation/index.html).** [#37184](https://github.com/sagemath/sage/pull/37184) [#37309](https://github.com/sagemath/sage/pull/37309) [#37411](https://github.com/sagemath/sage/pull/37411)
 
