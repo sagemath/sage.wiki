@@ -181,7 +181,7 @@ The **Lint** workflow, automatically run on every pull request, now additionally
 
 The **Build&Test** workflow, automatically run on every pull request, now gives a much faster feedback to developers. Both the static check with Pyright and the doctests of the files changed in the PR (`sage -t --new`) now run in separate jobs, and the green checkmark or the red X are now shown within 10–20 minutes. [#36498](https://github.com/sagemath/sage/pull/36498) [#37926](https://github.com/sagemath/sage/pull/37926) [#37988](https://github.com/sagemath/sage/pull/37988) [#38046](https://github.com/sagemath/sage/pull/38046)
 
-The annotations of doctest failures in the "Files changed" tab become available when the run of the whole testsuite (`sage -t --long`) has been completed. Crashes during doctests, for example segmentation faults, are now annotated in the source code as well. [#37738](https://github.com/sagemath/sage/pull/37738)
+The annotations of doctest failures in the "Files changed" tab become available when the run of the whole testsuite (`sage -t --long`) has been completed. To reduce the wait, `sage -t --long` has been split into multiple parallel jobs. Crashes during doctests, for example segmentation faults, are now annotated in the source code as well. [#37738](https://github.com/sagemath/sage/pull/37738) [#38090](https://github.com/sagemath/sage/pull/38090)
 
 The "CI Fix" mechanism has been switched from the "p: blocker" label to the new "p: CI Fix" label. [#37950](https://github.com/sagemath/sage/pull/37950)
 
@@ -208,7 +208,7 @@ Linking to Sage repository files has been standardized using the new Sphinx role
 
 ### Modularization changes
 
-Our GH Actions running on every release now build platform-independent wheels for the distribution packages [sagemath-environment](https://pypi.org/project/sagemath-environment/10.4b5/#files), [sage-setup](https://pypi.org/project/sage-setup/10.4b5/#files), [sage-sws2rst](https://pypi.org/project/sage-sws2rst/10.4b5/#files). We provide platform wheels for more modularized distributions: To [sagemath-objects](https://pypi.org/project/sagemath-objects/10.4b5/#files) and [sagemath-categories](https://pypi.org/project/sagemath-categories/10.4b5/#files), we add sagemath-bliss, sagemath-coxeter3, sagemath-mcqd, and sagemath-tdlib. Also, macOS arm64 wheels are now additionally built. [#36525](https://github.com/sagemath/sage/pull/36525) [#37099](https://github.com/sagemath/sage/pull/37099) [#37503](https://github.com/sagemath/sage/pull/37503) 
+Our GH Actions running on every release now build platform-independent wheels for the distribution packages [sagemath-environment](https://pypi.org/project/sagemath-environment/10.4b5/#files), [sage-setup](https://pypi.org/project/sage-setup/10.4b5/#files), [sage-sws2rst](https://pypi.org/project/sage-sws2rst/10.4b5/#files). We provide platform wheels for more modularized distributions: To [sagemath-objects](https://pypi.org/project/sagemath-objects/10.4b5/#files) and [sagemath-categories](https://pypi.org/project/sagemath-categories/10.4b5/#files), we add sagemath-bliss, sagemath-coxeter3, sagemath-mcqd, and sagemath-tdlib. Also, macOS arm64 wheels are now additionally built. [#36525](https://github.com/sagemath/sage/pull/36525) [#37099](https://github.com/sagemath/sage/pull/37099) [#37503](https://github.com/sagemath/sage/pull/37503)
 
 ### Improvements to `sage --package create --pypi`
 
