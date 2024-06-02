@@ -235,7 +235,7 @@ For now a string of the form `pkg:pypi/DISTRO-NAME` is simply a nickname for the
 
 `sage --package create --pypi` now also fills `dependencies` from the PyPI metadata of wheel packages. When some of the Python dependencies obtained in this way do not have SPKGs yet, they are also automatically created. [#37500](https://github.com/sagemath/sage/pull/37500)
 
-## Package upgrades, configuration changes, porting
+## Package upgrades
 
 The LinBox suite has been upgraded to givaro 4.2.0, fflas-ffpack 2.5.0, linbox 1.7.0. [#37938](https://github.com/sagemath/sage/pull/37938) [#38020](https://github.com/sagemath/sage/pull/38020) [#38025](https://github.com/sagemath/sage/pull/38025)
 
@@ -261,17 +261,11 @@ gc 8.2.6, libatomic_ops 7.8.2 [#37249](https://github.com/sagemath/sage/pull/372
 
 ECL 24.5.10 [#38009](https://github.com/sagemath/sage/pull/38009)
 
-### GCC
-
-GCC 14.x is now accepted from the system. The `gcc`/`gfortran` packages have been upgraded from 12.3.0 to 13.2.0. [#37537](https://github.com/sagemath/sage/pull/37537) [#37646](https://github.com/sagemath/sage/pull/37646) [#38008](https://github.com/sagemath/sage/pull/38008)
-
 ### Python and Cython
 
 Sage continues to support system Python installations of versions 3.9.x to 3.12.x. The version of Python that is installed when no suitable system Python is available has been updated to 3.11.8. [#37914](https://github.com/sagemath/sage/pull/37914)
 
 The Sage distribution now builds wheels of Python packages using `build`, version 1.2.1, which has been made a standard package. Other Python build and packaging tools upgraded include: `pip` 24, `setuptools` 69.5.1, `hatchling` 1.22.5, `hatch_fancy_pypi_readme` 24.1.0, `platformdirs` 4.2.0, `packaging` 24.0, `trove_classifiers` 2024.4.10, `wheel` 0.43.0. [#35618](https://github.com/sagemath/sage/pull/35618) [#37277](https://github.com/sagemath/sage/pull/37277) [#37300](https://github.com/sagemath/sage/pull/37300)
-
-`configure --disable-editable` now implies `--enable-wheels`; Sage no longer supports the outdated, `distutils`-style direct installation of the Sage library in `site-packages`. [#37973](https://github.com/sagemath/sage/pull/37973)
 
 Cython has been upgraded to 3.0.10. [#37584](https://github.com/sagemath/sage/pull/37584)
 
@@ -280,8 +274,6 @@ cypari2 2.1.5, memory_allocator 0.1.4 [#37665](https://github.com/sagemath/sage/
 ### More details
 
 Sage now uses cryptographically secure SHA-256 hashes for authenticating downloaded upstream tarballs. [#37726](https://github.com/sagemath/sage/pull/37726)
-
-The optional parts of the Sage library that use the optional packages `bliss`, `coxeter3`, `mcqd`, `meataxe`, `sirocco`, `tdlib` are no longer built automatically. Please use `./configure --enable-sagemath_bliss` etc. before building, or use `./sage -i sagemath_bliss` or `make sagemath_bliss`. [#37857](https://github.com/sagemath/sage/pull/37857)
 
 For a list of all packages and their versions, see
 * https://repology.org/projects/?inrepo=sagemath_develop
@@ -335,9 +327,17 @@ Sage builds successfully on the following platforms:
 
 You can also [build Sage on top of conda-forge](https://doc.sagemath.org/html/en/installation/conda.html) on Linux and macOS.
 
-**Sage 10.x does not support Cygwin; use Windows Subsystem for Linux instead.** The support code for Cygwin was removed in the Sage 10.3 development cycle. Users on Windows 10 and 11 should migrate to using [WSL as described in our installation guide](https://doc.sagemath.org/html/en/installation//index.html#windows). A convenient way to use such an installation of Sage is via VS Code's Dev Containers or WSL remote.
+### Configuration changes
+
+`configure --disable-editable` now implies `--enable-wheels`; Sage no longer supports the outdated, `distutils`-style direct installation of the Sage library in `site-packages`. [#37973](https://github.com/sagemath/sage/pull/37973)
+
+The optional parts of the Sage library that use the optional packages `bliss`, `coxeter3`, `mcqd`, `meataxe`, `sirocco`, `tdlib` are no longer built automatically. Please use `./configure --enable-sagemath_bliss` etc. before building, or use `./sage -i sagemath_bliss` or `make sagemath_bliss`. [#37857](https://github.com/sagemath/sage/pull/37857)
 
 Support of `ubuntu-trusty` and `debian-buster` has been dropped, as the platforms have reached their end of life. [#37351](https://github.com/sagemath/sage/pull/37351) [#38008](https://github.com/sagemath/sage/pull/38008)
+
+Support for `fedora-40` has been added, as GCC 14.x is now accepted from the system. The `gcc`/`gfortran` packages have been upgraded from 12.3.0 to 13.2.0. [#37537](https://github.com/sagemath/sage/pull/37537) [#37646](https://github.com/sagemath/sage/pull/37646) [#38008](https://github.com/sagemath/sage/pull/38008)
+
+**Sage 10.x does not support Cygwin; use Windows Subsystem for Linux instead.** The support code for Cygwin was removed in the Sage 10.3 development cycle. Users on Windows 10 and 11 should migrate to using [WSL as described in our installation guide](https://doc.sagemath.org/html/en/installation//index.html#windows). A convenient way to use such an installation of Sage is via VS Code's Dev Containers or WSL remote.
 
 ### Known problems and workarounds
 
