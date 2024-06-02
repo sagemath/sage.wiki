@@ -136,6 +136,24 @@ sage: G
 Group of rational points of Jacobian over Finite Field in a of size 5^2 (Hess model)
 ```
 
+## Modular forms
+
+Rings of Drinfeld modular forms of any ranks for the full modular group $\mathrm{GL}_r(\mathbb{F}_q(T))$ are now implemented as symbolic objects in terms of the coefficient forms [#36538](https://github.com/sagemath/sage/pull/36538):
+
+```sage
+sage: q = 5
+sage: A = GF(q)['T']
+sage: K.<T> = Frac(A)
+sage: M = DrinfeldModularForms(K, rank=3); M
+Ring of Drinfeld modular forms of rank 2 over Fraction Field of Univariate Polynomial Ring in T over Finite Field of size 5
+sage: M.gens()  # the generators are the coefficient forms
+[g1, g2, g3]
+sage: M.basis(20*(q - 1))  # basis generating the subspace of any given weight
+[g1^2*g2^3, g1^8*g2^2, g1^14*g2, g1^20]
+sage: (1/T)*M.0 + 3*(M.2*M.1)/T
+-2/T*g2*g3 + 1/T*g1
+```
+
 ## Documentation
 
 ### Links to source code
