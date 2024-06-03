@@ -329,7 +329,7 @@ You can also [build Sage on top of conda-forge](https://doc.sagemath.org/html/en
 
 ### Configuration changes
 
-`configure --disable-editable` now implies `--enable-wheels`; Sage no longer supports the outdated, `distutils`-style direct installation of the Sage library in `site-packages`. [#37973](https://github.com/sagemath/sage/pull/37973)
+`./configure --disable-editable` now implies `--enable-wheels`; Sage no longer supports the outdated, `distutils`-style direct installation of the Sage library in `site-packages`. [#37973](https://github.com/sagemath/sage/pull/37973)
 
 The optional parts of the Sage library that use the optional packages `bliss`, `coxeter3`, `mcqd`, `meataxe`, `sirocco`, `tdlib` are no longer built automatically. Please use `./configure --enable-sagemath_bliss` etc. before building, or use `./sage -i sagemath_bliss` or `make sagemath_bliss`. [#37857](https://github.com/sagemath/sage/pull/37857)
 
