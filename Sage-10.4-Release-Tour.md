@@ -283,12 +283,12 @@ For a list of all packages and their versions, see
 Classes `sage.groups.old.Group` [#37449](https://github.com/sagemath/sage/pull/37449), `sage.rings.ring.CommutativeAlgebra` [#37464](https://github.com/sagemath/sage/pull/37464)
 
 Numerous `is_...` functions have been deprecated in favor of using either `isinstance` or testing membership in a category: 
-- `is_Cone`, `is_Polyhedron`, `is_LatticePolytope` [#37057](https://github.com/sagemath/sage/pull/37057), 
-- `is_Hecke...` [#37895](https://github.com/sagemath/sage/pull/37895), 
-- `is_FreeAlgebra`, `is_QuaternionAlgebra`, `is_SymmetricFunctionAlgebra` [#37896](https://github.com/sagemath/sage/pull/37896), 
-- `is_Monoid`, `is_FreeMonoid`, `is_FreeAbelianMonoid` [#37897](https://github.com/sagemath/sage/pull/37897), 
-- `is_AbelianGroup`, `is_DualAbelianGroup`, `is_MatrixGroup` [#37898](https://github.com/sagemath/sage/pull/37898), 
-- `is_Category`, `is_Endset`, `is_Homset`, `is_Parent`, `is_RingHomset`, `is_SimplicialComplexHomset` [#37922](https://github.com/sagemath/sage/pull/37922), 
+- `is_Cone`, `is_Polyhedron`, `is_LatticePolytope` [#37057](https://github.com/sagemath/sage/pull/37057) 
+- `is_Hecke...` [#37895](https://github.com/sagemath/sage/pull/37895) 
+- `is_FreeAlgebra`, `is_QuaternionAlgebra`, `is_SymmetricFunctionAlgebra` [#37896](https://github.com/sagemath/sage/pull/37896)
+- `is_Monoid`, `is_FreeMonoid`, `is_FreeAbelianMonoid` [#37897](https://github.com/sagemath/sage/pull/37897) 
+- `is_AbelianGroup`, `is_DualAbelianGroup`, `is_MatrixGroup` [#37898](https://github.com/sagemath/sage/pull/37898)
+- `is_Category`, `is_Endset`, `is_Homset`, `is_Parent`, `is_RingHomset`, `is_SimplicialComplexHomset` [#37922](https://github.com/sagemath/sage/pull/37922) 
 - `is_FGP_Module`, `is_FilteredVectorSpace`, `is_FreeQuadraticModule`, `is_FreeModule`, `is_FreeModuleHomspace`, `is_MatrixSpace`, `is_Module`, `is_VectorSpace`, `is_VectorSpaceHomspace` [#37924](https://github.com/sagemath/sage/pull/37924), 
 - `is_AffineScheme`, `is_AffineSpace`, `is_AlgebraicScheme`, `is_AmbientSpace` `is_Berkovich`, `is_Berkovich_Cp`, `is_CPRFanoToricVariety`, `is_DivisorGroup`, `is_EllipticCurve`, `is_HyperellipticCurve`,  `is_ProductProjectiveSpaces`, `is_ProjectiveSpace`, `is_QuarticCurve`, `is_Scheme`, `is_SchemeHomset`, `is_ToricVariety` [#38022](https://github.com/sagemath/sage/pull/38022)
 - `is_Automaton`, `is_FiniteStateMachine`, `is_FSMProcessIterator`, `is_FSMState`, `is_FSMTransition`, `is_Transducer` [#38032](https://github.com/sagemath/sage/pull/38032) 
