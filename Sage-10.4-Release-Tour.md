@@ -87,7 +87,7 @@ Maximal angles between convex cones [#37854](https://github.com/sagemath/sage/pu
 
 ## Arithmetic geometry
 
-A curve has now its Jacobian attached (implemented using the function field machinery): [#35467](https://github.com/sagemath/sage/pull/35467)
+A projective curve has now its Jacobian, whose rational points form a group isomorphic to the Picard group of the curve. It works via divisors of the function field and has no scheme structure (of course). [#35467](https://github.com/sagemath/sage/pull/35467)
 ```sage
 sage: A2.<x,y> = AffineSpace(QQ, 2)
 sage: f = y^3 + x^4 - 5*x^2*y + 2*x*y - x^2 - 5*y - 4*x + 1
