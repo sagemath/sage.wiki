@@ -232,7 +232,7 @@ Our GH Actions running on every release now build platform-independent wheels fo
 
 Many source files now carry `# sage_setup: distribution` directives. These directives at the top of the source files inform developers about the assignment of modules to the existing pip-installable distributions. [#38088](https://github.com/sagemath/sage/pull/38088)
 
-
+More information about the modularization project: [Meta-ticket #29705](https://github.com/sagemath/sage/issues/29705)
 
 ### Improvements to `sage --package create --pypi`
 
