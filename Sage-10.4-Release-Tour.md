@@ -338,8 +338,8 @@ Sage builds successfully on the following platforms:
   * macOS 12.x (Monterey)
   * macOS 13.x (Ventura)
   * macOS 14.x (Sonoma)
-* **macOS (Apple Silicon, M1/M2)**  - with [Homebrew](https://brew.sh/) or without
-  * Make sure that `/usr/local` does not contain an old copy of homebrew (or other software) for x86_64 that you may have copied from an old machine. Homebrew for the M1/M2 is installed in `/opt/homebrew`, not `/usr/local`.
+* **macOS (Apple Silicon, M1/M2/M3)**  - with [Homebrew](https://brew.sh/) or without
+  * Make sure that `/usr/local` does not contain an old copy of homebrew (or other software) for x86_64 that you may have copied from an old machine. Homebrew for the M1/M2/M3 is installed in `/opt/homebrew`, not `/usr/local`.
   * Be sure to follow the [README](https://github.com/sagemath/sage/blob/develop/README.md) and the instructions that the `./configure` command issues regarding the installation of system packages from Homebrew or conda.
 
 You can also [build Sage on top of conda-forge](https://doc.sagemath.org/html/en/installation/conda.html) on Linux and macOS.
