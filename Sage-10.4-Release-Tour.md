@@ -249,11 +249,15 @@ SciPy has been upgraded to 1.12 ([release notes](https://scipy.github.io/devdocs
 
 FLINT has been upgraded to 3.1.3. The new optional package [python_flint](https://github.com/flintlib/python-flint) provides alternative bindings to the FLINT library. We have added it as preparation for an upgrade of SymPy. [#37203](https://github.com/sagemath/sage/pull/37203) [https://github.com/sagemath/sage/pull/37224](#37224)
 
-The SCIP Optimization Suite has been updated to version 9. This includes updates of `scip` to 9, `scip_sdp` to 4.4, `soplex` to 7, `papilo` to 2.2, PySCIPOpt to 5, and of the dependency `onetbb` to 2021.11. [#37392](https://github.com/sagemath/sage/pull/37392) [#37494](https://github.com/sagemath/sage/pull/37494)
+The SCIP Optimization Suite has been updated to version 9. This includes updates of `scip` to 9.0.1, `scip_sdp` to 4.4, `soplex` to 7.0.1, `papilo` to 2.2.1, PySCIPOpt to 5, and of the dependency `onetbb` to 2021.12.0. [#37392](https://github.com/sagemath/sage/pull/37392) [#37494](https://github.com/sagemath/sage/pull/37494) [#38147](https://github.com/sagemath/sage/pull/38147)
+
+igraph and python_igraph have been upgraded to versions 0.10.12, 0.11.5 ([release notes](https://github.com/igraph/python-igraph/blob/main/CHANGELOG.md)). [#37819](https://github.com/sagemath/sage/pull/37819)
 
 The polynomial system solver msolve has been upgraded from 0.5.0 to 0.6.5. [#37673](https://github.com/sagemath/sage/pull/37673)
 
 The optional package FriCAS has been upgraded to 1.3.10 and now uses SBCL (if a suitable version is installed as a system package) instead of ECL as the Common Lisp implementation. [#37041](https://github.com/sagemath/sage/pull/37041)
+
+`pycryptosat` has been reduced to a "pip" package. [#37669](https://github.com/sagemath/sage/pull/37669)
 
 gnumake_tokenpool [#37498](https://github.com/sagemath/sage/pull/37498)
 
@@ -262,6 +266,8 @@ jupyter-sphinx 0.5.3. [#37637](https://github.com/sagemath/sage/pull/37637)
 gc 8.2.6, libatomic_ops 7.8.2 [#37249](https://github.com/sagemath/sage/pull/37249) [#37931](https://github.com/sagemath/sage/pull/37931)
 
 ECL 24.5.10 [#38009](https://github.com/sagemath/sage/pull/38009)
+
+openssl 3.2.2 [#38157](https://github.com/sagemath/sage/pull/38157)
 
 ### Python and Cython
 
