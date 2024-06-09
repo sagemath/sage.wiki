@@ -360,8 +360,6 @@ Support for `fedora-40` has been added, as GCC 14.x is now accepted from the sys
 
 On ubuntu-mantic, the Maxima package may fail to build when system ECL is in use. Workaround: Use `./configure --without-system-ecl` [#36672](https://github.com/sagemath/sage/issues/36672)
 
-On 32-bit Linux platforms (i386/i686), the build of LinBox fails. [#38000](https://github.com/sagemath/sage/issues/38000)
-
 OpenJPEG 2.5.1 is broken and leads to a build failure in Pillow. Upgrade OpenJPEG to 2.5.2 or use [#37505](https://github.com/sagemath/sage/pull/37505) as a workaround.
 
 No latex display in the Jupyter notebook when offline. Workaround: Use `./sage -pip uninstall jupyterlab-mathjax2`. [#36914](https://github.com/sagemath/sage/issues/36914)
