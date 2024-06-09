@@ -230,6 +230,10 @@ Linking to Sage repository files has been standardized using the new Sphinx role
 
 Our GH Actions running on every release now build platform-independent wheels for the distribution packages [sagemath-environment](https://pypi.org/project/sagemath-environment/10.4b5/#files), [sage-setup](https://pypi.org/project/sage-setup/10.4b5/#files), [sage-sws2rst](https://pypi.org/project/sage-sws2rst/10.4b5/#files). We provide platform wheels for more modularized distributions: To [sagemath-objects](https://pypi.org/project/sagemath-objects/10.4b5/#files) and [sagemath-categories](https://pypi.org/project/sagemath-categories/10.4b5/#files), we add [sagemath-bliss](https://pypi.org/project/sagemath-bliss/10.4b8/#files), [sagemath-coxeter3](https://pypi.org/project/sagemath-coxeter3/10.4b8/#files), [sagemath-mcqd](https://pypi.org/project/sagemath-mcqd/10.4b8/#files), and [sagemath-tdlib](https://pypi.org/project/sagemath-tdlib/10.4b8/#files). Also, macOS arm64 wheels are now additionally built. [#36525](https://github.com/sagemath/sage/pull/36525) [#37099](https://github.com/sagemath/sage/pull/37099) [#37503](https://github.com/sagemath/sage/pull/37503)
 
+Many source files now carry `# sage_setup: distribution` directives. These directives at the top of the source files inform developers about the assignment of modules to the existing pip-installable distributions. [#38088](https://github.com/sagemath/sage/pull/38088)
+
+
+
 ### Improvements to `sage --package create --pypi`
 
 It is now possible to refer to Python packages via their PURL (see [draft PEP 725](https://peps.python.org/pep-0725/#concrete-package-specification-through-purl)) instead of their SPKG name. 
