@@ -191,21 +191,23 @@ If the Sage documentation has been built locally, `sage -n jupyterlab` now launc
 
 ## New developer tools
 
-Please read our [updated Sage Developer Guide](https://deploy-livedoc--sagemath.netlify.app/html/en/developer/index.html). [#30201](https://github.com/sagemath/sage/issues/30201) [#37399](https://github.com/sagemath/sage/pull/37399) [#37401](https://github.com/sagemath/sage/pull/37401)  [#37444](https://github.com/sagemath/sage/pull/37444) [#37485](https://github.com/sagemath/sage/pull/37485) [#37487](https://github.com/sagemath/sage/pull/37487) [#37508](https://github.com/sagemath/sage/pull/37508)
+Please read our [updated Sage Developer Guide](https://deploy-livedoc--sagemath.netlify.app/html/en/developer/index.html). [#30201](https://github.com/sagemath/sage/issues/30201) [#37399](https://github.com/sagemath/sage/pull/37399) [#37401](https://github.com/sagemath/sage/pull/37401)  [#37444](https://github.com/sagemath/sage/pull/37444) [#37485](https://github.com/sagemath/sage/pull/37485) [#37487](https://github.com/sagemath/sage/pull/37487) [#37508](https://github.com/sagemath/sage/pull/37508) [#38117](https://github.com/sagemath/sage/pull/38117)
 
 ### Improvements to the automatic tests of PRs
 
 The **Lint** workflow, automatically run on every pull request, now additionally runs the Python linter [Ruff](https://docs.astral.sh/ruff/). Any codestyle warnings are annotated in the "Files changed" tab. The minimal configuration used by the CI can be also used locally with `./sage -tox -e ruff-minimal` and also runs as part of the default tests in `./sage -tox`. A full configuration can be run using `./sage -tox -e ruff`. [#37453](https://github.com/sagemath/sage/pull/37453)
 
-The **Build&Test** workflow, automatically run on every pull request, now gives a much faster feedback to developers. Both the static check with Pyright and the doctests of the files changed in the PR (`sage -t --new`) now run in separate jobs, and the green checkmark or the red X are now shown within 10–20 minutes. [#36498](https://github.com/sagemath/sage/pull/36498) [#37926](https://github.com/sagemath/sage/pull/37926) [#37988](https://github.com/sagemath/sage/pull/37988) [#38046](https://github.com/sagemath/sage/pull/38046)
+The **Build&Test** workflow, automatically run on every pull request, now gives a much faster feedback to developers. Both the static check with Pyright and the doctests of the files changed in the PR (`sage -t --new`) now run in separate jobs, and the green checkmark or the red X are now shown within 10–20 minutes. [#36498](https://github.com/sagemath/sage/pull/36498) [#37926](https://github.com/sagemath/sage/pull/37926) [#37988](https://github.com/sagemath/sage/pull/37988) [#38046](https://github.com/sagemath/sage/pull/38046) [#38144](https://github.com/sagemath/sage/pull/38144)
 
 The annotations of doctest failures in the "Files changed" tab become available when the run of the whole testsuite (`sage -t --long`) has been completed. To reduce the wait, `sage -t --long` has been split into multiple parallel jobs. Crashes during doctests, for example segmentation faults, are now annotated in the source code as well. [#37738](https://github.com/sagemath/sage/pull/37738) [#38090](https://github.com/sagemath/sage/pull/38090)
+
+The banner of the documentation preview now displays links back to the PR and to the diff of the generated documentation. [#38127](https://github.com/sagemath/sage/pull/38127)
 
 The "CI Fix" mechanism has been switched from the "p: blocker" label to the new "p: CI Fix" label. [#37950](https://github.com/sagemath/sage/pull/37950)
 
 ### Automatic PR size labeler
 
-The size of our pull requests is now classified by a new type of labels with the `v:` prefix (see [#37262](https://github.com/sagemath/sage/pull/37262))
+The size of our pull requests is now classified by a new type of labels with the `v:` prefix. [#37262](https://github.com/sagemath/sage/pull/37262) [#38114](https://github.com/sagemath/sage/pull/38114)
 
 ### Linking to external package documentation
 
@@ -237,7 +239,7 @@ For now a string of the form `pkg:pypi/DISTRO-NAME` is simply a nickname for the
 
 ## Package upgrades
 
-The LinBox suite has been upgraded to givaro 4.2.0, fflas-ffpack 2.5.0, linbox 1.7.0. [#37938](https://github.com/sagemath/sage/pull/37938) [#38020](https://github.com/sagemath/sage/pull/38020) [#38025](https://github.com/sagemath/sage/pull/38025)
+The LinBox suite has been upgraded to givaro 4.2.0, fflas-ffpack 2.5.0, linbox 1.7.0. [#37938](https://github.com/sagemath/sage/pull/37938) [#38020](https://github.com/sagemath/sage/pull/38020) [#38025](https://github.com/sagemath/sage/pull/38025) [#38136](https://github.com/sagemath/sage/pull/38136)
 
 Singular has been upgraded to version 4.4.0. [#37492](https://github.com/sagemath/sage/pull/37492) [#37570](https://github.com/sagemath/sage/pull/37570)
 
