@@ -334,6 +334,8 @@ Sage builds successfully on the following platforms:
   * **archlinux**
   * **gentoo**
   * **opensuse**-{[15.5](https://doc.opensuse.org/release-notes/x86_64/openSUSE/Leap/15.5/)-gcc_11-python3.11, [tumbleweed](https://get.opensuse.org/tumbleweed/)}
+* **Linux 32-bit** (i386/i686)
+  * **debian**-bullseye
 * **macOS (Intel)** (x86_64) - with [Homebrew](https://brew.sh/) or without
   * macOS 12.x (Monterey)
   * macOS 13.x (Ventura)
