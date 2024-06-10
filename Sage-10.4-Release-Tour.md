@@ -65,6 +65,17 @@ sage: M.bases()
 SetSystem of 16807 sets over 21 elements
 ```
 
+The methods `independent_sets` and `independent_r_sets` got combined into one method with an optional argument. Similarly, `dependent_r_sets` was renamed to `dependent_sets` (here the argument remains mandatory). [#38057](https://github.com/sagemath/sage/pull/38057)
+```
+sage: M = matroids.catalog.Fano()
+sage: M.independent_sets()
+SetSystem of 57 sets over 7 elements
+sage: M.independent_sets(3)
+SetSystem of 28 sets over 7 elements
+sage: M.dependent_sets(3)
+SetSystem of 7 sets over 7 elements
+```
+
 Matroids got `relabel` method. [#37775](https://github.com/sagemath/sage/pull/37775)
 
 We improved the performance of `GraphicMatroid` ([#37839](https://github.com/sagemath/sage/pull/37839)), `CircuitsMatroid` ([#37930](https://github.com/sagemath/sage/pull/37930)), `FlatsMatroid` ([#38027](https://github.com/sagemath/sage/pull/38027)), and `DualMatroid` ([#38013](https://github.com/sagemath/sage/pull/38013)).
