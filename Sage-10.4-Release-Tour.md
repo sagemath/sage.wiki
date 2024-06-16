@@ -156,7 +156,8 @@ sage: q = 5
 sage: A = GF(q)['T']
 sage: K.<T> = Frac(A)
 sage: M = DrinfeldModularForms(K, rank=3); M
-Ring of Drinfeld modular forms of rank 2 over Fraction Field of Univariate Polynomial Ring in T over Finite Field of size 5
+Ring of Drinfeld modular forms of rank 2 over 
+ Fraction Field of Univariate Polynomial Ring in T over Finite Field of size 5
 sage: M.gens()  # the generators are the coefficient forms
 [g1, g2, g3]
 sage: M.basis(20*(q - 1))  # basis generating the subspace of any given weight
