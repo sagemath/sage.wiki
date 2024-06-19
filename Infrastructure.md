@@ -96,7 +96,7 @@ Please mark which services still need to find a new home, with the system requir
 * admin: schilly
 * contact: schilly
 
-## [sagecell.sagemath.org](https://sagecell.sagemath.org), [http://aleph.sagemath.org](http://aleph.sagemath.org)
+## [sagecell.sagemath.org](https://sagecell.sagemath.org), [aleph.sagemath.org](http://aleph.sagemath.org)
 * purpose: allow embedding sage computations within a webpage
 * hosted at:
   * Google Compute Engine (Council Bluffs, Iowa, USA)
