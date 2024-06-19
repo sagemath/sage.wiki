@@ -5,6 +5,13 @@ Please mark which services still need to find a new home, with the system requir
 
 # Current services
 
+## GitHub organization: https://github.com/sagemath
+* [Owners](https://github.com/orgs/sagemath/people?query=role%3Aowner) as of 2024-06: @fchapoton, @haraldschilly, @jhpalmieri, @jplab, @mkoeppe, @nthiery, @roed314, @saraedum, @vbraun, @williamstein
+
+## [GitLab](GitLab) organization: https://gitlab.com/sagemath
+* admin: embray, jrueth
+
+
 ## DNS
 * registrant: was
 * admin: was, schilly
@@ -48,14 +55,6 @@ Please mark which services still need to find a new home, with the system requir
 * admin: everyone who is on the github group for sagemath
 * contact: schilly for the website
 * url: https://doc.sagemath.org https://planet.sagemath.org https://www.sagemath.org
-
-## GitHub organization for [SageMath](SageMath): https://github.com/sagemath
-* [Owners](https://github.com/orgs/sagemath/people?query=role%3Aowner) as of 2024-06: @fchapoton, @haraldschilly, @jhpalmieri, @jplab, @mkoeppe, @nthiery, @roed314, @saraedum, @vbraun, @williamstein
-
-## [GitLab](GitLab) organization for [SageMath](SageMath)
-
-* url: https://gitlab.com/sagemath
-* admin: embray, jrueth
 
 ## build.sagemath.org
 * purpose: distribute and gathers automatic binary building on volunteer's machines
