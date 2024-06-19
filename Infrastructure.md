@@ -109,6 +109,9 @@ Please mark which services still need to find a new home, with the system requir
 * admin: embray, jrueth
 * other: slelievre also has push access
 
+## https://trac.sagemath.org
+* static site serving redirects to GitHub, https://github.com/sagemath/trac.sagemath.org
+
 # Defunct services
 
 ## sagenb.org
@@ -124,8 +127,9 @@ Please mark which services still need to find a new home, with the system requir
 * purpose: chat system
 * state: has been replaced by https://sagemath.zulipchat.com/
 
-## git.sagemath.org, trac.sagemath.org, patchbot.sagemath.org
+## git.sagemath.org, patchbot.sagemath.org
 * purpose: development tools
+* state: has been replaced by using GitHub for development
 
 ## files.sagemath.org, fileserver.sagemath.org, old.files.sagemath.org
 * purpose: main files, spkgs, and backup of "other" files
