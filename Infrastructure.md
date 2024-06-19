@@ -11,13 +11,33 @@ Please mark which services still need to find a new home, with the system requir
 ## GitLab organization: https://gitlab.com/sagemath
 * [Owners](https://gitlab.com/groups/sagemath/-/group_members) as of 2024-06: @roed.math, @dimpase, @embray, @fchapoton2, @harald.schilly, @saraedum, @defeo, @master.sage, @nthiery, @slel, @videlec
 
-## https://sagemath.zulipchat.com/
+## PyPI
+* Request for PyPI organizations sagemath, sage submitted by @mkoeppe
+* [![PyPI: cysignals](https://img.shields.io/pypi/v/cysignals.svg?label=cysignals)](https://pypi.python.org/pypi/cysignals) [![PyPI: sage](https://img.shields.io/pypi/v/sage.svg)](https://pypi.python.org/pypi/sage)
 
+## Google Groups
+
+* https://www.sagemath.org/help-groups.html
+* https://www.sagemath.org/development-groups.html
+* https://groups.google.com/g/sage-gsoc (see https://wiki.sagemath.org/GSoC/Contributors)
+* https://groups.google.com/g/sage-gsoc-mentors
+* https://groups.google.com/g/sage-packaging
+* https://groups.google.com/g/sagemath-admins
+* https://groups.google.com/g/sagemath-admins-private
+* https://groups.google.com/g/sagemath-numfocus (admin: embray; @mkoeppe requested ownership 2024-06-19)
+
+## Chat: https://sagemath.zulipchat.com/
+
+## [Social networks](https://wiki.sagemath.org/Social%20Networks)
 
 ## DNS sagemath.org.
 * registrant: was
 * admin: was, schilly
 * tech contact: was, schilly
+
+## DockerHub organization: https://hub.docker.com/u/sagemath/
+* purpose: distribute [SageMath Docker images](https://github.com/sagemath/sage/wiki/Distribution#official-sagemath-docker-images)
+* [Owners](https://hub.docker.com/orgs/sagemath/members) as of 2024-06: @saraedum, @mkoeppe, @soehms, sagemath-admins-private@googlegroups.com
 
 ## https://ask.sagemath.org
 * purpose: webserver where users can get support
@@ -97,11 +117,6 @@ Please mark which services still need to find a new home, with the system requir
 * technology used: unprivileged LXC, debian, nginx, certbot, uwsgi, moinmoin, jsmath, docutils
 * formerly hosted at: cloud.google.com
 * possible issue in migration: the database of user accounts is synced from trac when this latter is modified (incron)
-
-## DockerHub organization: https://hub.docker.com/u/sagemath/
-* purpose: distribute SageMath Docker images
-* admin: embray, jrueth
-* other: slelievre also has push access
 
 ## https://trac.sagemath.org
 * static site serving redirects to GitHub, https://github.com/sagemath/trac.sagemath.org
