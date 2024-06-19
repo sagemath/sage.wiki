@@ -9,7 +9,7 @@ Please mark which services still need to find a new home, with the system requir
 * [Owners](https://github.com/orgs/sagemath/people?query=role%3Aowner) as of 2024-06: @fchapoton, @haraldschilly, @jhpalmieri, @jplab, @mkoeppe, @nthiery, @roed314, @saraedum, @vbraun, @williamstein
 
 ## GitLab organization: https://gitlab.com/sagemath
-* admin: embray, jrueth
+* [Owners](https://gitlab.com/groups/sagemath/-/group_members) as of 2024-06: @roed.math, @dimpase, @embray, @fchapoton2, @harald.schilly, @saraedum, @defeo, @master.sage, @nthiery, @slel, @videlec
 
 ## https://sagemath.zulipchat.com/
 
