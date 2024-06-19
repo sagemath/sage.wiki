@@ -14,16 +14,15 @@ Please mark which services still need to find a new home, with the system requir
 ## https://sagemath.zulipchat.com/
 
 
-## DNS
+## DNS sagemath.org.
 * registrant: was
 * admin: was, schilly
 * tech contact: was, schilly
 
-## ask.sagemath.org
+## https://ask.sagemath.org
 * purpose: webserver where users can get support
 * hosted at: [LIPN (CS lab)](https://lipn.univ-paris13.fr/), University Paris North (Villetaneuse)
 * contact: sage-askbot-admin@googlegroups.com
-* url: https://ask.sagemath.org
 * admin: tmonteil
 * local sage dev: tmonteil
 * technology used: unprivileged LXC, debian, nginx, uwsgi, postgesql, askbot
@@ -49,23 +48,20 @@ Please mark which services still need to find a new home, with the system requir
   * https://wiki.sagemath.org
 
 
-## doc.sagemath.org, planet.sagemath.org, www.sagemath.org
+## https://doc.sagemath.org, https://planet.sagemath.org, https://www.sagemath.org
 * purpose: on-line browsable documentation + web homepage
 * hosted at: github.io
 * technology used: proprietary
 * resources needed: 0 CPU, 0 RAM, 0 DISK
 * admin: everyone who is on the github group for sagemath
 * contact: schilly for the website
-* url: https://doc.sagemath.org https://planet.sagemath.org https://www.sagemath.org
 
-## build.sagemath.org
+## http://build.sagemath.org
 * purpose: distribute and gathers automatic binary building on volunteer's machines
 * hosted at: University of Washington
 * technology used: ubuntu, nginx; using using the continuous integration framework of http://buildbot.net/
 * resources needed: ?CPU ?RAM ?DISK
-* admin: ??
-* contact: ??
-* url: http://build.sagemath.org
+* admin/contact: vbraun
 
 ## rsync.sagemath.org
 * purpose: the seed for mirrors, see MirrorNetwork for more details
@@ -77,9 +73,8 @@ Please mark which services still need to find a new home, with the system requir
    * DISK enough for all sage files (50+ GB)
 * admin: schilly
 * contact: schilly
-* url: http://rsync.sagemath.org
 
-## sagecell.sagemath.org
+## https://sagecell.sagemath.org, http://aleph.sagemath.org
 * purpose: allow embedding sage computations within a webpage
 * hosted at:
   * [Goethe-Universität](https://www.uni-frankfurt.de) (Frankfurt, Germany)
@@ -92,22 +87,19 @@ Please mark which services still need to find a new home, with the system requir
   * DISK: must have BTRFS at least for /var/lib/lxc, SSD is preferable, 100GB should be sufficient for the foreseeable future
 * admin: novoselt
 * contact: novoselt
-* available urls: http://aleph.sagemath.org, https://sagecell.sagemath.org
 
-## wiki.sagemath.org
+## https://wiki.sagemath.org
 * [#33725](https://github.com/sagemath/sage/issues/33725): Migrate wiki.sagemath.org to more suitable places
 * hosted at: [LIPN (CS lab)](https://lipn.univ-paris13.fr/), University Paris North (Villetaneuse)
 * contact: sagemath-admins@googlegroups.com
-* url: https://wiki.sagemath.org
 * admin: tmonteil
 * local sage dev: tmonteil
 * technology used: unprivileged LXC, debian, nginx, certbot, uwsgi, moinmoin, jsmath, docutils
 * formerly hosted at: cloud.google.com
 * possible issue in migration: the database of user accounts is synced from trac when this latter is modified (incron)
 
-## DockerHub organization
+## DockerHub organization: https://hub.docker.com/u/sagemath/
 * purpose: distribute SageMath Docker images
-* hosted at: https://hub.docker.com/u/sagemath/
 * admin: embray, jrueth
 * other: slelievre also has push access
 
@@ -127,7 +119,7 @@ Please mark which services still need to find a new home, with the system requir
 
 ## zulip.sagemath.org
 * purpose: chat system
-* state: has been replaced by https://sagemath.zulipchat.com/
+* state: has been replaced by and redirects to https://sagemath.zulipchat.com/
 
 ## git.sagemath.org, patchbot.sagemath.org
 * purpose: development tools
