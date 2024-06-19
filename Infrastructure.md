@@ -99,14 +99,12 @@ Please mark which services still need to find a new home, with the system requir
 ## https://sagecell.sagemath.org, http://aleph.sagemath.org
 * purpose: allow embedding sage computations within a webpage
 * hosted at:
-  * [Goethe-Universität](https://www.uni-frankfurt.de) (Frankfurt, Germany)
-  * [Universidad Autónoma de Madrid](https://www.uam.es) (Madrid, Spain)
   * Google Compute Engine (Council Bluffs, Iowa, USA)
 * technology used: production installation requires a dedicated server (either physical or virtual)
 * resources needed:
-  * RAM: 32GB recommended for smooth operation, 16GB may become enough in the future
+  * RAM: 32GB recommended for smooth operation
   * CPU: the more the better for handling spikes in load and allowing parallel interacts, but any will do if necessary
-  * DISK: must have BTRFS at least for /var/lib/lxc, SSD is preferable, 100GB should be sufficient for the foreseeable future
+  * DISK: must have BTRFS at least for /var/lib/lxc, SSD is preferable, 150GB or more
 * admin: novoselt
 * contact: novoselt
 
