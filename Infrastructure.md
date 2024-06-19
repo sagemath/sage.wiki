@@ -8,7 +8,7 @@ Please mark which services still need to find a new home, with the system requir
 ## GitHub organization: https://github.com/sagemath
 * [Owners](https://github.com/orgs/sagemath/people?query=role%3Aowner) as of 2024-06: @fchapoton, @haraldschilly, @jhpalmieri, @jplab, @mkoeppe, @nthiery, @roed314, @saraedum, @vbraun, @williamstein
 
-## [GitLab](GitLab) organization: https://gitlab.com/sagemath
+## GitLab organization: https://gitlab.com/sagemath
 * admin: embray, jrueth
 
 
