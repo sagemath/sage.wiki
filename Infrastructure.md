@@ -5,10 +5,10 @@ Please mark which services still need to find a new home, with the system requir
 
 # Current services
 
-## GitHub organization: https://github.com/sagemath
+## GitHub organization: [github.com/sagemath](https://github.com/sagemath)
 * [Owners](https://github.com/orgs/sagemath/people?query=role%3Aowner) as of 2024-06: @fchapoton, @haraldschilly, @jhpalmieri, @jplab, @mkoeppe, @nthiery, @roed314, @saraedum, @vbraun, @williamstein
 
-## GitLab organization: https://gitlab.com/sagemath
+## GitLab organization: [gitlab.com/sagemath](https://gitlab.com/sagemath)
 * [Owners](https://gitlab.com/groups/sagemath/-/group_members) as of 2024-06: @roed.math, @dimpase, @embray, @fchapoton2, @harald.schilly, @saraedum, @defeo, @master.sage, @nthiery, @slel, @videlec
 
 ## PyPI
@@ -28,7 +28,7 @@ Please mark which services still need to find a new home, with the system requir
   * [sagemath-admins-private](https://groups.google.com/g/sagemath-admins-private)
   * [sagemath-numfocus](https://groups.google.com/g/sagemath-numfocus) (admin: embray; @mkoeppe requested ownership 2024-06-19)
 
-## Chat: https://sagemath.zulipchat.com/
+## Chat: [sagemath.zulipchat.com](https://sagemath.zulipchat.com/)
 
 ## [Social networks](https://wiki.sagemath.org/Social%20Networks)
 
@@ -37,11 +37,11 @@ Please mark which services still need to find a new home, with the system requir
 * admin: was, schilly
 * tech contact: was, schilly
 
-## DockerHub organization: https://hub.docker.com/u/sagemath/
+## DockerHub organization: [hub.docker.com/u/sagemath](https://hub.docker.com/u/sagemath/)
 * purpose: distribute [SageMath Docker images](https://github.com/sagemath/sage/wiki/Distribution#official-sagemath-docker-images)
 * [Owners](https://hub.docker.com/orgs/sagemath/members) as of 2024-06: @saraedum, @mkoeppe, @soehms, sagemath-admins-private@googlegroups.com
 
-## https://ask.sagemath.org
+## [ask.sagemath.org](https://ask.sagemath.org)
 * purpose: webserver where users can get support
 * hosted at: [LIPN (CS lab)](https://lipn.univ-paris13.fr/), University Paris North (Villetaneuse)
 * contact: sage-askbot-admin@googlegroups.com
@@ -70,7 +70,7 @@ Please mark which services still need to find a new home, with the system requir
   * https://wiki.sagemath.org
 
 
-## https://doc.sagemath.org, https://planet.sagemath.org, https://www.sagemath.org
+## [doc.sagemath.org](https://doc.sagemath.org), [planet.sagemath.org](https://planet.sagemath.org), [www.sagemath.org](https://www.sagemath.org)
 * purpose: on-line browsable documentation + web homepage
 * hosted at: github.io
 * technology used: proprietary
@@ -78,7 +78,7 @@ Please mark which services still need to find a new home, with the system requir
 * admin: everyone who is on the github group for sagemath
 * contact: schilly for the website
 
-## http://build.sagemath.org
+## [build.sagemath.org](http://build.sagemath.org)
 * purpose: distribute and gathers automatic binary building on volunteer's machines
 * hosted at: University of Washington
 * technology used: ubuntu, nginx; using using the continuous integration framework of http://buildbot.net/
@@ -96,7 +96,7 @@ Please mark which services still need to find a new home, with the system requir
 * admin: schilly
 * contact: schilly
 
-## https://sagecell.sagemath.org, http://aleph.sagemath.org
+## [sagecell.sagemath.org](https://sagecell.sagemath.org), [http://aleph.sagemath.org](http://aleph.sagemath.org)
 * purpose: allow embedding sage computations within a webpage
 * hosted at:
   * Google Compute Engine (Council Bluffs, Iowa, USA)
@@ -108,7 +108,7 @@ Please mark which services still need to find a new home, with the system requir
 * admin: novoselt
 * contact: novoselt
 
-## https://wiki.sagemath.org
+## [wiki.sagemath.org](https://wiki.sagemath.org)
 * [#33725](https://github.com/sagemath/sage/issues/33725): Migrate wiki.sagemath.org to more suitable places
 * hosted at: [LIPN (CS lab)](https://lipn.univ-paris13.fr/), University Paris North (Villetaneuse)
 * contact: sagemath-admins@googlegroups.com
@@ -118,7 +118,7 @@ Please mark which services still need to find a new home, with the system requir
 * formerly hosted at: cloud.google.com
 * possible issue in migration: the database of user accounts is synced from trac when this latter is modified (incron)
 
-## https://trac.sagemath.org
+## [trac.sagemath.org](https://trac.sagemath.org)
 * static site serving redirects to GitHub, https://github.com/sagemath/trac.sagemath.org
 
 # Defunct services
