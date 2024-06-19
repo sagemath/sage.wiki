@@ -11,6 +11,8 @@ Please mark which services still need to find a new home, with the system requir
 ## GitLab organization: https://gitlab.com/sagemath
 * admin: embray, jrueth
 
+## https://sagemath.zulipchat.com/
+
 
 ## DNS
 * registrant: was
