@@ -49,9 +49,8 @@ Please mark which services still need to find a new home, with the system requir
 * contact: schilly for the website
 * url: https://doc.sagemath.org https://planet.sagemath.org https://www.sagemath.org
 
-## [GitHub](GitHub) organization for [SageMath](SageMath)
-* url: https://github.com/sagemath
-* admin: schilly, vbraun
+## GitHub organization for [SageMath](SageMath): https://github.com/sagemath
+* [Owners](https://github.com/orgs/sagemath/people?query=role%3Aowner) as of 2024-06: @fchapoton, @haraldschilly, @jhpalmieri, @jplab, @mkoeppe, @nthiery, @roed314, @saraedum, @vbraun, @williamstein
 
 ## [GitLab](GitLab) organization for [SageMath](SageMath)
 
