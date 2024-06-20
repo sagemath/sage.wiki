@@ -40,7 +40,7 @@ Please mark which services still need to find a new home, with the system requir
 ## Chat: [sagemath.zulipchat.com](https://sagemath.zulipchat.com/)
 
 ## [gitpod.io](https://gitpod.io/)
-  * [Owner](https://gitpod.io/members): @tobiasdiez
+  * [Owner](https://gitpod.io/members) as of 2024-06: @tobiasdiez
 
 ## [Social networks](https://wiki.sagemath.org/Social%20Networks)
 
