@@ -96,7 +96,7 @@ Please mark which services still need to find a new home, with the system requir
 * admin/contact: vbraun
 
 ## rsync.sagemath.org
-* purpose: the seed for mirrors, see MirrorNetwork for more details
+* purpose: the seed for mirrors, see [MirrorNetwork](https://wiki.sagemath.org/MirrorNetwork) for more details
 * hosted at: University of Washington
 * technology used: rsync
 * resources needed:
