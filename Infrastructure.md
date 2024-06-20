@@ -37,6 +37,11 @@ Please mark which services still need to find a new home, with the system requir
 * admin: was, schilly
 * tech contact: was, schilly
 
+## email for sagemath.org. 
+(hosted at sagemath.openbsd.amsterdam; sagemath-billing@sagemath.org forwarding)
+* admin: [dimpase](mailto:dima@sagemath.org)
+* tech contact: dimpase
+
 ## DockerHub organization: [hub.docker.com/u/sagemath](https://hub.docker.com/u/sagemath/)
 * purpose: distribute [SageMath Docker images](https://github.com/sagemath/sage/wiki/Distribution#official-sagemath-docker-images)
 * [Owners](https://hub.docker.com/orgs/sagemath/members) as of 2024-06: @saraedum, @mkoeppe, @soehms, sagemath-admins-private@googlegroups.com
