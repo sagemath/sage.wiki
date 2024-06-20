@@ -34,8 +34,8 @@ Please mark which services still need to find a new home, with the system requir
   * [sage-gsoc](https://groups.google.com/g/sage-gsoc) (see https://wiki.sagemath.org/GSoC/Contributors)
   * [sage-gsoc-mentors](https://groups.google.com/g/sage-gsoc-mentors)
   * [sage-packaging](https://groups.google.com/g/sage-packaging)
-  * [sagemath-admins](https://groups.google.com/g/sagemath-admins) ([Owners](https://groups.google.com/g/sagemath-admins/about) as of 2024-06: @wstein, @mkoeppe, @slel)
-  * [sagemath-admins-private](https://groups.google.com/g/sagemath-admins-private)
+  * [sagemath-admins](https://groups.google.com/g/sagemath-admins) ([owners](https://groups.google.com/g/sagemath-admins/about) as of 2024-06: @wstein, @mkoeppe, @slel)
+  * [sagemath-admins-private](https://groups.google.com/g/sagemath-admins-private) ([owners](https://groups.google.com/g/sagemath-admins-private/members) as of 2024-06: @slel, @dimpase, @jhpalmieri, @wstein, @schilly)
   * [sagemath-numfocus](https://groups.google.com/g/sagemath-numfocus) (admin: embray; @mkoeppe requested ownership 2024-06-19)
 
 ## Chat: [sagemath.zulipchat.com](https://sagemath.zulipchat.com/)
