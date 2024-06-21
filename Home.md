@@ -23,11 +23,11 @@ Welcome Sage contributors! Have fun with current Sage development information.
   [with positive review](https://github.com/sagemath/sage/pulls?q=is:pr+is:open+label:"s:+positive+review"+sort:updated-desc) &nbsp;&bull;&nbsp; 
   [merged](https://github.com/sagemath/sage/pulls?q=is:pr+is:closed+is:merged+sort:created-desc) &nbsp;&bull;&nbsp; 
   [closed but not merged](https://github.com/sagemath/sage/pulls?q=is:pr+is:closed+is:unmerged+sort:created-desc) 
-- [Issues created by me](https://github.com/sagemath/sage/issues?q=is:issue+is:open+author:@me+sort:created-desc) &nbsp;&bull;&nbsp; 
-  [that involve me](https://github.com/sagemath/sage/issues?q=is:issue+is:open+involves:@me+sort:updated-desc) 
 - [PRs created by me](https://github.com/sagemath/sage/pulls?q=is:pr+is:open+author:@me+sort:created-desc) &nbsp;&bull;&nbsp; 
-  [that involve me](https://github.com/sagemath/sage/issues?q=is:pr+is:open+involves:@me+sort:updated-desc) 
-
+  [Issues created by me](https://github.com/sagemath/sage/issues?q=is:issue+is:open+author:@me+sort:created-desc)
+- [PRs that involve me](https://github.com/sagemath/sage/issues?q=is:pr+is:open+involves:@me+sort:updated-desc) &nbsp;&bull;&nbsp; 
+  [Issues that involve me](https://github.com/sagemath/sage/issues?q=is:issue+is:open+involves:@me+sort:updated-desc)  
+  
 ## [Checks](https://github.com/sagemath/sage/actions) <!-- :sunny: :cloud: -->
 
 - [Build & Test](https://github.com/sagemath/sage/actions/workflows/build.yml?query=branch%3Adevelop+event%3Apush) &nbsp;&bull;&nbsp; 
