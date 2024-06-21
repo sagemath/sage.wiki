@@ -66,6 +66,7 @@ Please mark which services still need to find a new home, with the system requir
 * tech contact: dimpase
 
 ## macOS Apple Silicon box
+* in operation since 2022
 * admin: wstein
 
 ## [ask.sagemath.org](https://ask.sagemath.org)
