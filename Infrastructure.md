@@ -65,6 +65,9 @@ Please mark which services still need to find a new home, with the system requir
 * admin: [dimpase](mailto:dima@sagemath.org)
 * tech contact: dimpase
 
+## macOS Apple Silicon box
+* admin: wstein
+
 ## [ask.sagemath.org](https://ask.sagemath.org)
 * purpose: webserver where users can get support
 * hosted at: [LIPN (CS lab)](https://lipn.univ-paris13.fr/), University Paris North (Villetaneuse)
