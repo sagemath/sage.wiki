@@ -8,8 +8,14 @@ Please mark which services still need to find a new home, with the system requir
 ## GitHub organization: [github.com/sagemath](https://github.com/sagemath)
 * [Owners](https://github.com/orgs/sagemath/people?query=role%3Aowner) as of 2024-06: @fchapoton, @haraldschilly, @jhpalmieri, @jplab, @mkoeppe, @nthiery, @roed314, @saraedum, @vbraun, @williamstein
 
+### Github organization donations: [github.com/sponsors/sagemath](https://github.com/sponsors/sagemath)
+* [Managers](@dimpase, @haraldschilly)
+
 ## GitLab organization: [gitlab.com/sagemath](https://gitlab.com/sagemath)
 * [Owners](https://gitlab.com/groups/sagemath/-/group_members) as of 2024-06: @roed.math, @dimpase, @embray, @fchapoton2, @harald.schilly, @saraedum, @defeo, @master.sage, @nthiery, @slel, @videlec
+
+## OpenCollective donations: [opencollective.com/sage_math](https://opencollective.com/sage_math)
+* [Managers](@dimpase, @haraldschilly)
 
 ## PyPI
 * Request for PyPI organizations sagemath, sage submitted by @mkoeppe
@@ -43,7 +49,11 @@ Please mark which services still need to find a new home, with the system requir
 ## [gitpod.io](https://gitpod.io/)
   * [Owner](https://gitpod.io/members) as of 2024-06: @tobiasdiez
 
-## [Social networks](https://wiki.sagemath.org/Social%20Networks)
+## Social networks
+  * [Facebook](https://www.facebook.com/Sage-Math-26593144945/) admin: schilly 
+  * [Twitter/X](https://twitter.com/sagemath) admin: schilly 
+  * [LinkedIn](https://www.linkedin.com/groups/2010654/profile) admin: schilly 
+  * [Mastodon](https://mathstodon.xyz/@sagemath) admin: @dimpase
 
 ## DNS sagemath.org.
 * registrant: was
