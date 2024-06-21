@@ -8,14 +8,14 @@ Please mark which services still need to find a new home, with the system requir
 ## GitHub organization: [github.com/sagemath](https://github.com/sagemath)
 * [Owners](https://github.com/orgs/sagemath/people?query=role%3Aowner) as of 2024-06: @fchapoton, @haraldschilly, @jhpalmieri, @jplab, @mkoeppe, @nthiery, @roed314, @saraedum, @vbraun, @williamstein
 
-### Github organization donations: [github.com/sponsors/sagemath](https://github.com/sponsors/sagemath)
-* [Managers](@dimpase, @haraldschilly)
+### GitHub organization donations: [github.com/sponsors/sagemath](https://github.com/sponsors/sagemath)
+* Managers as of 2024-06: @dimpase, @haraldschilly
 
 ## GitLab organization: [gitlab.com/sagemath](https://gitlab.com/sagemath)
 * [Owners](https://gitlab.com/groups/sagemath/-/group_members) as of 2024-06: @roed.math, @dimpase, @embray, @fchapoton2, @harald.schilly, @saraedum, @defeo, @master.sage, @nthiery, @slel, @videlec
 
 ## OpenCollective donations: [opencollective.com/sage_math](https://opencollective.com/sage_math)
-* [Managers](@dimpase, @haraldschilly)
+* Managers as of 2024-06: @dimpase, @haraldschilly
 
 ## PyPI
 * Request for PyPI organizations sagemath, sage submitted by @mkoeppe
