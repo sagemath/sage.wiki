@@ -86,7 +86,7 @@ Please mark which services still need to find a new home, with the system requir
 
 ## [doc.sagemath.org](https://doc.sagemath.org), [planet.sagemath.org](https://planet.sagemath.org), [www.sagemath.org](https://www.sagemath.org)
 * purpose: on-line browsable documentation + web homepage
-* hosted at: github.io
+* hosted at: github.io ([sagemath/documentation](https://github.com/sagemath/documentation), [sagemath/planet](https://github.com/sagemath/planet/tree/gh-pages), [sagemath/sagemath.github.io](https://github.com/sagemath/sagemath.github.io))
 * technology used: proprietary
 * resources needed: 0 CPU, 0 RAM, 0 DISK
 * admin: everyone who is on the github group for sagemath
