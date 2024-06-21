@@ -98,6 +98,7 @@ Please mark which services still need to find a new home, with the system requir
 * technology used: ubuntu, nginx; using using the continuous integration framework of http://buildbot.net/
 * resources needed: ?CPU ?RAM ?DISK
 * admin/contact: vbraun
+* provides buildbot workers: Jan Groenewald (as of 2024-06)
 
 ## rsync.sagemath.org
 * purpose: the seed for mirrors, see [MirrorNetwork](https://wiki.sagemath.org/MirrorNetwork) for more details
