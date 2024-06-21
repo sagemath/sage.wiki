@@ -3,3 +3,4 @@
 - [Documentation](https://github.com/sagemath/sage/wiki#documentation)
 - [Release Tours](https://github.com/sagemath/sage/wiki#release-tours)
 - [Community](https://github.com/sagemath/sage/wiki#community)
+- [Governance Infrastructure](https://github.com/sagemath/sage/wiki#governance_infrastructure)
