@@ -36,7 +36,10 @@ Please mark which services still need to find a new home, with the system requir
 
 * Listed as [support groups](https://www.sagemath.org/help-groups.html)
 * Listed as [development groups](https://www.sagemath.org/development-groups.html)
+  * [sage-devel](https://groups.google.com/group/sage-devel/) (owners as of 2024-06: roed, ...)
+  * [sage-release](https://groups.google.com/group/sage-release/) ([owners](https://groups.google.com/g/sage-release/members?q=role%3Aowner))
 * Other groups:
+  * [sage-announce](https://groups.google.com/group/sage-announce/) 
   * [sage-gsoc](https://groups.google.com/g/sage-gsoc) (see https://wiki.sagemath.org/GSoC/Contributors)
   * [sage-gsoc-mentors](https://groups.google.com/g/sage-gsoc-mentors)
   * [sage-packaging](https://groups.google.com/g/sage-packaging)
@@ -45,6 +48,7 @@ Please mark which services still need to find a new home, with the system requir
   * [sagemath-numfocus](https://groups.google.com/g/sagemath-numfocus) (admin: embray; @mkoeppe requested ownership 2024-06-19)
 
 ## Chat: [sagemath.zulipchat.com](https://sagemath.zulipchat.com/)
+  * admin as of 2024-06: roed, ...
 
 ## [gitpod.io](https://gitpod.io/)
   * [Owner](https://gitpod.io/members) as of 2024-06: @tobiasdiez
