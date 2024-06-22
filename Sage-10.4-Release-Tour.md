@@ -255,6 +255,8 @@ For now a string of the form `pkg:pypi/DISTRO-NAME` is simply a nickname for the
 
 ## Package upgrades
 
+### Standard packages
+
 The LinBox suite has been upgraded to givaro 4.2.0, fflas-ffpack 2.5.0, linbox 1.7.0. [#37938](https://github.com/sagemath/sage/pull/37938) [#38020](https://github.com/sagemath/sage/pull/38020) [#38025](https://github.com/sagemath/sage/pull/38025) [#38136](https://github.com/sagemath/sage/pull/38136)
 
 Singular has been upgraded to version 4.4.0. [#37492](https://github.com/sagemath/sage/pull/37492) [#37570](https://github.com/sagemath/sage/pull/37570)
@@ -267,9 +269,6 @@ FLINT has been upgraded to 3.1.3. The new optional package [python_flint](https:
 
 SymPy has been upgraded to 1.12.1, a small maintenance update ([release notes](https://github.com/sympy/sympy/wiki/release-notes-for-1.12.1)). [#38141](https://github.com/sagemath/sage/pull/38141)
 
-https://github.com/sympy/sympy/wiki/release-notes-for-1.12.1
-
-
 gnumake_tokenpool [#37498](https://github.com/sagemath/sage/pull/37498)
 
 jupyter-sphinx 0.5.3. [#37637](https://github.com/sagemath/sage/pull/37637)
@@ -279,6 +278,8 @@ gc 8.2.6, libatomic_ops 7.8.2 [#37249](https://github.com/sagemath/sage/pull/372
 ECL 24.5.10 [#38009](https://github.com/sagemath/sage/pull/38009)
 
 openssl 3.2.2 [#38157](https://github.com/sagemath/sage/pull/38157)
+
+Various Python package upgrades [#38101](https://github.com/sagemath/sage/pull/38101)
 
 ### Python and Cython
 
@@ -290,7 +291,7 @@ Cython has been upgraded to 3.0.10. [#37584](https://github.com/sagemath/sage/pu
 
 cypari2 2.1.5, memory_allocator 0.1.4 [#37665](https://github.com/sagemath/sage/pull/37665)
 
-## Optional packages
+### Optional packages
 
 The SCIP Optimization Suite has been updated to version 9. This includes updates of `scip` to 9.0.1, `scip_sdp` to 4.4, `soplex` to 7.0.1, `papilo` to 2.2.1, PySCIPOpt to 5, and of the dependency `onetbb` to 2021.12.0. [#37392](https://github.com/sagemath/sage/pull/37392) [#37494](https://github.com/sagemath/sage/pull/37494) [#38147](https://github.com/sagemath/sage/pull/38147)
 
