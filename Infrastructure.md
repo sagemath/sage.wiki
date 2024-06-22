@@ -151,7 +151,7 @@ Please mark which services still need to find a new home, with the system requir
 * local sage dev: tmonteil
 * technology used: unprivileged LXC, debian, nginx, certbot, uwsgi, moinmoin, jsmath, docutils
 * formerly hosted at: cloud.google.com
-* database of user accounts used to be synced from trac (incron), now managed manually, see https://wiki.sagemath.org/#About_this_wiki
+* database of user accounts used to be synced from trac (incron); as of 2024-06, managed manually, see https://wiki.sagemath.org/#About_this_wiki
 
 ## [trac.sagemath.org](https://trac.sagemath.org)
 * static site serving redirects to GitHub, https://github.com/sagemath/trac.sagemath.org
