@@ -267,11 +267,17 @@ FLINT has been upgraded to 3.1.3. The new optional package [python_flint](https:
 
 The SCIP Optimization Suite has been updated to version 9. This includes updates of `scip` to 9.0.1, `scip_sdp` to 4.4, `soplex` to 7.0.1, `papilo` to 2.2.1, PySCIPOpt to 5, and of the dependency `onetbb` to 2021.12.0. [#37392](https://github.com/sagemath/sage/pull/37392) [#37494](https://github.com/sagemath/sage/pull/37494) [#38147](https://github.com/sagemath/sage/pull/38147)
 
-igraph and python_igraph have been upgraded to versions 0.10.12, 0.11.5 ([release notes](https://github.com/igraph/python-igraph/blob/main/CHANGELOG.md)). [#37819](https://github.com/sagemath/sage/pull/37819)
+The optional packages igraph and python_igraph have been upgraded to versions 0.10.12, 0.11.5 ([release notes](https://github.com/igraph/python-igraph/blob/main/CHANGELOG.md)). [#37819](https://github.com/sagemath/sage/pull/37819)
+
+The optional packages normaliz and pynormaliz have been upgraded to 3.10.3, 2.20. [#38140](https://github.com/sagemath/sage/pull/38140)
+
+polymake has been upgraded to 4.12 ([release notes](https://polymake.org/doku.php/news/release_4_12)). [#38140](https://github.com/sagemath/sage/pull/38140)
 
 The polynomial system solver msolve has been upgraded from 0.5.0 to 0.6.5. [#37673](https://github.com/sagemath/sage/pull/37673)
 
 The optional package FriCAS has been upgraded to 1.3.10 and now uses SBCL (if a suitable version is installed as a system package) instead of ECL as the Common Lisp implementation. [#37041](https://github.com/sagemath/sage/pull/37041)
+
+The optional package tdlib (treedec) has been upgraded to 0.9.3. [#38163](https://github.com/sagemath/sage/pull/38163)
 
 `pycryptosat` has been reduced to a "pip" package. [#37669](https://github.com/sagemath/sage/pull/37669)
 
@@ -287,7 +293,7 @@ openssl 3.2.2 [#38157](https://github.com/sagemath/sage/pull/38157)
 
 ### Python and Cython
 
-Sage continues to support system Python installations of versions 3.9.x to 3.12.x. The version of Python that is installed when no suitable system Python is available has been updated to 3.11.8. [#37914](https://github.com/sagemath/sage/pull/37914)
+Sage continues to support system Python installations of versions 3.9.x to 3.12.x; support for Python 3.12 is now considered stable. The version of Python that is installed when no suitable system Python is available has been updated to 3.12.4 ([release notes](https://docs.python.org/3/whatsnew/changelog.html#python-3-12-4-final)). [#37834](https://github.com/sagemath/sage/pull/37834) [#37914](https://github.com/sagemath/sage/pull/37914)
 
 The Sage distribution now builds wheels of Python packages using `build`, version 1.2.1, which has been made a standard package. Other Python build and packaging tools upgraded include: `pip` 24, `setuptools` 69.5.1, `hatchling` 1.22.5, `hatch_fancy_pypi_readme` 24.1.0, `platformdirs` 4.2.0, `packaging` 24.0, `trove_classifiers` 2024.4.10, `wheel` 0.43.0. [#35618](https://github.com/sagemath/sage/pull/35618) [#37277](https://github.com/sagemath/sage/pull/37277) [#37300](https://github.com/sagemath/sage/pull/37300)
 
@@ -323,7 +329,7 @@ Numerous `is_...` functions have been deprecated in favor of using either `isins
 - `is_MutablePoset` [#38125](https://github.com/sagemath/sage/pull/38125)
 - `is_Fan`, `is_NefPartition`, `is_PointCollection`, `is_ToricLattice`, `is_ToricLatticeElement`, `is_ToricLatticeQuotient` [#38126](https://github.com/sagemath/sage/pull/38126)
 
-Previously deprecated functionality has been removed. [#37722](https://github.com/sagemath/sage/pull/37722) [#37855](https://github.com/sagemath/sage/pull/37855) [#37856](https://github.com/sagemath/sage/pull/37856) [#37867](https://github.com/sagemath/sage/pull/37867) [#37868](https://github.com/sagemath/sage/pull/37868) [#37869](https://github.com/sagemath/sage/pull/37869) [#37870](https://github.com/sagemath/sage/pull/37870) [#38095](https://github.com/sagemath/sage/pull/38095) [#38099](https://github.com/sagemath/sage/pull/38099)
+Previously deprecated functionality has been removed. [#37312](https://github.com/sagemath/sage/pull/37312) [#37722](https://github.com/sagemath/sage/pull/37722) [#37855](https://github.com/sagemath/sage/pull/37855) [#37856](https://github.com/sagemath/sage/pull/37856) [#37867](https://github.com/sagemath/sage/pull/37867) [#37868](https://github.com/sagemath/sage/pull/37868) [#37869](https://github.com/sagemath/sage/pull/37869) [#37870](https://github.com/sagemath/sage/pull/37870) [#38095](https://github.com/sagemath/sage/pull/38095) [#38099](https://github.com/sagemath/sage/pull/38099)
 
 
 ## Availability of Sage 10.4 and installation help
