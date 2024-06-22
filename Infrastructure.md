@@ -40,6 +40,7 @@ Please mark which services still need to find a new home, with the system requir
   * [sage-release](https://groups.google.com/group/sage-release/) ([owners](https://groups.google.com/g/sage-release/members?q=role%3Aowner); [managers](https://groups.google.com/g/sage-release/members?q=role%3Amanager))
 * Other groups:
   * [sage-announce](https://groups.google.com/group/sage-announce/) ([owner](https://groups.google.com/g/sage-announce/members?q=role%3Aowner) as of 2024-06: wdjoyner; [managers](https://groups.google.com/g/sage-announce/members?q=role%3Amanager): mkoeppe, J.Demeyer, schilly, Mitesh Patel, vbraun, wstein
+  * sage-askbot-admin
   * sage-conduct (see [CODE_OF_CONDUCT](https://github.com/sagemath/sage/blob/develop/CODE_OF_CONDUCT.md))
   * [sage-gsoc](https://groups.google.com/g/sage-gsoc) (see https://wiki.sagemath.org/GSoC/Contributors)
   * [sage-gsoc-mentors](https://groups.google.com/g/sage-gsoc-mentors)
