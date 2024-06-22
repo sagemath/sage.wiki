@@ -213,7 +213,7 @@ The **Build&Test** workflow, automatically run on every pull request, now gives 
 
 The annotations of doctest failures in the "Files changed" tab become available when the run of the whole testsuite (`sage -t --long`) has been completed. To reduce the wait, `sage -t --long` has been split into multiple parallel jobs. Crashes during doctests, for example segmentation faults, are now annotated in the source code as well. [#37738](https://github.com/sagemath/sage/pull/37738) [#38090](https://github.com/sagemath/sage/pull/38090)
 
-The banner of the documentation preview now displays links back to the PR and to the diff of the generated documentation. [#38127](https://github.com/sagemath/sage/pull/38127)
+The banner of the documentation preview now displays links back to the PR and to the diff of the generated documentation. [#38127](https://github.com/sagemath/sage/pull/38127) [#38129](https://github.com/sagemath/sage/pull/38129) [#38213](https://github.com/sagemath/sage/pull/38213)
 
 The "CI Fix" mechanism has been switched from the "p: blocker" label to the new "p: CI Fix" label. [#37950](https://github.com/sagemath/sage/pull/37950)
 
@@ -240,7 +240,7 @@ Linking to Sage repository files has been standardized using the new Sphinx role
 
 ### Modularization changes
 
-Our GH Actions running on every release now build platform-independent wheels for the distribution packages [sagemath-environment](https://pypi.org/project/sagemath-environment/10.4b5/#files), [sage-setup](https://pypi.org/project/sage-setup/10.4b5/#files), [sage-sws2rst](https://pypi.org/project/sage-sws2rst/10.4b5/#files). We provide platform wheels for more modularized distributions: To [sagemath-objects](https://pypi.org/project/sagemath-objects/10.4b5/#files) and [sagemath-categories](https://pypi.org/project/sagemath-categories/10.4b5/#files), we add [sagemath-bliss](https://pypi.org/project/sagemath-bliss/10.4b8/#files), [sagemath-coxeter3](https://pypi.org/project/sagemath-coxeter3/10.4b8/#files), [sagemath-mcqd](https://pypi.org/project/sagemath-mcqd/10.4b8/#files), and [sagemath-tdlib](https://pypi.org/project/sagemath-tdlib/10.4b8/#files). Also, macOS arm64 wheels are now additionally built. [#36525](https://github.com/sagemath/sage/pull/36525) [#37099](https://github.com/sagemath/sage/pull/37099) [#37503](https://github.com/sagemath/sage/pull/37503)
+Our GH Actions running on every release now build platform-independent wheels for the distribution packages [sagemath-environment](https://pypi.org/project/sagemath-environment/10.4b5/#files), [sage-setup](https://pypi.org/project/sage-setup/10.4b5/#files), [sage-sws2rst](https://pypi.org/project/sage-sws2rst/10.4b5/#files). We provide platform wheels for more modularized distributions: To [sagemath-objects](https://pypi.org/project/sagemath-objects/10.4b5/#files) and [sagemath-categories](https://pypi.org/project/sagemath-categories/10.4b5/#files), we add [sagemath-bliss](https://pypi.org/project/sagemath-bliss/10.4b8/#files), [sagemath-coxeter3](https://pypi.org/project/sagemath-coxeter3/10.4b8/#files), [sagemath-mcqd](https://pypi.org/project/sagemath-mcqd/10.4b8/#files), and [sagemath-tdlib](https://pypi.org/project/sagemath-tdlib/10.4b8/#files). Also, macOS arm64 wheels are now additionally built. [#36525](https://github.com/sagemath/sage/pull/36525) [#37099](https://github.com/sagemath/sage/pull/37099) [#37503](https://github.com/sagemath/sage/pull/37503) [#38200](https://github.com/sagemath/sage/pull/38200)
 
 Many source files now carry `# sage_setup: distribution` directives. These directives at the top of the source files inform developers about the assignment of modules to the existing pip-installable distributions. [#38088](https://github.com/sagemath/sage/pull/38088)
 
@@ -265,21 +265,10 @@ SciPy has been upgraded to 1.12 ([release notes](https://scipy.github.io/devdocs
 
 FLINT has been upgraded to 3.1.3. The new optional package [python_flint](https://github.com/flintlib/python-flint) provides alternative bindings to the FLINT library. We have added it as preparation for an upgrade of SymPy. [#37203](https://github.com/sagemath/sage/pull/37203) [https://github.com/sagemath/sage/pull/37224](#37224)
 
-The SCIP Optimization Suite has been updated to version 9. This includes updates of `scip` to 9.0.1, `scip_sdp` to 4.4, `soplex` to 7.0.1, `papilo` to 2.2.1, PySCIPOpt to 5, and of the dependency `onetbb` to 2021.12.0. [#37392](https://github.com/sagemath/sage/pull/37392) [#37494](https://github.com/sagemath/sage/pull/37494) [#38147](https://github.com/sagemath/sage/pull/38147)
+SymPy has been upgraded to 1.12.1, a small maintenance update ([release notes](https://github.com/sympy/sympy/wiki/release-notes-for-1.12.1)). [#38141](https://github.com/sagemath/sage/pull/38141)
 
-The optional packages igraph and python_igraph have been upgraded to versions 0.10.12, 0.11.5 ([release notes](https://github.com/igraph/python-igraph/blob/main/CHANGELOG.md)). [#37819](https://github.com/sagemath/sage/pull/37819)
+https://github.com/sympy/sympy/wiki/release-notes-for-1.12.1
 
-The optional packages normaliz and pynormaliz have been upgraded to 3.10.3, 2.20. [#38140](https://github.com/sagemath/sage/pull/38140)
-
-polymake has been upgraded to 4.12 ([release notes](https://polymake.org/doku.php/news/release_4_12)). [#38140](https://github.com/sagemath/sage/pull/38140)
-
-The polynomial system solver msolve has been upgraded from 0.5.0 to 0.6.5. [#37673](https://github.com/sagemath/sage/pull/37673)
-
-The optional package FriCAS has been upgraded to 1.3.10 and now uses SBCL (if a suitable version is installed as a system package) instead of ECL as the Common Lisp implementation. [#37041](https://github.com/sagemath/sage/pull/37041)
-
-The optional package tdlib (treedec) has been upgraded to 0.9.3. [#38163](https://github.com/sagemath/sage/pull/38163)
-
-`pycryptosat` has been reduced to a "pip" package. [#37669](https://github.com/sagemath/sage/pull/37669)
 
 gnumake_tokenpool [#37498](https://github.com/sagemath/sage/pull/37498)
 
@@ -300,6 +289,24 @@ The Sage distribution now builds wheels of Python packages using `build`, versio
 Cython has been upgraded to 3.0.10. [#37584](https://github.com/sagemath/sage/pull/37584)
 
 cypari2 2.1.5, memory_allocator 0.1.4 [#37665](https://github.com/sagemath/sage/pull/37665)
+
+## Optional packages
+
+The SCIP Optimization Suite has been updated to version 9. This includes updates of `scip` to 9.0.1, `scip_sdp` to 4.4, `soplex` to 7.0.1, `papilo` to 2.2.1, PySCIPOpt to 5, and of the dependency `onetbb` to 2021.12.0. [#37392](https://github.com/sagemath/sage/pull/37392) [#37494](https://github.com/sagemath/sage/pull/37494) [#38147](https://github.com/sagemath/sage/pull/38147)
+
+The optional packages igraph and python_igraph have been upgraded to versions 0.10.12, 0.11.5 ([release notes](https://github.com/igraph/python-igraph/blob/main/CHANGELOG.md)). [#37819](https://github.com/sagemath/sage/pull/37819)
+
+The optional packages normaliz and pynormaliz have been upgraded to 3.10.3, 2.20. [#38140](https://github.com/sagemath/sage/pull/38140)
+
+polymake has been upgraded to 4.12 ([release notes](https://polymake.org/doku.php/news/release_4_12)). [#38140](https://github.com/sagemath/sage/pull/38140)
+
+The polynomial system solver msolve has been upgraded from 0.5.0 to 0.6.5. [#37673](https://github.com/sagemath/sage/pull/37673)
+
+The optional package FriCAS has been upgraded to 1.3.10 and now uses SBCL (if a suitable version is installed as a system package) instead of ECL as the Common Lisp implementation. [#37041](https://github.com/sagemath/sage/pull/37041)
+
+The optional package tdlib (treedec) has been upgraded to 0.9.3. [#38163](https://github.com/sagemath/sage/pull/38163)
+
+`pycryptosat` has been reduced to a "pip" package. [#37669](https://github.com/sagemath/sage/pull/37669)
 
 ### More details
 
@@ -370,7 +377,7 @@ You can also [build Sage on top of conda-forge](https://doc.sagemath.org/html/en
 
 The optional parts of the Sage library that use the optional packages `bliss`, `coxeter3`, `mcqd`, `meataxe`, `sirocco`, `tdlib` are no longer built automatically. Please use `./configure --enable-sagemath_bliss` etc. before building, or use `./sage -i sagemath_bliss` or `make sagemath_bliss`. [#37857](https://github.com/sagemath/sage/pull/37857)
 
-Support of `ubuntu-trusty` and `debian-buster` has been dropped, as the platforms have reached their end of life. [#37351](https://github.com/sagemath/sage/pull/37351) [#38008](https://github.com/sagemath/sage/pull/38008)
+Support of `ubuntu-trusty`, `debian-buster`, and `centos-stream-8` has been dropped, as the platforms have reached their end of life. [#37351](https://github.com/sagemath/sage/pull/37351) [#38008](https://github.com/sagemath/sage/pull/38008) [#38179](https://github.com/sagemath/sage/pull/38179)
 
 Support for `fedora-40` has been added, as GCC 14.x is now accepted from the system. The `gcc`/`gfortran` packages have been upgraded from 12.3.0 to 13.2.0. [#37537](https://github.com/sagemath/sage/pull/37537) [#37646](https://github.com/sagemath/sage/pull/37646) [#38008](https://github.com/sagemath/sage/pull/38008)
 
