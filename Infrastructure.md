@@ -89,6 +89,7 @@ Please mark which services still need to find a new home, with the system requir
   * local tech contact: David Alden, Josh Carroll
   * technology used: ubuntu, nginx, uwsgi, postgesql, askbot
   * there are two machines : ask-sagemath and ask-sagemath-db
+* https://groups.google.com/g/sage-devel/c/9uX5j4x1Nsg
 
 
 ## backup
