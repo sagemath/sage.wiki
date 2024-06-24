@@ -149,7 +149,7 @@ Group of rational points of Jacobian over Finite Field in a of size 5^2 (Hess mo
 
 ## Modular forms
 
-Rings of Drinfeld modular forms of any ranks for the full modular group $\mathrm{GL}_r(\mathbb{F}_q(T))$ are now implemented as symbolic objects in terms of the coefficient forms [#36538](https://github.com/sagemath/sage/pull/36538):
+Rings of Drinfeld modular forms of any ranks for the full modular group $\mathrm{GL}_r(\mathbb{F}_q(T))$ are now implemented as symbolic objects in terms of the coefficient forms: [#36538](https://github.com/sagemath/sage/pull/36538)
 
 ```sage
 sage: q = 5
