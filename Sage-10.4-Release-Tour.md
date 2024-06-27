@@ -297,7 +297,7 @@ The SCIP Optimization Suite has been updated to version 9. This includes updates
 
 The optional packages igraph and python_igraph have been upgraded to versions 0.10.12, 0.11.5 ([release notes](https://github.com/igraph/python-igraph/blob/main/CHANGELOG.md)). [#37819](https://github.com/sagemath/sage/pull/37819)
 
-The optional packages normaliz and pynormaliz have been upgraded to 3.10.3, 2.20. [#38140](https://github.com/sagemath/sage/pull/38140)
+The optional packages normaliz and pynormaliz have been upgraded to 3.10.3, 2.20. [#38140](https://github.com/sagemath/sage/pull/38140) [#38260](https://github.com/sagemath/sage/pull/38260)
 
 polymake has been upgraded to 4.12 ([release notes](https://polymake.org/doku.php/news/release_4_12)). [#38140](https://github.com/sagemath/sage/pull/38140)
 
@@ -344,7 +344,7 @@ Previously deprecated functionality has been removed. [#37312](https://github.co
 
 ## Availability of Sage 10.4 and installation help
 
-The Sage 10.4 release cycle started in March 2024. The first development release, 10.4.beta0, was tagged on 2024-03-25. The first release candidate, 10.4.rc0, was tagged on 2024-06-22.
+The Sage 10.4 release cycle started in March 2024. The first development release, 10.4.beta0, was tagged on 2024-03-25. The first release candidate, 10.4.rc0, was tagged on 2024-06-22. The current release candidate is 10.4.rc1, tagged on 2024-06-27.
 
 **Please read our updated [Sage Installation Guide](https://deploy-livedoc--sagemath.netlify.app/html/en/installation/index.html).** [#37184](https://github.com/sagemath/sage/pull/37184) [#37309](https://github.com/sagemath/sage/pull/37309) [#37411](https://github.com/sagemath/sage/pull/37411)
 
