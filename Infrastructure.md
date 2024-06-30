@@ -42,6 +42,12 @@ Please mark which services still need to find a new home, with the system requir
 * Listed as [development groups](https://www.sagemath.org/development-groups.html)
   * [sage-devel](https://groups.google.com/group/sage-devel/) (owners as of 2024-06: roed, ...)
   * [sage-release](https://groups.google.com/group/sage-release/) ([owners](https://groups.google.com/g/sage-release/members?q=role%3Aowner); [managers](https://groups.google.com/g/sage-release/members?q=role%3Amanager))
+  * [sage-coding-theory](http://groups.google.com/group/sage-coding-theory/)  (owners??)
+  * [sage-combinat-devel](http://groups.google.com/group/sage-combinat-devel/) ([owners](https://groups.google.com/g/sage-combinat-devel/members?q=role%3Aowner) as of 2024-06: saliola, mhansen, nthiery, hivert; [managers](https://groups.google.com/g/sage-combinat-devel/members?q=role%3Amanager))
+  * [sage-finance](http://groups.google.com/group/sage-finance/)  (inactive after 2011; owners??)
+  * [sage-grid](http://groups.google.com/group/sage-grid/) (owners??)
+  * [sage-nt](http://groups.google.com/group/sage-nt/)  (owners??)
+  * [sage-windows](http://groups.google.com/group/sage-windows/)  (owners??)
 * Other groups:
   * [sage-announce](https://groups.google.com/group/sage-announce/) ([owner](https://groups.google.com/g/sage-announce/members?q=role%3Aowner) as of 2024-06: wdjoyner; [managers](https://groups.google.com/g/sage-announce/members?q=role%3Amanager): mkoeppe, J.Demeyer, schilly, Mitesh Patel, vbraun, wstein
   * sage-askbot-admin
