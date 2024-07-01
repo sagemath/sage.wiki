@@ -88,7 +88,7 @@ Please mark which services still need to find a new home, with the system requir
 ## [ask.sagemath.org](https://ask.sagemath.org)
 * purpose: webserver where users can get support
 * hosted at: [LIPN (CS lab)](https://lipn.univ-paris13.fr/), University Paris North (Villetaneuse)
-* contact: sage-askbot-admin@googlegroups.com
+* contact: ~~sage-askbot-admin@googlegroups.com~~ (rejects mail as of 2024-06)
 * admin: tmonteil
 * local sage dev: tmonteil
 * technology used: unprivileged LXC, debian, nginx, uwsgi, postgesql, askbot
