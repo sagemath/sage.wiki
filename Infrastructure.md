@@ -65,7 +65,7 @@ Please mark which services still need to find a new home, with the system requir
   * admin as of 2024-06: roed, ...
 
 ## Discourse: [sagemath-test.discourse.group](https://sagemath-test.discourse.group/) (test only)
-  * admin: mkoeppe
+  * admin: mkoeppe, dimpase
 
 ## [gitpod.io](https://gitpod.io/)
   * [Owner](https://gitpod.io/members) as of 2024-06: @tobiasdiez
