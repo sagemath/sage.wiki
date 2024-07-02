@@ -59,7 +59,7 @@ Please mark which services still need to find a new home, with the system requir
   * [sage-packaging](https://groups.google.com/g/sage-packaging)
   * [sagemath-admins](https://groups.google.com/g/sagemath-admins) ([owners](https://groups.google.com/g/sagemath-admins/about) as of 2024-06: @wstein, @mkoeppe, @slel)
   * [sagemath-admins-private](https://groups.google.com/g/sagemath-admins-private) ([owners](https://groups.google.com/g/sagemath-admins-private/members) as of 2024-06: @slel, @dimpase, @jhpalmieri, @wstein, @schilly)
-  * [sagemath-numfocus](https://groups.google.com/g/sagemath-numfocus) (admin: embray; @mkoeppe requested ownership 2024-06-19)
+  * [sagemath-numfocus](https://groups.google.com/g/sagemath-numfocus) ([owners](https://groups.google.com/g/sagemath-numfocus/members?q=role%3Aowner) as of 2024-07: embray, @mkoeppe)
 
 ## Chat: [sagemath.zulipchat.com](https://sagemath.zulipchat.com/)
   * admin as of 2024-06: roed, ...
