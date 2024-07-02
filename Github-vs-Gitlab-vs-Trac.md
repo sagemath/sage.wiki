@@ -1,1 +1,0 @@
-This page has moved to https://github.com/sagemath/trac-to-github/blob/master/docs/Github-vs-Gitlab-vs-trac.md
