@@ -68,6 +68,10 @@ Please mark which services still need to find a new home, with the system requir
   * created 2024-07
   * admin: mkoeppe, dimpase
 
+## NumFOCUS
+  * [application](https://github.com/sagemath/sage/wiki/NumFOCUS) (2024-04)
+  * contacts: mkoeppe, kwankyu
+
 ## [gitpod.io](https://gitpod.io/)
   * [Owner](https://gitpod.io/members) as of 2024-06: @tobiasdiez
 
