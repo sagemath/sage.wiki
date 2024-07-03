@@ -5,14 +5,16 @@ Please mark which services still need to find a new home, with the system requir
 
 # Current services
 
-## [GitHub organization](https://github.com/sagemath/sage/wiki/Infrastructure:-GitHub-organization): [github.com/sagemath](https://github.com/sagemath)
+## [GitHub organization](https://github.com/sagemath/sage/wiki/Infrastructure:-GitHub-organization)
+* [github.com/sagemath](https://github.com/sagemath)
 * Managers as of 2024-06: @fchapoton, @haraldschilly, @jhpalmieri, @jplab, @mkoeppe, @nthiery, @roed314, @saraedum, @vbraun, @williamstein
 
-
-## GitHub donations: [github.com/sponsors/sagemath](https://github.com/sponsors/sagemath)
+## GitHub donations 
+* [github.com/sponsors/sagemath](https://github.com/sponsors/sagemath)
 * Managers as of 2024-06: @dimpase, @haraldschilly
 
-## GitLab organization: [gitlab.com/sagemath](https://gitlab.com/sagemath)
+## [GitLab organization](https://github.com/sagemath/sage/wiki/Infrastructure:-GitLab-organization)
+* [gitlab.com/sagemath](https://gitlab.com/sagemath)
 * [Owners](https://gitlab.com/groups/sagemath/-/group_members) as of 2024-06: @roed.math, @dimpase, @embray, @fchapoton2, @harald.schilly, @saraedum, @defeo, @master.sage, @nthiery, @slel, @videlec; review requested by @mkoeppe 2024-06-25.
 
 ## OpenCollective donations: [opencollective.com/sage_math](https://opencollective.com/sage_math)
