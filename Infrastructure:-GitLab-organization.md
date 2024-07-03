@@ -1,1 +1,1 @@
-To be filled
+* [Owners](https://gitlab.com/groups/sagemath/-/group_members) as of 2024-06: @roed.math, @dimpase, @embray, @fchapoton2, @harald.schilly, @saraedum, @defeo, @master.sage, @nthiery, @slel, @videlec; review requested by @mkoeppe 2024-06-25.
