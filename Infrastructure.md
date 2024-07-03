@@ -15,7 +15,7 @@ Please mark which services still need to find a new home, with the system requir
 
 ## [GitLab organization](https://github.com/sagemath/sage/wiki/Infrastructure:-GitLab-organization)
 * [gitlab.com/sagemath](https://gitlab.com/sagemath)
-* [Owners](https://gitlab.com/groups/sagemath/-/group_members) as of 2024-06: @roed.math, @dimpase, @embray, @fchapoton2, @harald.schilly, @saraedum, @defeo, @master.sage, @nthiery, @slel, @videlec; review requested by @mkoeppe 2024-06-25.
+* Managers as of 2024-06: @roed.math, @dimpase, @embray, @fchapoton2, @harald.schilly, @saraedum, @defeo, @master.sage, @nthiery, @slel, @videlec; review requested by @mkoeppe 2024-06-25.
 
 ## OpenCollective donations: [opencollective.com/sage_math](https://opencollective.com/sage_math)
 * Managers as of 2024-06: @dimpase, @haraldschilly
