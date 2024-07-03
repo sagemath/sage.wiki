@@ -25,8 +25,7 @@ Please mark which services still need to find a new home, with the system requir
 
 ## [DockerHub organization](https://github.com/sagemath/sage/wiki/Infrastructure:-DockerHub-organization)
 * [hub.docker.com/u/sagemath](https://hub.docker.com/u/sagemath/)
-* purpose: distribute [SageMath Docker images](https://github.com/sagemath/sage/wiki/Distribution#official-sagemath-docker-images)
-* [Owners](https://hub.docker.com/orgs/sagemath/members) as of 2024-06: @saraedum, @mkoeppe, @soehms, sagemath-admins-private@googlegroups.com
+* Managers as of 2024-06: @saraedum, @mkoeppe, @soehms, sagemath-admins-private@googlegroups.com
 
 ## [sagemath.netlify.app](https://sagemath.netlify.app/)
 
