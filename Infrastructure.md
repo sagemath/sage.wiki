@@ -27,8 +27,8 @@ Please mark which services still need to find a new home, with the system requir
 * [hub.docker.com/u/sagemath](https://hub.docker.com/u/sagemath/)
 * Managers as of 2024-06: @saraedum, @mkoeppe, @soehms, sagemath-admins-private@googlegroups.com
 
-## [sagemath.netlify.app](https://sagemath.netlify.app/)
-
+## [netlify](https://github.com/sagemath/sage/wiki/Infrastructure:-netlify)
+* [sagemath.netlify.app](https://sagemath.netlify.app/)
 * purpose: Documentation deployed by GH Actions workflow [doc-publish.yml](https://github.com/sagemath/sage/blob/develop/.github/workflows/doc-publish.yml)
 * admin as of 2024-06: @kwankyu (see [#34874](https://github.com/sagemath/sage/issues/34874))
 * configured via `NETLIFY_AUTH_TOKEN`, `NETLIFY_SITE_ID` in "Settings / Security / Repository secrets" (sagemath/sage).
