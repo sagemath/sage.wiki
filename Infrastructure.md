@@ -31,7 +31,7 @@ Please mark which services still need to find a new home, with the system requir
 * [sagemath.netlify.app](https://sagemath.netlify.app/)
 * Managers as of 2024-07: @kwankyu
 
-## Google Groups
+## [Google Groups](https://github.com/sagemath/sage/wiki/Infrastructure:-Google-Groups)
 
 * Listed as [support groups](https://www.sagemath.org/help-groups.html)
   * [sage-support](http://groups.google.com/group/sage-support/) (owners??)
