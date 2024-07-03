@@ -5,9 +5,7 @@ Please mark which services still need to find a new home, with the system requir
 
 # Current services
 
-## [GitHub organization](https://github.com/sagemath/sage/wiki/Infrastructure:-GitHub-organization)
-
-* Site: [github.com/sagemath](https://github.com/sagemath)
+## [GitHub organization](https://github.com/sagemath/sage/wiki/Infrastructure:-GitHub-organization): [github.com/sagemath](https://github.com/sagemath)
 * Managers as of 2024-06: @fchapoton, @haraldschilly, @jhpalmieri, @jplab, @mkoeppe, @nthiery, @roed314, @saraedum, @vbraun, @williamstein
 
 
