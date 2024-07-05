@@ -22,6 +22,7 @@ Please mark which services still need to find a new home, with the system requir
 * Managers as of 2024-06: @dimpase, @haraldschilly
 
 ## [PyPI](https://github.com/sagemath/sage/wiki/Infrastructure:-PyPI)
+* Main service: maintain projects deployed to the Python Package Index (PyPI).
 
 ## [DockerHub organization](https://github.com/sagemath/sage/wiki/Infrastructure:-DockerHub-organization)
 * Main service: [hub.docker.com/u/sagemath](https://hub.docker.com/u/sagemath/)
