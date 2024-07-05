@@ -29,7 +29,7 @@ Please mark which services still need to find a new home, with the system requir
 * Managers as of 2024-06: @saraedum, @mkoeppe, @soehms, sagemath-admins-private@googlegroups.com
 
 ## [netlify](https://github.com/sagemath/sage/wiki/Infrastructure:-netlify)
-* [sagemath.netlify.app](https://sagemath.netlify.app/)
+* Main service: maintain docs deployed to [sagemath.netlify.app](https://sagemath.netlify.app/)
 * Managers as of 2024-07: @kwankyu
 
 ## [Google Groups](https://github.com/sagemath/sage/wiki/Infrastructure:-Google-Groups)
