@@ -6,26 +6,26 @@ Please mark which services still need to find a new home, with the system requir
 # Current services
 
 ## [GitHub organization](https://github.com/sagemath/sage/wiki/Infrastructure:-GitHub-organization)
-* Main service: [github.com/sagemath](https://github.com/sagemath)
+* Main service: maintain [github.com/sagemath](https://github.com/sagemath)
 * Managers as of 2024-06: @fchapoton, @haraldschilly, @jhpalmieri, @jplab, @mkoeppe, @nthiery, @roed314, @saraedum, @vbraun, @williamstein
 
 ## GitHub donations 
-* Main service: [github.com/sponsors/sagemath](https://github.com/sponsors/sagemath)
+* Main service: maintain [github.com/sponsors/sagemath](https://github.com/sponsors/sagemath)
 * Managers as of 2024-06: @dimpase, @haraldschilly
 
 ## [GitLab organization](https://github.com/sagemath/sage/wiki/Infrastructure:-GitLab-organization)
-* Main service: [gitlab.com/sagemath](https://gitlab.com/sagemath)
+* Main service: maintain [gitlab.com/sagemath](https://gitlab.com/sagemath)
 * Managers as of 2024-06: @roed.math, @dimpase, @embray, @fchapoton2, @harald.schilly, @saraedum, @defeo, @master.sage, @nthiery, @slel, @videlec; review requested by @mkoeppe 2024-06-25.
 
 ## OpenCollective donations
-* Main service: [opencollective.com/sage_math](https://opencollective.com/sage_math)
+* Main service: maintain [opencollective.com/sage_math](https://opencollective.com/sage_math)
 * Managers as of 2024-06: @dimpase, @haraldschilly
 
 ## [PyPI](https://github.com/sagemath/sage/wiki/Infrastructure:-PyPI)
 * Main service: maintain projects deployed to the Python Package Index (PyPI).
 
 ## [DockerHub organization](https://github.com/sagemath/sage/wiki/Infrastructure:-DockerHub-organization)
-* Main service: [hub.docker.com/u/sagemath](https://hub.docker.com/u/sagemath/)
+* Main service: maintain [hub.docker.com/u/sagemath](https://hub.docker.com/u/sagemath/)
 * Managers as of 2024-06: @saraedum, @mkoeppe, @soehms, sagemath-admins-private@googlegroups.com
 
 ## [netlify](https://github.com/sagemath/sage/wiki/Infrastructure:-netlify)
