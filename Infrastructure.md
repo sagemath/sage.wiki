@@ -14,7 +14,7 @@ Please mark which services still need to find a new home, with the system requir
 * Managers as of 2024-06: @dimpase, @haraldschilly
 
 ## [GitLab organization](https://github.com/sagemath/sage/wiki/Infrastructure:-GitLab-organization)
-* Main service: maintain [gitlab.com/sagemath](https://gitlab.com/sagemath)
+* Main service: [gitlab.com/sagemath](https://gitlab.com/sagemath)
 * Managers as of 2024-06: @roed.math, @dimpase, @embray, @fchapoton2, @harald.schilly, @saraedum, @defeo, @master.sage, @nthiery, @slel, @videlec; review requested by @mkoeppe 2024-06-25.
 
 ## OpenCollective donations
