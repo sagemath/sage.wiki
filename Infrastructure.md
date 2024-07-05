@@ -10,7 +10,7 @@ Please mark which services still need to find a new home, with the system requir
 * Managers as of 2024-06: @fchapoton, @haraldschilly, @jhpalmieri, @jplab, @mkoeppe, @nthiery, @roed314, @saraedum, @vbraun, @williamstein
 
 ## GitHub donations 
-* [github.com/sponsors/sagemath](https://github.com/sponsors/sagemath)
+* Main service: maintain [github.com/sponsors/sagemath](https://github.com/sponsors/sagemath)
 * Managers as of 2024-06: @dimpase, @haraldschilly
 
 ## [GitLab organization](https://github.com/sagemath/sage/wiki/Infrastructure:-GitLab-organization)
