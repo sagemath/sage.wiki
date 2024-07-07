@@ -17,7 +17,7 @@ Welcome Sage contributors! Have fun with current Sage development information.
 ## [Issues and PRs](https://github.com/sagemath/sage/issues?q=is:open+sort:updated-desc)
 
 - [Blockers](https://github.com/sagemath/sage/issues?q=is:open+label:"p:+blocker+/+1"+sort:created-desc) and
-  [criticals](https://github.com/sagemath/sage/issues?q=is:open+label:"p:+critical+/+1"+sort:created-desc) &nbsp;&bull;&nbsp;
+  [criticals](https://github.com/sagemath/sage/issues?q=is:open+label:"p:+critical+/+2"+sort:created-desc) &nbsp;&bull;&nbsp;
   [Bug reports](https://github.com/sagemath/sage/issues?q=is:issue+is:open+label:"t:+bug"+sort:created-desc) &nbsp;&bull;&nbsp;
   [Other issues](https://github.com/sagemath/sage/issues?q=is:issue+is:open+-label:"t:+bug"+sort:created-desc) 
 - [PRs that need review](https://github.com/sagemath/sage/pulls?q=is:pr+is:open+label:"s:+needs+review"+sort:created-desc) &nbsp;&bull;&nbsp;
