@@ -269,7 +269,7 @@ NTL has been upgraded from 11.4.3 to 11.5.1. [#37251](https://github.com/sagemat
 
 SciPy has been upgraded to 1.12 ([release notes](https://scipy.github.io/devdocs/release/1.12.0-notes.html)). [#37266](https://github.com/sagemath/sage/pull/37266)
 
-FLINT has been upgraded to 3.1.3. The new optional package [python_flint](https://github.com/flintlib/python-flint) provides alternative bindings to the FLINT library. We have added it as preparation for an upgrade of SymPy. [#37203](https://github.com/sagemath/sage/pull/37203) [https://github.com/sagemath/sage/pull/37224](#37224)
+FLINT has been upgraded to 3.1.3. The new optional package [python_flint](https://github.com/flintlib/python-flint) provides alternative bindings to the FLINT library. We have added it as preparation for a later upgrade of SymPy. [#37203](https://github.com/sagemath/sage/pull/37203) [#37224](https://github.com/sagemath/sage/pull/37224)
 
 SymPy has been upgraded to 1.12.1, a small maintenance update ([release notes](https://github.com/sympy/sympy/wiki/release-notes-for-1.12.1)). [#38141](https://github.com/sagemath/sage/pull/38141)
 
