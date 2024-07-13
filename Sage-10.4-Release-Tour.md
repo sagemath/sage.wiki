@@ -275,21 +275,19 @@ SymPy has been upgraded to 1.12.1, a small maintenance update ([release notes](h
 
 gnumake_tokenpool [#37498](https://github.com/sagemath/sage/pull/37498)
 
-jupyter-sphinx 0.5.3. [#37637](https://github.com/sagemath/sage/pull/37637)
-
 gc 8.2.6, libatomic_ops 7.8.2 [#37249](https://github.com/sagemath/sage/pull/37249) [#37931](https://github.com/sagemath/sage/pull/37931)
 
 ECL 24.5.10 [#38009](https://github.com/sagemath/sage/pull/38009)
 
 openssl 3.2.2 [#38157](https://github.com/sagemath/sage/pull/38157)
 
-Various Python package upgrades [#38101](https://github.com/sagemath/sage/pull/38101)
+Various Python package upgrades [#37637](https://github.com/sagemath/sage/pull/37637) [#38101](https://github.com/sagemath/sage/pull/38101) [#38226](https://github.com/sagemath/sage/pull/38226)
 
 ### Python and Cython
 
 Sage continues to support system Python installations of versions 3.9.x to 3.12.x; support for Python 3.12 is now considered stable. The version of Python that is installed when no suitable system Python is available has been updated to 3.12.4 ([release notes](https://docs.python.org/3/whatsnew/changelog.html#python-3-12-4-final)). [#37834](https://github.com/sagemath/sage/pull/37834) [#37914](https://github.com/sagemath/sage/pull/37914)
 
-The Sage distribution now builds wheels of Python packages using `build`, version 1.2.1, which has been made a standard package. Other Python build and packaging tools upgraded include: `pip` 24, `setuptools` 69.5.1, `hatchling` 1.22.5, `hatch_fancy_pypi_readme` 24.1.0, `platformdirs` 4.2.0, `packaging` 24.0, `trove_classifiers` 2024.4.10, `wheel` 0.43.0. [#35618](https://github.com/sagemath/sage/pull/35618) [#37277](https://github.com/sagemath/sage/pull/37277) [#37300](https://github.com/sagemath/sage/pull/37300)
+The Sage distribution now builds wheels of Python packages using `build`, version 1.2.1, which has been made a standard package. Other Python build and packaging tools upgraded include: `pip` 24, `setuptools` 69.5.1, `hatchling` 1.22.5, `platformdirs` 4.2.0, `packaging` 24.0, `setuptools_scm` 8.1.0, `trove_classifiers` 2024.4.10, `wheel` 0.43.0. [#35618](https://github.com/sagemath/sage/pull/35618) [#37277](https://github.com/sagemath/sage/pull/37277) [#37300](https://github.com/sagemath/sage/pull/37300) [#38226](https://github.com/sagemath/sage/pull/38226)
 
 Cython has been upgraded to 3.0.10. [#37584](https://github.com/sagemath/sage/pull/37584)
 
