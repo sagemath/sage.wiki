@@ -37,7 +37,7 @@ Welcome Sage contributors! Have fun with current Sage development information.
 
 ## [Documentation](https://deploy-livedoc--sagemath.netlify.app/html/en)
 
-- [Reference Manual](https://deploy-livedoc--sagemath.netlify.app/html/en/reference/index.html) &nbsp;&bull;&nbsp; [Developer Guide](https://deploy-livedoc--sagemath.netlify.app/html/en/developer/index.html) &nbsp;&bull;&nbsp; [Installation Guide](https://deploy-livedoc--sagemath.netlify.app/html/en/installation/index.html)
+- [Reference Manual](https://doc-release--sagemath.netlify.app/html/en/reference/index.html) &nbsp;&bull;&nbsp; [Developer Guide](https://doc-release--sagemath.netlify.app/html/en/developer/index.html) &nbsp;&bull;&nbsp; [Installation Guide](https://doc-release--sagemath.netlify.app/html/en/installation/index.html)
 
 ## [Release Tours](https://wiki.sagemath.org/ReleaseTours)
 
