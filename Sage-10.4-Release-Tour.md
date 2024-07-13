@@ -174,6 +174,10 @@ The Reference Manual in HTML format now provides links for each class, function,
 
 <img width="634" alt="Screenshot 2024-04-25 at 4 06 29 PM" src="https://github.com/sagemath/sage/assets/8345221/382e6346-67b9-4273-9828-66de8402c0d7">
 
+### Version selector
+
+The documentation in HTML format now offers a dropdown menu for selecting a different version of the documentation. [#38285](https://github.com/sagemath/sage/pull/38285)
+
 ### Tabs in EXAMPLES
 
 Example code is now available also in pure Python form, along with Sage code (and live Sage code if live doc is available), in tabs for each EXAMPLES block. [#37083](https://github.com/sagemath/sage/pull/37083)
@@ -213,7 +217,7 @@ The **Build&Test** workflow, automatically run on every pull request, now gives 
 
 The annotations of doctest failures in the "Files changed" tab become available when the run of the whole testsuite (`sage -t --long`) has been completed. To reduce the wait, `sage -t --long` has been split into multiple parallel jobs. Crashes during doctests, for example segmentation faults, are now annotated in the source code as well. [#37738](https://github.com/sagemath/sage/pull/37738) [#38090](https://github.com/sagemath/sage/pull/38090)
 
-The banner of the documentation preview now displays links back to the PR and to the diff of the generated documentation. [#38127](https://github.com/sagemath/sage/pull/38127) [#38129](https://github.com/sagemath/sage/pull/38129) [#38213](https://github.com/sagemath/sage/pull/38213)
+The banner of the documentation preview now displays links back to the PR and to the diff of the generated documentation. [#38127](https://github.com/sagemath/sage/pull/38127) [#38129](https://github.com/sagemath/sage/pull/38129) [#38213](https://github.com/sagemath/sage/pull/38213) [#38332](https://github.com/sagemath/sage/pull/38332)
 
 The "CI Fix" mechanism has been switched from the "p: blocker" label to the new "p: CI Fix" label. [#37950](https://github.com/sagemath/sage/pull/37950)
 
@@ -344,7 +348,7 @@ Previously deprecated functionality has been removed. [#37312](https://github.co
 
 ## Availability of Sage 10.4 and installation help
 
-The Sage 10.4 release cycle started in March 2024. The first development release, 10.4.beta0, was tagged on 2024-03-25. The first release candidate, 10.4.rc0, was tagged on 2024-06-22. The current release candidate is 10.4.rc2, tagged on 2024-07-05.
+The Sage 10.4 release cycle started in March 2024. The first development release, 10.4.beta0, was tagged on 2024-03-25. The first release candidate, 10.4.rc0, was tagged on 2024-06-22. The current release candidate is 10.4.rc3, tagged on 2024-07-12.
 
 **Please read our updated [Sage Installation Guide](https://deploy-livedoc--sagemath.netlify.app/html/en/installation/index.html).** [#37184](https://github.com/sagemath/sage/pull/37184) [#37309](https://github.com/sagemath/sage/pull/37309) [#37411](https://github.com/sagemath/sage/pull/37411)
 
