@@ -176,7 +176,7 @@ The Reference Manual in HTML format now provides links for each class, function,
 
 ### Version selector
 
-The documentation in HTML format now offers a dropdown menu for selecting a different version of the documentation. [#38285](https://github.com/sagemath/sage/pull/38285)
+The documentation in HTML format now offers a dropdown menu for selecting a different version of the documentation. We strive to maintain documentations for stable releases up to last 2 years. [#38285](https://github.com/sagemath/sage/pull/38285)
 
 ### Tabs in EXAMPLES
 
