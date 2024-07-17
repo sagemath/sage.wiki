@@ -217,7 +217,7 @@ The **Build&Test** workflow, automatically run on every pull request, now gives 
 
 The annotations of doctest failures in the "Files changed" tab become available when the run of the whole testsuite (`sage -t --long`) has been completed. To reduce the wait, `sage -t --long` has been split into multiple parallel jobs. Crashes during doctests, for example segmentation faults, are now annotated in the source code as well. [#37738](https://github.com/sagemath/sage/pull/37738) [#38090](https://github.com/sagemath/sage/pull/38090)
 
-The banner of the documentation preview now displays links back to the PR and to the diff of the generated documentation. [#38127](https://github.com/sagemath/sage/pull/38127) [#38129](https://github.com/sagemath/sage/pull/38129) [#38213](https://github.com/sagemath/sage/pull/38213) [#38332](https://github.com/sagemath/sage/pull/38332)
+The banner of the documentation preview now displays links back to the PR and to the diff of the generated documentation. [#38127](https://github.com/sagemath/sage/pull/38127) [#38129](https://github.com/sagemath/sage/pull/38129) [#38213](https://github.com/sagemath/sage/pull/38213) [#38332](https://github.com/sagemath/sage/pull/38332) [#38353](https://github.com/sagemath/sage/pull/38353)
 
 The "CI Fix" mechanism has been switched from the "p: blocker" label to the new "p: CI Fix" label. [#37950](https://github.com/sagemath/sage/pull/37950)
 
@@ -297,17 +297,19 @@ cypari2 2.1.5, memory_allocator 0.1.4 [#37665](https://github.com/sagemath/sage/
 
 The SCIP Optimization Suite has been updated to version 9. This includes updates of `scip` to 9.0.1, `scip_sdp` to 4.4, `soplex` to 7.0.1, `papilo` to 2.2.1, PySCIPOpt to 5, and of the dependency `onetbb` to 2021.12.0. [#37392](https://github.com/sagemath/sage/pull/37392) [#37494](https://github.com/sagemath/sage/pull/37494) [#38147](https://github.com/sagemath/sage/pull/38147)
 
-The optional packages igraph and python_igraph have been upgraded to versions 0.10.12, 0.11.5 ([release notes](https://github.com/igraph/python-igraph/blob/main/CHANGELOG.md)). [#37819](https://github.com/sagemath/sage/pull/37819)
+The packages `igraph` and `python_igraph` have been upgraded to versions 0.10.12, 0.11.5 ([release notes](https://github.com/igraph/python-igraph/blob/main/CHANGELOG.md)). [#37819](https://github.com/sagemath/sage/pull/37819)
 
-The optional packages normaliz and pynormaliz have been upgraded to 3.10.3, 2.20. [#38140](https://github.com/sagemath/sage/pull/38140) [#38260](https://github.com/sagemath/sage/pull/38260)
+The packages `normaliz` and `pynormaliz` have been upgraded to 3.10.3, 2.20. [#38140](https://github.com/sagemath/sage/pull/38140) [#38260](https://github.com/sagemath/sage/pull/38260)
 
-polymake has been upgraded to 4.12 ([release notes](https://polymake.org/doku.php/news/release_4_12)). [#38140](https://github.com/sagemath/sage/pull/38140)
+`polymake` has been upgraded to 4.12 ([release notes](https://polymake.org/doku.php/news/release_4_12)). [#38140](https://github.com/sagemath/sage/pull/38140)
 
-The polynomial system solver msolve has been upgraded from 0.5.0 to 0.6.5. [#37673](https://github.com/sagemath/sage/pull/37673)
+The polynomial system solver `msolve` has been upgraded from 0.5.0 to 0.6.5. [#37673](https://github.com/sagemath/sage/pull/37673)
 
-The optional package FriCAS has been upgraded to 1.3.10 and now uses SBCL (if a suitable version is installed as a system package) instead of ECL as the Common Lisp implementation. [#37041](https://github.com/sagemath/sage/pull/37041)
+The package `fricas` has been upgraded to 1.3.10 and now uses SBCL (if a suitable version is installed as a system package) instead of ECL as the Common Lisp implementation. [#37041](https://github.com/sagemath/sage/pull/37041)
 
-The optional package tdlib (treedec) has been upgraded to 0.9.3. [#38163](https://github.com/sagemath/sage/pull/38163)
+The package `tdlib` (treedec) has been upgraded to 0.9.3. [#38163](https://github.com/sagemath/sage/pull/38163)
+
+The packages `sage_numerical_backends_coin`, `sage_numerical_backends_cplex`, and `sage_numerical_backends_gurobi` have been upgraded to 10.4. This upgrade makes these packages compatible with Cython 3. [#38319](https://github.com/sagemath/sage/pull/38319)
 
 `pycryptosat` has been reduced to a "pip" package. [#37669](https://github.com/sagemath/sage/pull/37669)
 
@@ -346,7 +348,7 @@ Previously deprecated functionality has been removed. [#37312](https://github.co
 
 ## Availability of Sage 10.4 and installation help
 
-The Sage 10.4 release cycle started in March 2024. The first development release, 10.4.beta0, was tagged on 2024-03-25. The first release candidate, 10.4.rc0, was tagged on 2024-06-22. The current release candidate is 10.4.rc3, tagged on 2024-07-12.
+The Sage 10.4 release cycle started in March 2024. The first development release, 10.4.beta0, was tagged on 2024-03-25. The first release candidate, 10.4.rc0, was tagged on 2024-06-22. The current release candidate is 10.4.rc4, tagged on 2024-07-17.
 
 **Please read our updated [Sage Installation Guide](https://deploy-livedoc--sagemath.netlify.app/html/en/installation/index.html).** [#37184](https://github.com/sagemath/sage/pull/37184) [#37309](https://github.com/sagemath/sage/pull/37309) [#37411](https://github.com/sagemath/sage/pull/37411)
 
