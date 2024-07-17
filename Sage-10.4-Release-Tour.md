@@ -93,8 +93,7 @@ Binary matroid of rank 3 on 7 elements, type (3, 0)
 
 ## Polyhedral geometry
 
-Maximal angles between convex cones. [#37854](https://github.com/sagemath/sage/pull/37854)
-
+Method measuring maximal angles between convex cones was added. [#37854](https://github.com/sagemath/sage/pull/37854)
 
 ## Arithmetic geometry
 
