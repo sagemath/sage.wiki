@@ -1,6 +1,6 @@
+Sage 10.4 was released on July 19, 2024. This is the current stable version.
 
-These are the work-in-progress release notes for the upcoming 10.4 release (2024); [contributions are welcome](https://groups.google.com/g/sage-devel/c/RXZwPQ_krXY/m/-9OXX3nbBgAJ). 
-For the current stable version, see the [Sage 10.3 Release Tour](https://github.com/sagemath/sage/wiki/Sage-10.3-Release-Tour) (March 2024).
+Here is an overview of some of the main changes in version 10.4.
 
 ## Linear algebra
 
