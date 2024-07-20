@@ -1,4 +1,4 @@
-Sage 10.3 was released on Mar 19, 2024. This is the current stable version.
+Sage 10.3 was released on Mar 19, 2024. 
 
 Here is an overview of some of the main changes in version 10.3.
 
