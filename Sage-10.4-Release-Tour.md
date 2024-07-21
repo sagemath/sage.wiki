@@ -243,7 +243,7 @@ Linking to Sage repository files has been standardized using the new Sphinx role
 
 ### Modularization changes
 
-Our GH Actions running on every release now build platform-independent wheels for the distribution packages [sagemath-environment](https://pypi.org/project/sagemath-environment/10.4b5/#files), [sage-setup](https://pypi.org/project/sage-setup/10.4b5/#files), [sage-sws2rst](https://pypi.org/project/sage-sws2rst/10.4b5/#files). We provide platform wheels for more modularized distributions: To [sagemath-objects](https://pypi.org/project/sagemath-objects/10.4b5/#files) and [sagemath-categories](https://pypi.org/project/sagemath-categories/10.4b5/#files), we add [sagemath-bliss](https://pypi.org/project/sagemath-bliss/10.4b8/#files), [sagemath-coxeter3](https://pypi.org/project/sagemath-coxeter3/10.4b8/#files), [sagemath-mcqd](https://pypi.org/project/sagemath-mcqd/10.4b8/#files), and [sagemath-tdlib](https://pypi.org/project/sagemath-tdlib/10.4b8/#files). Also, macOS arm64 wheels are now additionally built. [#36525](https://github.com/sagemath/sage/pull/36525) [#37099](https://github.com/sagemath/sage/pull/37099) [#37503](https://github.com/sagemath/sage/pull/37503) [#38200](https://github.com/sagemath/sage/pull/38200)
+Our GH Actions running on every release now build platform-independent wheels for the distribution packages [sagemath-environment](https://pypi.org/project/sagemath-environment/10.4/#files), [sage-setup](https://pypi.org/project/sage-setup/10.4/#files), [sage-sws2rst](https://pypi.org/project/sage-sws2rst/10.4/#files). We provide platform wheels for more modularized distributions: To [sagemath-objects](https://pypi.org/project/sagemath-objects/10.4/#files) and [sagemath-categories](https://pypi.org/project/sagemath-categories/10.4/#files), we add [sagemath-bliss](https://pypi.org/project/sagemath-bliss/10.4/#files), [sagemath-coxeter3](https://pypi.org/project/sagemath-coxeter3/10.4b8/#files), [sagemath-mcqd](https://pypi.org/project/sagemath-mcqd/10.4/#files), and [sagemath-tdlib](https://pypi.org/project/sagemath-tdlib/10.4/#files). Also, macOS arm64 wheels are now additionally built. [#36525](https://github.com/sagemath/sage/pull/36525) [#37099](https://github.com/sagemath/sage/pull/37099) [#37503](https://github.com/sagemath/sage/pull/37503) [#38200](https://github.com/sagemath/sage/pull/38200)
 
 Many source files now carry `# sage_setup: distribution` directives. These directives at the top of the source files inform developers about the assignment of modules to the existing pip-installable distributions. [#38088](https://github.com/sagemath/sage/pull/38088)
 
@@ -317,7 +317,7 @@ The packages `sage_numerical_backends_coin`, `sage_numerical_backends_cplex`, an
 Sage now uses cryptographically secure SHA-256 hashes for authenticating downloaded upstream tarballs. [#37726](https://github.com/sagemath/sage/pull/37726)
 
 For a list of all packages and their versions, see
-* https://repology.org/projects/?inrepo=sagemath_develop
+* https://repology.org/projects/?inrepo=sagemath_stable
 
 ## Deprecations
 
@@ -346,8 +346,6 @@ Previously deprecated functionality has been removed. [#37312](https://github.co
 
 
 ## Availability of Sage 10.4 and installation help
-
-The Sage 10.4 release cycle started in March 2024. The first development release, 10.4.beta0, was tagged on 2024-03-25. The first release candidate, 10.4.rc0, was tagged on 2024-06-22. The current release candidate is 10.4.rc4, tagged on 2024-07-17.
 
 **Please read our updated [Sage Installation Guide](https://deploy-livedoc--sagemath.netlify.app/html/en/installation/index.html).** [#37184](https://github.com/sagemath/sage/pull/37184) [#37309](https://github.com/sagemath/sage/pull/37309) [#37411](https://github.com/sagemath/sage/pull/37411)
 
@@ -409,4 +407,4 @@ Visit [sage-support](https://groups.google.com/forum/#!forum/sage-support) for i
 
 * [GitHub issues/PRs with milestone 10.4](https://github.com/sagemath/sage/milestone/156)
 
-* [Diff from 10.3](https://github.com/sagemath/sage/compare/10.3...develop#files_bucket)
+* [Diff from 10.3](https://github.com/sagemath/sage/compare/10.3...10.4#files_bucket)
