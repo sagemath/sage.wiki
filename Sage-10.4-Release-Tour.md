@@ -216,7 +216,7 @@ The **Build & Test** workflow, automatically run on every pull request, now give
 
 The annotations of doctest failures in the "Files changed" tab become available when the run of the whole testsuite (`sage -t --long`) has been completed. To reduce the wait, `sage -t --long` has been split into multiple parallel jobs. Crashes during doctests, for example segmentation faults, are now annotated in the source code as well. [#37738](https://github.com/sagemath/sage/pull/37738) [#38090](https://github.com/sagemath/sage/pull/38090)
 
-The banner of the documentation preview now displays links back to the PR and to the diff of the generated documentation. [#38127](https://github.com/sagemath/sage/pull/38127) [#38129](https://github.com/sagemath/sage/pull/38129) [#38213](https://github.com/sagemath/sage/pull/38213) [#38332](https://github.com/sagemath/sage/pull/38332) [#38353](https://github.com/sagemath/sage/pull/38353)
+The banner of the documentation preview now displays links back to the PR and to the diff of the generated documentation. [#38127](https://github.com/sagemath/sage/pull/38127) [#38129](https://github.com/sagemath/sage/pull/38129) [#38213](https://github.com/sagemath/sage/pull/38213) [#38332](https://github.com/sagemath/sage/pull/38332) [#38353](https://github.com/sagemath/sage/pull/38353) [#38378](https://github.com/sagemath/sage/pull/38378)
 
 The "CI Fix" mechanism has been switched from the "p: blocker" label to the new "p: CI Fix" label. [#37950](https://github.com/sagemath/sage/pull/37950)
 
