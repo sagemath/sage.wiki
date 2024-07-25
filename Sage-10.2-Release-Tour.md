@@ -1,6 +1,6 @@
 Sage 10.2 was released on Dec 3, 2023. 
 
-Here is an overview of some of the main changes in version 10.2.
+Here is an overview of some of the main changes in this version.
 
 ## Algebraic topology
 
