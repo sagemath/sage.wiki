@@ -4,15 +4,15 @@ For the current stable version, see the [Sage 10.4 Release Tour](https://github.
 
 ## Package upgrades
 
-`ecm` 7.0.6 https://github.com/sagemath/sage/pull/38344, https://github.com/sagemath/sage/pull/38345
+`ecm` 7.0.6 [#38344](https://github.com/sagemath/sage/pull/38344), [#38345](https://github.com/sagemath/sage/pull/38345)
 
 `fpylll` 0.6.1 [#38231](https://github.com/sagemath/sage/pull/38231)
 
-`libffi` 3.4.6 https://github.com/sagemath/sage/pull/38308
+`libffi` 3.4.6 [#38308](https://github.com/sagemath/sage/pull/38308)
 
 ### Optional packages
 
-`mathics` https://github.com/sagemath/sage/pull/37395
+`mathics` [#37395](https://github.com/sagemath/sage/pull/37395)
 
 ## Development tools
 
@@ -24,14 +24,14 @@ Binary wheels are now built also for `musllinux` platforms and the `aarch64` arc
 ## Deprecations
 
 Global imports:
-- `GroupExp_Class`, `GroupExpElement`, `GroupSemidirectProductElement` https://github.com/sagemath/sage/pull/38238
+- `GroupExp_Class`, `GroupExpElement`, `GroupSemidirectProductElement` [#38238](https://github.com/sagemath/sage/pull/38238)
 
 `is_...` functions:
-- `is_ChowCycle`, `is_CohomologyClass`, `is_Divisor`, `is_ToricDivisor` https://github.com/sagemath/sage/pull/38277
-- `is_Infinite` https://github.com/sagemath/sage/pull/38278
-- `is_SymmetricFunction` https://github.com/sagemath/sage/pull/38279
-- `is_AlphabeticStringMonoidElement`, `is_BinaryStringMonoidElement`, `is_HexadecimalStringMonoidElement`, `is_OctalStringMonoidElement`, `is_Radix64StringMonoidElement`, `is_StringMonoidElement` https://github.com/sagemath/sage/pull/38280
-- `is_Ring` https://github.com/sagemath/sage/pull/38288
+- `is_ChowCycle`, `is_CohomologyClass`, `is_Divisor`, `is_ToricDivisor` [#38277](https://github.com/sagemath/sage/pull/38277)
+- `is_Infinite` [#38278](https://github.com/sagemath/sage/pull/38278)
+- `is_SymmetricFunction` [#38279](https://github.com/sagemath/sage/pull/38279)
+- `is_AlphabeticStringMonoidElement`, `is_BinaryStringMonoidElement`, `is_HexadecimalStringMonoidElement`, `is_OctalStringMonoidElement`, `is_Radix64StringMonoidElement`, `is_StringMonoidElement` [#38280](https://github.com/sagemath/sage/pull/38280)
+- `is_Ring` [#38288](https://github.com/sagemath/sage/pull/38288)
 
 ## Availability of Sage 10.5 and installation help
 
