@@ -409,6 +409,6 @@ Visit [sage-support](https://groups.google.com/forum/#!forum/sage-support) for i
 
 ## More details
 
-* [GitHub issues/PRs with milestone 10.4](https://github.com/sagemath/sage/milestone/156)
+* [GitHub issues/PRs with milestone 10.4](https://github.com/sagemath/sage/milestone/156?closed=1)
 
 * [Diff from 10.3](https://github.com/sagemath/sage/compare/10.3...10.4#files_bucket)
