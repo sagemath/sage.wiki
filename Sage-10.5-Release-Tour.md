@@ -10,6 +10,10 @@ For the current stable version, see the [Sage 10.4 Release Tour](https://github.
 
 `libffi` 3.4.6 [#38308](https://github.com/sagemath/sage/pull/38308)
 
+`tachyon` 0.99.5 [#36969](https://github.com/sagemath/sage/pull/36969)
+
+`pytest`, `pytest_mock`, `pytest_xdist` are now standard wheel packages. [#37301](https://github.com/sagemath/sage/pull/37301)
+
 ### Optional packages
 
 `mathics` [#37395](https://github.com/sagemath/sage/pull/37395)
@@ -27,15 +31,19 @@ Global imports:
 - `GroupExp_Class`, `GroupExpElement`, `GroupSemidirectProductElement` [#38238](https://github.com/sagemath/sage/pull/38238)
 
 `is_...` functions:
+- `is_Ideal`, `is_LaurentSeries`, `is_MPolynomialIdeal`, `is_MPolynomialRing`, `is_MPowerSeries`, `is_PolynomialQuotientRing`, `is_PolynomialRing`, `is_PolynomialSequence`, `is_PowerSeries`, `is_QuotientRing` [#38266](https://github.com/sagemath/sage/pull/38266)
 - `is_ChowCycle`, `is_CohomologyClass`, `is_Divisor`, `is_ToricDivisor` [#38277](https://github.com/sagemath/sage/pull/38277)
 - `is_Infinite` [#38278](https://github.com/sagemath/sage/pull/38278)
 - `is_SymmetricFunction` [#38279](https://github.com/sagemath/sage/pull/38279)
 - `is_AlphabeticStringMonoidElement`, `is_BinaryStringMonoidElement`, `is_HexadecimalStringMonoidElement`, `is_OctalStringMonoidElement`, `is_Radix64StringMonoidElement`, `is_StringMonoidElement` [#38280](https://github.com/sagemath/sage/pull/38280)
 - `is_Ring` [#38288](https://github.com/sagemath/sage/pull/38288)
+- `is_FunctionFieldElement`, `is_FunctionFieldElement` [#38289](https://github.com/sagemath/sage/pull/38289)
+- `is_LaurentSeriesRing`, `is_MPowerSeriesRing`, `is_PowerSeriesRing` [#38290](https://github.com/sagemath/sage/pull/38290)
 
 ## Availability of Sage 10.5 and installation help
 
 Sage 10.5 has not been released yet. The first development version, 10.5.beta0, was tagged on 2024-07-24.
+The current development version is 10.5.beta1, tagged on 2024-08-03.
 
 ### Sources
 
