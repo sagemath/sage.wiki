@@ -25,6 +25,8 @@ For the current stable version, see the [Sage 10.4 Release Tour](https://github.
 
 Binary wheels are now built also for `musllinux` platforms and the `aarch64` architecture. [#38272](https://github.com/sagemath/sage/pull/38272)
 
+See also https://github.com/sagemath/sage/issues/29705
+
 ## Deprecations
 
 Global imports:
