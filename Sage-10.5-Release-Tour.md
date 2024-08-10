@@ -4,6 +4,8 @@ For the current stable version, see the [Sage 10.4 Release Tour](https://github.
 
 ## Package upgrades
 
+`gcc` 13.3.0 [#38442](https://github.com/sagemath/sage/pull/38442)
+
 `ecm` 7.0.6 [#38344](https://github.com/sagemath/sage/pull/38344), [#38345](https://github.com/sagemath/sage/pull/38345)
 
 `fpylll` 0.6.1 [#38231](https://github.com/sagemath/sage/pull/38231)
@@ -20,6 +22,9 @@ For the current stable version, see the [Sage 10.4 Release Tour](https://github.
 
 ## Development tools
 
+Read our updated Developer Guide. [#38273](https://github.com/sagemath/sage/pull/38273)
+
+The doctest precision tag `# abs tol` now compares complex numbers. [#38433](https://github.com/sagemath/sage/pull/38433)
 
 ## Modularization
 
@@ -41,11 +46,12 @@ Global imports:
 - `is_Ring` [#38288](https://github.com/sagemath/sage/pull/38288)
 - `is_FunctionFieldElement`, `is_FunctionFieldElement` [#38289](https://github.com/sagemath/sage/pull/38289)
 - `is_LaurentSeriesRing`, `is_MPowerSeriesRing`, `is_PowerSeriesRing` [#38290](https://github.com/sagemath/sage/pull/38290)
+- `is_SchemeMorphism`, `is_SchemeTopologicalPoint` [#38296](https://github.com/sagemath/sage/pull/38296)
 
 ## Availability of Sage 10.5 and installation help
 
 Sage 10.5 has not been released yet. The first development version, 10.5.beta0, was tagged on 2024-07-24.
-The current development version is 10.5.beta1, tagged on 2024-08-03.
+The current development version is 10.5.beta2, tagged on 2024-08-10.
 
 ### Sources
 
