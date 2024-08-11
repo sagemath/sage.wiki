@@ -22,7 +22,7 @@ For the current stable version, see the [Sage 10.4 Release Tour](https://github.
 
 ## Development tools
 
-Read our updated Developer Guide. [#38273](https://github.com/sagemath/sage/pull/38273)
+Read our updated [Developer Guide](https://doc-release--sagemath.netlify.app/html/en/developer/index.html). [#38273](https://github.com/sagemath/sage/pull/38273)
 
 The doctest precision tag `# abs tol` now compares complex numbers. [#38433](https://github.com/sagemath/sage/pull/38433)
 
