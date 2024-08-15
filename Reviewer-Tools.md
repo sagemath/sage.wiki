@@ -13,11 +13,26 @@ Usage:`gh-review 12345`
 
 ```bash
 #!/bin/bash
-
-set -ex
+#set -ex
 PR_NUMBER="$1"
 BRANCH_NAME=p/$PR_NUMBER/$(gh pr view "$PR_NUMBER" --json headRefName | jq -r '.headRefName')
-gh pr checkout $PR_NUMBER -b "$BRANCH_NAME" 
+
+# Check if the branch already exists
+if git show-ref --verify --quiet "refs/heads/$BRANCH_NAME"; then
+  echo "Branch '$BRANCH_NAME' already exists."
+
+  # Prompt user for confirmation
+  read -p "Do you want to delete the existing branch and re-checkout? [y/N]: " -r
+  if [[ $REPLY =~ ^[Yy]$ ]]; then
+    # Delete the existing branch
+    git branch -D "$BRANCH_NAME"
+  else
+    echo "Aborting the checkout process."
+    exit 1
+  fi
+fi
+
+gh pr checkout $PR_NUMBER -b "$BRANCH_NAME"
 ```
 
 ### `gh-close-merged`: 
