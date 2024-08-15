@@ -7,7 +7,7 @@ Dependencies:
 
 ### `gh-review`
 
-Create a local branch named `p/12345/pr-description` from a GitHub PR #12345.
+Create a local branch named `p/12345/description` from a GitHub PR #12345.
 
 Usage:`gh-review 12345`
 
@@ -63,6 +63,30 @@ for branch in $(git branch | cut -c 3-); do
         fi
     fi
 done
+```
+
+### `gh-rename`
+
+Rename the current local branch to `p/12345/description` for the PR #12345 created from the branch. 
+This is a utility for the author of the PR.
+
+Usage:`gh-rename 12345`
+
+```bash
+#!/bin/bash
+set -ex
+PR_number=$(gh pr view --json number | jq -r '.number')
+branch_name_github=$(gh pr view "$PR_number" --json headRefName | jq -r '.headRefName')
+
+# Remove "p/" prefix if it exists
+if [[ "$branch_name_github" == p/* ]]; then
+  branch_name_github="${branch_name_github#p/}"
+fi
+
+# Reconstruct the string with the number inserted
+new_branch_name="p/${PR_number}/$branch_name_github"
+
+git branch -m $new_branch_name
 ```
 
 *Acknowledgment:* Thanks, ChatGPT!
