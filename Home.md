@@ -39,7 +39,7 @@ Welcome Sage contributors! Have fun with current Sage development information.
 
 - [Reference Manual](https://doc-release--sagemath.netlify.app/html/en/reference/index.html) &nbsp;&bull;&nbsp; [Developer Guide](https://doc-release--sagemath.netlify.app/html/en/developer/index.html) &nbsp;&bull;&nbsp; [Installation Guide](https://doc-release--sagemath.netlify.app/html/en/installation/index.html)
 
-## [Release Tours](https://wiki.sagemath.org/ReleaseTours)
+## Release Tours
 
 - [10.5](Sage-10.5-Release-Tour) (in development) &nbsp;&bull;&nbsp;
   [10.4](Sage-10.4-Release-Tour) &nbsp;&bull;&nbsp;
@@ -48,7 +48,7 @@ Welcome Sage contributors! Have fun with current Sage development information.
   [10.1](Sage-10.1-Release-Tour) &nbsp;&bull;&nbsp; 
   [10.0](Sage-10.0-Release-Tour) &nbsp;&bull;&nbsp; 
   [9.8](Sage-9.8-Release-Tour) &nbsp;&bull;&nbsp; 
-  [older versions](https://wiki.sagemath.org/ReleaseTours)
+  [older versions](https://github.com/sagemath/sage/releases)
 
 ## [Community](https://www.sagemath.org/development-map.html)
 
