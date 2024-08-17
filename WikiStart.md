@@ -55,6 +55,7 @@ After pushing a branch to a ticket, the ticket will show badges linking to resul
 
 ## Surveying the mathematical software landscape
 
+See [Mathematical software landscape](https://github.com/sagemath/sage/wiki/Mathematical-Software-Landscape)
 
 ## Maintaining the social and technical infrastructure
 
