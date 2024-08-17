@@ -14,6 +14,8 @@ Welcome Sage contributors! Have fun with current Sage development information.
 
 **Unearth hidden treasures** by reviving [git branches from Issues converted from Trac](https://github.com/sagemath/sage/issues?q=sort%3Aupdated-desc+is%3Aopen+Branch%2FCommit+%22Issue+created+by+migration%22+-linked%3Apr) and creating new PRs.
 
+**Contribute to the Sage community** by [answering users' questions](https://wiki.sagemath.org/contribute/AnswerQuestions).
+
 ## [Issues and PRs](https://github.com/sagemath/sage/issues?q=is:open+sort:updated-desc)
 
 - [Blockers](https://github.com/sagemath/sage/issues?q=is:open+label:"p:+blocker+/+1"+sort:created-desc) &nbsp;&bull;&nbsp;
