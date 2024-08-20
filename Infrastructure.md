@@ -150,6 +150,14 @@ Please mark which services still need to find a new home, with the system requir
 ## [trac.sagemath.org](https://trac.sagemath.org)
 * static site serving redirects to GitHub, https://github.com/sagemath/trac.sagemath.org
 
+## [old.files.sagemath.org](http://old.files.sagemath.org/src-old/)
+* has the old stable releases
+* are the old development tarballs are still archived somewhere?
+* hosted at: UW. Other places are the mirrors of it.
+* contact: schilly, vbraun
+* admin: ohanar?
+* https://groups.google.com/g/sage-devel/c/GYKHtknK-CA
+
 # Defunct services
 
 ## sagenb.org
@@ -169,12 +177,9 @@ Please mark which services still need to find a new home, with the system requir
 * purpose: development tools
 * state: has been replaced by using GitHub for development
 
-## files.sagemath.org, fileserver.sagemath.org, old.files.sagemath.org
+## files.sagemath.org, fileserver.sagemath.org
 * purpose: main files, spkgs, and backup of "other" files
 * what's at files.sagemath.org is *exactly* rsync.sagemath.org::sage
-* old.files.sagemath.org has the old stable releases
-* are the old development tarballs are still archived somewhere?
 * hosted at: UW. Other places are the mirrors of it.
 * contact: schilly, vbraun
 * admin: ohanar?
-* https://groups.google.com/g/sage-devel/c/GYKHtknK-CA
