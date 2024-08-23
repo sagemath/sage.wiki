@@ -1,6 +1,6 @@
 * Listed as [support groups](https://www.sagemath.org/help-groups.html)
   * [sage-support](http://groups.google.com/group/sage-support/) ([owners](https://groups.google.com/g/sage-support/members?q=role%3Aowner); [managers](https://groups.google.com/g/sage-support/members?q=role%3Amanager))
-  * [sage-algebra](http://groups.google.com/group/sage-algebra/) (near-inactive; [owners](https://groups.google.com/g/sage-algebra/members?q=role%3Aowner): William Stein, Harald Schilly, Mike Hansen, David Kohel)
+  * [sage-algebra](http://groups.google.com/group/sage-algebra/) (near-inactive; [owners](https://groups.google.com/g/sage-algebra/members?q=role%3Aowner) as of 2024-08: William Stein, Harald Schilly, Mike Hansen, David Kohel)
   * [sage-edu](http://groups.google.com/group/sage-edu/) ([owner](https://groups.google.com/g/sage-edu/members?q=role%3Aowner) as of 2024-06: David Joyner; [manager](https://groups.google.com/g/sage-edu/members?q=role%3Amanager): kcrisman)
 * Listed as [development groups](https://www.sagemath.org/development-groups.html)
   * [sage-devel](https://groups.google.com/group/sage-devel/) ([owners](https://groups.google.com/g/sage-devel/members?q=role%3Aowner); [managers](https://groups.google.com/g/sage-devel/members?q=role%3Amanager))
