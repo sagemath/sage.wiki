@@ -3,7 +3,7 @@
   * [sage-algebra](http://groups.google.com/group/sage-algebra/) (near-inactive; owners??)
   * [sage-edu](http://groups.google.com/group/sage-edu/) ([owner](https://groups.google.com/g/sage-edu/members?q=role%3Aowner) as of 2024-06: David Joyner; [manager](https://groups.google.com/g/sage-edu/members?q=role%3Amanager): kcrisman)
 * Listed as [development groups](https://www.sagemath.org/development-groups.html)
-  * [sage-devel](https://groups.google.com/group/sage-devel/) (owners as of 2024-06: roed, ...)
+  * [sage-devel](https://groups.google.com/group/sage-devel/) ([owners](https://groups.google.com/g/sage-devel/members?q=role%3Aowner); [managers](https://groups.google.com/g/sage-devel/members?q=role%3Amanager))
   * [sage-release](https://groups.google.com/group/sage-release/) ([owners](https://groups.google.com/g/sage-release/members?q=role%3Aowner); [managers](https://groups.google.com/g/sage-release/members?q=role%3Amanager))
   * [sage-coding-theory](http://groups.google.com/group/sage-coding-theory/)  (owners??)
   * [sage-combinat-devel](http://groups.google.com/group/sage-combinat-devel/) ([owners](https://groups.google.com/g/sage-combinat-devel/members?q=role%3Aowner) as of 2024-06: saliola, mhansen, nthiery, hivert; [managers](https://groups.google.com/g/sage-combinat-devel/members?q=role%3Amanager))
