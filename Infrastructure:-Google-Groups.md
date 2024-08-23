@@ -16,7 +16,7 @@
   * sage-askbot-admin
   * sage-conduct (see [CODE_OF_CONDUCT](https://github.com/sagemath/sage/blob/develop/CODE_OF_CONDUCT.md))
   * [sage-git](https://groups.google.com/g/sage-git) (no activity after 2015; [owners](https://groups.google.com/g/sage-git/members?q=role%3Aowner))
-  * [sage-gsoc](https://groups.google.com/g/sage-gsoc) (see https://wiki.sagemath.org/GSoC/Contributors)
+  * [sage-gsoc](https://groups.google.com/g/sage-gsoc) (see https://wiki.sagemath.org/GSoC/Contributors.  owner: Travis Scrimshaw; managers: David Roe, Volker Braun, Mike Hansen)
   * [sage-gsoc-mentors](https://groups.google.com/g/sage-gsoc-mentors)
   * [sage-marketing](https://groups.google.com/g/sage-marketing) (no activity after 2017; owner??)
   * [sage-packaging](https://groups.google.com/g/sage-packaging)
