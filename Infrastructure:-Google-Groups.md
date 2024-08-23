@@ -15,7 +15,7 @@
   * [sage-announce](https://groups.google.com/group/sage-announce/) ([owner](https://groups.google.com/g/sage-announce/members?q=role%3Aowner) as of 2024-06: wdjoyner; [managers](https://groups.google.com/g/sage-announce/members?q=role%3Amanager): mkoeppe, J.Demeyer, schilly, Mitesh Patel, vbraun, wstein
   * sage-askbot-admin
   * sage-conduct (see [CODE_OF_CONDUCT](https://github.com/sagemath/sage/blob/develop/CODE_OF_CONDUCT.md))
-  * [sage-git](https://groups.google.com/g/sage-git) (no activity after 2015; owner??)
+  * [sage-git](https://groups.google.com/g/sage-git) (no activity after 2015; [owners](https://groups.google.com/g/sage-git/members?q=role%3Aowner))
   * [sage-gsoc](https://groups.google.com/g/sage-gsoc) (see https://wiki.sagemath.org/GSoC/Contributors)
   * [sage-gsoc-mentors](https://groups.google.com/g/sage-gsoc-mentors)
   * [sage-marketing](https://groups.google.com/g/sage-marketing) (no activity after 2017; owner??)
