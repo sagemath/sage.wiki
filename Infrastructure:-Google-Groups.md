@@ -1,5 +1,5 @@
 * Listed as [support groups](https://www.sagemath.org/help-groups.html)
-  * [sage-support](http://groups.google.com/group/sage-support/) (owners??)
+  * [sage-support](http://groups.google.com/group/sage-support/) ([owners](https://groups.google.com/g/sage-support/members?q=role%3Aowner); [managers](https://groups.google.com/g/sage-support/members?q=role%3Amanager))
   * [sage-algebra](http://groups.google.com/group/sage-algebra/) (near-inactive; owners??)
   * [sage-edu](http://groups.google.com/group/sage-edu/) ([owner](https://groups.google.com/g/sage-edu/members?q=role%3Aowner) as of 2024-06: David Joyner; [manager](https://groups.google.com/g/sage-edu/members?q=role%3Amanager): kcrisman)
 * Listed as [development groups](https://www.sagemath.org/development-groups.html)
