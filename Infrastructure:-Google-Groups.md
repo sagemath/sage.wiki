@@ -9,7 +9,7 @@
   * [sage-combinat-devel](http://groups.google.com/group/sage-combinat-devel/) ([owners](https://groups.google.com/g/sage-combinat-devel/members?q=role%3Aowner) as of 2024-06: saliola, mhansen, nthiery, hivert; [managers](https://groups.google.com/g/sage-combinat-devel/members?q=role%3Amanager))
   * [sage-finance](http://groups.google.com/group/sage-finance/)  (inactive after 2011; owners??)
   * [sage-grid](http://groups.google.com/group/sage-grid/) (owners??)
-  * [sage-nt](http://groups.google.com/group/sage-nt/)  ([owners](https://groups.google.com/g/sage-nt/members?q=role%3Aowner); [managers](https://groups.google.com/g/sage-nt/members?q=role%3Amanager))
+  * [sage-nt](http://groups.google.com/group/sage-nt/)  ([owners](https://groups.google.com/g/sage-nt/members?q=role%3Aowner) as of 2024-08: John Cremona; [managers](https://groups.google.com/g/sage-nt/members?q=role%3Amanager))
   * [sage-windows](http://groups.google.com/group/sage-windows/)  (owners??)
 * Other groups:
   * [sage-announce](https://groups.google.com/group/sage-announce/) ([owner](https://groups.google.com/g/sage-announce/members?q=role%3Aowner) as of 2024-06: wdjoyner; [managers](https://groups.google.com/g/sage-announce/members?q=role%3Amanager): mkoeppe, J.Demeyer, schilly, Mitesh Patel, vbraun, wstein
@@ -23,3 +23,7 @@
   * [sagemath-admins](https://groups.google.com/g/sagemath-admins) ([owners](https://groups.google.com/g/sagemath-admins/about) as of 2024-06: @wstein, @mkoeppe, @slel)
   * [sagemath-admins-private](https://groups.google.com/g/sagemath-admins-private) ([owners](https://groups.google.com/g/sagemath-admins-private/members) as of 2024-06: @slel, @dimpase, @jhpalmieri, @wstein, @schilly)
   * [sagemath-numfocus](https://groups.google.com/g/sagemath-numfocus) ([owners](https://groups.google.com/g/sagemath-numfocus/members?q=role%3Aowner) as of 2024-07: embray, @mkoeppe)
+  * sagedays6 (owners as of 2024-08: John Cremona, William Stein)
+  * sagedays35, sage-flint-days (owners as of 2024-08: Bill Hart)
+  * sagedays22, sagedays22org, sagedays23, sagedays29 (owners as of 2024-08: William Stein)
+  * sagedays16, sagedays16org (owners as of 2024-08: William Stein, Gonzalo Tornaria)
