@@ -37,7 +37,7 @@ Welcome Sage contributors! Have fun with current Sage development information.
   [Lint](https://github.com/sagemath/sage/actions/workflows/lint.yml?query=branch%3Adevelop+event%3Apush) &nbsp;&bull;&nbsp; 
   [Build documentation](https://github.com/sagemath/sage/actions/workflows/doc-build.yml?query=branch%3Adevelop+event%3Apush)  
 
-## [Documentation](https://deploy-livedoc--sagemath.netlify.app/html/en)
+## [Documentation](https://doc-release--sagemath.netlify.app/)
 
 - [Reference Manual](https://doc-release--sagemath.netlify.app/html/en/reference/index.html) &nbsp;&bull;&nbsp; [Developer Guide](https://doc-release--sagemath.netlify.app/html/en/developer/index.html) &nbsp;&bull;&nbsp; [Installation Guide](https://doc-release--sagemath.netlify.app/html/en/installation/index.html)
 
