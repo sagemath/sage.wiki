@@ -1,4 +1,4 @@
-Sage 10.2 was released on Dec 3, 2023. 
+[Sage 10.2](https://github.com/sagemath/sage/releases/tag/10.2) was released on Dec 3, 2023. 
 
 Here is an overview of some of the main changes in this version.
 
