@@ -1,4 +1,4 @@
-Sage 9.7 was released on September 19, 2022.
+[Sage 9.7](https://github.com/sagemath/sage/releases/tag/9.7) was released on September 19, 2022.
 
 A total of 92 people were involved as authors or reviewers of code contributions to Sage 9.7.
 
