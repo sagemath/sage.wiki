@@ -6,13 +6,23 @@ For the current stable version, see the [Sage 10.4 Release Tour](https://github.
 
 `gcc` 13.3.0 [#38442](https://github.com/sagemath/sage/pull/38442)
 
+`sympy` 1.13.2 [#36641](https://github.com/sagemath/sage/pull/36641)
+
+`suitesparse` 7.8.0 [#37204](https://github.com/sagemath/sage/pull/37204)
+
 `ecm` 7.0.6 [#38344](https://github.com/sagemath/sage/pull/38344), [#38345](https://github.com/sagemath/sage/pull/38345)
 
 `fpylll` 0.6.1 [#38231](https://github.com/sagemath/sage/pull/38231)
 
 `libffi` 3.4.6 [#38308](https://github.com/sagemath/sage/pull/38308)
 
-`tachyon` 0.99.5 [#36969](https://github.com/sagemath/sage/pull/36969)
+`tachyon` 0.99.5 [#36969](https://github.com/sagemath/sage/pull/36969) [#38531](https://github.com/sagemath/sage/issues/38531)
+
+`libpng` 1.6.37 [#38522](https://github.com/sagemath/sage/pull/38522)
+
+`sphinx` 7.4.7 [#38549](https://github.com/sagemath/sage/pull/38549)
+
+`cypari2` 2.2.0 [#38183](https://github.com/sagemath/sage/pull/38183)
 
 `pytest`, `pytest_mock`, `pytest_xdist` are now standard wheel packages. [#37301](https://github.com/sagemath/sage/pull/37301)
 
@@ -22,7 +32,7 @@ For the current stable version, see the [Sage 10.4 Release Tour](https://github.
 
 ## Development tools
 
-Read our updated [Developer Guide](https://doc-release--sagemath.netlify.app/html/en/developer/index.html). [#38273](https://github.com/sagemath/sage/pull/38273)
+Read our updated [Developer Guide](https://doc-release--sagemath.netlify.app/html/en/developer/index.html). [#38273](https://github.com/sagemath/sage/pull/38273) [#38503](https://github.com/sagemath/sage/pull/38503)
 
 The doctest precision tag `# abs tol` now compares complex numbers. [#38433](https://github.com/sagemath/sage/pull/38433)
 
@@ -51,7 +61,7 @@ Global imports:
 ## Availability of Sage 10.5 and installation help
 
 Sage 10.5 has not been released yet. The first development version, 10.5.beta0, was tagged on 2024-07-24.
-The current development version is 10.5.beta2, tagged on 2024-08-10.
+The current development version is 10.5.beta3, tagged on 2024-09-03.
 
 ### Sources
 
