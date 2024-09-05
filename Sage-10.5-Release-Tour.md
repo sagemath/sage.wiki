@@ -40,6 +40,8 @@ The doctest precision tag `# abs tol` now compares complex numbers. [#38433](htt
 
 Binary wheels are now built also for `musllinux` platforms and the `aarch64` architecture. [#38272](https://github.com/sagemath/sage/pull/38272)
 
+Source distributions of the modularized distribution packages are now also made available on [GitHub Releases](https://github.com/sagemath/sage/releases). [#38519](https://github.com/sagemath/sage/pull/38519)
+
 See also https://github.com/sagemath/sage/issues/29705
 
 ## Deprecations
