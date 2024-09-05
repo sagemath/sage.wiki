@@ -42,6 +42,8 @@ Binary wheels are now built also for `musllinux` platforms and the `aarch64` arc
 
 Source distributions of the modularized distribution packages are now also made available on [GitHub Releases](https://github.com/sagemath/sage/releases). [#38519](https://github.com/sagemath/sage/pull/38519)
 
+The new files [SAGE_ROOT/constraints_pkgs.txt](https://github.com/sagemath/sage/blob/develop/constraints_pkgs.txt) and [SAGE_ROOT/pkgs/sagemath-standard/constraints_pkgs.txt](https://github.com/sagemath/sage/blob/develop/pkgs/sagemath-standard/constraints_pkgs.txt) assist with building the modularized distribution packages directly from the repository. See the included comments for instructions. [37434](https://github.com/sagemath/sage/pull/37434)
+
 See also https://github.com/sagemath/sage/issues/29705
 
 ## Deprecations
