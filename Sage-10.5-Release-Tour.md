@@ -30,6 +30,8 @@ For the current stable version, see the [Sage 10.4 Release Tour](https://github.
 
 `mathics` [#37395](https://github.com/sagemath/sage/pull/37395)
 
+`jmol` and `jupyter_jmol` have been demoted from standard to optional. [#38504](https://github.com/sagemath/sage/pull/38504) [#38532](https://github.com/sagemath/sage/pull/38532)
+
 ## Development tools
 
 Read our updated [Developer Guide](https://doc-release--sagemath.netlify.app/html/en/developer/index.html). [#38273](https://github.com/sagemath/sage/pull/38273) [#38503](https://github.com/sagemath/sage/pull/38503)
