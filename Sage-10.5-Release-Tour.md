@@ -67,7 +67,7 @@ Global imports:
 ## Availability of Sage 10.5 and installation help
 
 Sage 10.5 has not been released yet. The first development version, 10.5.beta0, was tagged on 2024-07-24.
-The current development version is 10.5.beta3, tagged on 2024-09-03.
+The current development version is 10.5.beta5, tagged on 2024-09-22.
 
 ### Sources
 
