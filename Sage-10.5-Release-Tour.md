@@ -2,6 +2,21 @@ These are the work-in-progress release notes for the upcoming 10.5 release (2024
 
 For the current stable version, see the [Sage 10.4 Release Tour](https://github.com/sagemath/sage/wiki/Sage-10.4-Release-Tour).
 
+## Matroids
+
+The validity check method, `is_valid`, now accepts the boolean argument `certificate`. When `certificate` is set to `True`, the method `is_valid` returns a tuple of a boolean and a dictionary. The dictionary provides some more information in case the matroid is not valid. [#38711](https://github.com/sagemath/sage/pull/38711)
+
+```
+sage: C = [[1, 2, 3], [3, 4, 5]]
+sage: M = Matroid(circuits=C)
+sage: M.is_valid(certificate=True)
+(False,
+ {'circuit 1': frozenset({3, 4, 5}),
+  'circuit 2': frozenset({1, 2, 3}),
+  'element': 3,
+  'error': 'elimination axiom failed'})
+```
+
 ## Package upgrades
 
 `gcc` 13.3.0 [#38442](https://github.com/sagemath/sage/pull/38442)
