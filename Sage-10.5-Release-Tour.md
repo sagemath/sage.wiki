@@ -55,7 +55,7 @@ The doctest precision tag `# abs tol` now compares complex numbers. [#38433](htt
 
 Doc previews for PRs show TESTS as well as EXAMPLES so that developers may double-check newly added TESTS. Of course, TESTS are not included in the doc of a release as before.  [#38449](https://github.com/sagemath/sage/pull/38449)
 
-![image](https://github.com/user-attachments/assets/2b20ee94-fc03-40e9-a123-c63dfc08b6da)
+![image](https://github.com/user-attachments/assets/17002ff6-31d8-40fe-996e-e2056f84e4ec)
 
 ## Modularization
 
