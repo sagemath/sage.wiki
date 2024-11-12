@@ -53,7 +53,7 @@ Read our updated [Developer Guide](https://doc-release--sagemath.netlify.app/htm
 
 The doctest precision tag `# abs tol` now compares complex numbers. [#38433](https://github.com/sagemath/sage/pull/38433)
 
-Doc previews for PRs show TESTS as well as EXAMPLES so that developers may double-check newly added TESTS. Of course, TESTS are not included in the doc of a release as before.  [#38449](https://github.com/sagemath/sage/pull/38449)
+Doc previews for PRs show TESTS as well as EXAMPLES so that developers may double-check newly added TESTS. However, as before, TESTS are not included in the doc of a release.  [#38449](https://github.com/sagemath/sage/pull/38449)
 
 ![image](https://github.com/user-attachments/assets/17002ff6-31d8-40fe-996e-e2056f84e4ec)
 
