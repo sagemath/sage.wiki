@@ -6,7 +6,7 @@ For the current stable version, see the [Sage 10.4 Release Tour](https://github.
 
 The validity check method, `is_valid`, now accepts the boolean argument `certificate`. When `certificate` is set to `True`, the method `is_valid` returns a tuple of a boolean and a dictionary. The dictionary provides some more information in case the matroid is not valid. [#38711](https://github.com/sagemath/sage/pull/38711)
 
-```
+```sage
 sage: C = [[1, 2, 3], [3, 4, 5]]
 sage: M = Matroid(circuits=C)
 sage: M.is_valid(certificate=True)
@@ -52,6 +52,9 @@ sage: M.is_valid(certificate=True)
 Read our updated [Developer Guide](https://doc-release--sagemath.netlify.app/html/en/developer/index.html). [#38273](https://github.com/sagemath/sage/pull/38273) [#38503](https://github.com/sagemath/sage/pull/38503)
 
 The doctest precision tag `# abs tol` now compares complex numbers. [#38433](https://github.com/sagemath/sage/pull/38433)
+
+Doc previews for PRs show TESTS as well as EXAMPLES so that developers may double-check newly added TESTS. Of course, TESTS are not included in the doc of a release as before.  [#38449](https://github.com/sagemath/sage/pull/38449)
+![image](https://github.com/user-attachments/assets/2b20ee94-fc03-40e9-a123-c63dfc08b6da)
 
 ## Modularization
 
