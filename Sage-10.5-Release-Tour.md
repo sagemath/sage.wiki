@@ -83,7 +83,7 @@ Global imports:
 - `is_LaurentSeriesRing`, `is_MPowerSeriesRing`, `is_PowerSeriesRing` [#38290](https://github.com/sagemath/sage/pull/38290)
 - `is_SchemeMorphism`, `is_SchemeTopologicalPoint` [#38296](https://github.com/sagemath/sage/pull/38296)
 
-## Availability of Sage 10.5 and installation help
+## Availability and installation help
 
 Sage 10.5 has not been released yet. The first development version, 10.5.beta0, was tagged on 2024-07-24.
 The current development version is 10.5.beta5, tagged on 2024-09-22.
