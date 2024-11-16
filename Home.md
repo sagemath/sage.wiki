@@ -39,7 +39,7 @@
 
 - [Reference Manual](https://doc-release--sagemath.netlify.app/html/en/reference/index.html) &nbsp;&bull;&nbsp; [Developer Guide](https://doc-release--sagemath.netlify.app/html/en/developer/index.html) &nbsp;&bull;&nbsp; [Installation Guide](https://doc-release--sagemath.netlify.app/html/en/installation/index.html)
 
-## Release Tours
+## [Release Tours](https://github.com/sagemath/sage/releases)
 
 - [10.5](Sage-10.5-Release-Tour) (in development) &nbsp;&bull;&nbsp;
   [10.4](Sage-10.4-Release-Tour) &nbsp;&bull;&nbsp;
