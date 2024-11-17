@@ -17,6 +17,21 @@ sage: M.is_valid(certificate=True)
   'error': 'elimination axiom failed'})
 ```
 
+## Combinatorial Species
+
+The new ring `PolynomialSpecies` supports computations with polynomial combinatorial species.  Unlike previous implementations, as in Maple, MuPad, Axiom, and Sage itself, it regards a species as a formal sum of group actions of symmetric groups.  The species must be polynomial, that is, only finitely many symmetric groups may occur.  This restriction will be removed with [#38544](https://github.com/sagemath/sage/pull/38544)
+
+The ring allows computations with virtual weighted multisort species.  All the major operations, such as sum, product, composition and Hadamard product are provided.  One can define a species by providing the underlying permutation group or by specifying a group action of (a Young subgroup of) the symmetric group.  In particular, it is now possible to compute the atomic expansion of any given species.
+
+For example:
+```sage
+sage: P.<X> = PolynomialSpecies(R)
+sage: E = sum(P(SymmetricGroup(n)) for n in range(5))
+sage: E1 = sum(P(SymmetricGroup(n)) for n in range(1,5))
+sage: E(q*E1).truncate(5)
+1 + q*X + (q^2+q)*E_2 + (q^3+q)*E_3 + q^2*X*E_2 + (q^4+q)*E_4 + q^2*X*E_3 + q^2*P_4 + q^3*E_2^2
+```
+
 ## Package upgrades
 
 `gcc` 13.3.0 [#38442](https://github.com/sagemath/sage/pull/38442)
