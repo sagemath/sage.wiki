@@ -32,6 +32,29 @@ sage: E(q*E1).truncate(5)
 1 + q*X + (q^2+q)*E_2 + (q^3+q)*E_3 + q^2*X*E_2 + (q^4+q)*E_4 + q^2*X*E_3 + q^2*P_4 + q^3*E_2^2
 ```
 
+## Graph theory
+
+Several improvements have been made like the initialization of a backend ([#38664](https://github.com/sagemath/sage/pull/38664)) and a significant speed up of method `gomory_hu_tree` ([#38791](https://github.com/sagemath/sage/pull/38791)). 
+
+New methods have been added to check whether an input list of vertices (or edges) forms a vertex (or edge) cut of the graph ([#38418](https://github.com/sagemath/sage/pull/38418), [#38435](https://github.com/sagemath/sage/pull/38435)), and to orient a graph according to an input function ([#38778](https://github.com/sagemath/sage/pull/38778)).
+```sage
+sage: G = graphs.PathGraph(10)
+sage: D = G.orient(lambda e:e if (e[0] + e[1]) % 3 == 0 else (e[1], e[0], e[2]))
+sage: D.edges(labels=False)
+[(1, 0), (1, 2), (3, 2), (4, 3), (4, 5), (6, 5), (7, 6), (7, 8), (9, 8)]
+```
+
+A uniform generator of random proper interval graphs has been added ([#38354](https://github.com/sagemath/sage/pull/38354))
+```sage
+sage: G = graphs.RandomProperIntervalGraph(50)
+sage: G.is_interval()
+True
+sage: G.clique_number()
+11
+sage: G.treewidth()
+10
+```
+
 ## Package upgrades
 
 `gcc` 13.3.0 [#38442](https://github.com/sagemath/sage/pull/38442)
