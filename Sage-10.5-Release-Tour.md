@@ -17,7 +17,7 @@ sage: M.is_valid(certificate=True)
   'error': 'elimination axiom failed'})
 ```
 
-## Combinatorial Species
+## Combinatorial species
 
 The new ring `PolynomialSpecies` supports computations with polynomial combinatorial species.  Unlike previous implementations, as in Maple, MuPad, Axiom, and Sage itself, it regards a species as a formal sum of group actions of symmetric groups.  The species must be polynomial, that is, only finitely many symmetric groups may occur.  This restriction will be removed with [#38544](https://github.com/sagemath/sage/pull/38544)
 
