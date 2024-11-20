@@ -34,9 +34,9 @@ sage: E(q*E1).truncate(5)
 
 ## Graph theory
 
-Several improvements have been made like the initialization of a backend ([#38664](https://github.com/sagemath/sage/pull/38664)) and a significant speed up of method `gomory_hu_tree` ([#38791](https://github.com/sagemath/sage/pull/38791)). 
+Several improvements have been made like the initialization of a backend and a significant speed up of method `gomory_hu_tree`.  [#38664](https://github.com/sagemath/sage/pull/38664) [#38791](https://github.com/sagemath/sage/pull/38791)
 
-New methods have been added to check whether an input list of vertices (or edges) forms a vertex (or edge) cut of the graph ([#38418](https://github.com/sagemath/sage/pull/38418), [#38435](https://github.com/sagemath/sage/pull/38435)), and to orient a graph according to an input function ([#38778](https://github.com/sagemath/sage/pull/38778)).
+New methods have been added to check whether an input list of vertices (or edges) forms a vertex (or edge) cut of the graph, and to orient a graph according to an input function. [#38418](https://github.com/sagemath/sage/pull/38418) [#38435](https://github.com/sagemath/sage/pull/38435) [#38778](https://github.com/sagemath/sage/pull/38778)
 ```sage
 sage: G = graphs.PathGraph(10)
 sage: D = G.orient(lambda e:e if (e[0] + e[1]) % 3 == 0 else (e[1], e[0], e[2]))
@@ -44,7 +44,7 @@ sage: D.edges(labels=False)
 [(1, 0), (1, 2), (3, 2), (4, 3), (4, 5), (6, 5), (7, 6), (7, 8), (9, 8)]
 ```
 
-A uniform generator of random proper interval graphs has been added ([#38354](https://github.com/sagemath/sage/pull/38354))
+A uniform generator of random proper interval graphs has been added. [#38354](https://github.com/sagemath/sage/pull/38354)
 ```sage
 sage: G = graphs.RandomProperIntervalGraph(50)
 sage: G.is_interval()
@@ -87,7 +87,9 @@ sage: G.treewidth()
 
 ## Development tools
 
-Read our updated [Developer Guide](https://doc-release--sagemath.netlify.app/html/en/developer/index.html). [#38273](https://github.com/sagemath/sage/pull/38273) [#38503](https://github.com/sagemath/sage/pull/38503)
+[Deprecation Policy](https://doc-release--sagemath.netlify.app/html/en/developer/index.html) updated. [#38273](https://github.com/sagemath/sage/pull/38273) 
+
+[Reviewing Code](https://doc-release--sagemath.netlify.app/html/en/developer/review#reviewing-code) for PRs affecting user interface added.  [#38503](https://github.com/sagemath/sage/pull/38503)
 
 The doctest precision tag `# abs tol` now compares complex numbers. [#38433](https://github.com/sagemath/sage/pull/38433)
 
