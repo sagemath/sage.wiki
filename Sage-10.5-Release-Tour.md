@@ -87,7 +87,7 @@ sage: G.treewidth()
 
 ## Development tools
 
-[Deprecation Policy](https://doc-release--sagemath.netlify.app/html/en/developer/index.html) updated. [#38273](https://github.com/sagemath/sage/pull/38273) 
+[Deprecation Policy](https://doc-release--sagemath.netlify.app/html/en/developer/coding_in_python#deprecation) for classes updated. [#38273](https://github.com/sagemath/sage/pull/38273) 
 
 [Reviewing Code](https://doc-release--sagemath.netlify.app/html/en/developer/review#reviewing-code) for PRs affecting user interface added.  [#38503](https://github.com/sagemath/sage/pull/38503)
 
