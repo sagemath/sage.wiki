@@ -125,9 +125,6 @@ Global imports:
 
 ## Availability and installation help
 
-Sage 10.5 has not been released yet. The first development version, 10.5.beta0, was tagged on 2024-07-24.
-The current development version is 10.5.beta5, tagged on 2024-09-22.
-
 ### Sources
 
 The source code is available in the [Sage GitHub repository](https://github.com/sagemath/sage/tree/develop).
