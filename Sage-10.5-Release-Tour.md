@@ -138,6 +138,8 @@ Sage builds successfully on the following platforms:
   * **archlinux**
   * **gentoo**
   * **opensuse**-{[15.5](https://doc.opensuse.org/release-notes/x86_64/openSUSE/Leap/15.5/)-gcc_11-python3.11, [tumbleweed](https://get.opensuse.org/tumbleweed/)}
+* **Linux 64-bit** (RISC-V)
+  * This release has an experimental [meson](https://mesonbuild.com/) build system for the Sage library. When meson is used, the Giac program and library become optional dependencies of SageMath, making it possible to install Sage without Giac. All other dependencies (and Sage itself) have been updated/verified to work on RISC-V. Thanks are due to [RISC-V International](https://riscv.org/) for donating the hardware to make this possible.
 * **Linux 32-bit** (i386/i686)
   * **debian**-bullseye
 * **macOS (Intel)** (x86_64) - with [Homebrew](https://brew.sh/) or without
