@@ -125,8 +125,6 @@ Global imports:
 
 ## Availability and installation help
 
-### Sources
-
 The source code is available in the [Sage GitHub repository](https://github.com/sagemath/sage/tree/develop).
 
 Sage builds successfully on the following platforms:
