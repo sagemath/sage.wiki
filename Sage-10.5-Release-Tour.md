@@ -55,6 +55,10 @@ sage: G.treewidth()
 10
 ```
 
+## Knot theory
+
+Sage can now identify non-prime knots as a connected sum of prime knots from the KnotInfo database. [#38254](https://github.com/sagemath/sage/pull/38254)
+
 ## Package upgrades
 
 `gcc` 13.3.0 [#38442](https://github.com/sagemath/sage/pull/38442)
@@ -81,7 +85,9 @@ sage: G.treewidth()
 
 ### Optional packages
 
-`mathics` [#37395](https://github.com/sagemath/sage/pull/37395)
+`mathics` 7.0.0dev0 [#37395](https://github.com/sagemath/sage/pull/37395)
+
+`database_knotinfo` 2024.10.1 [#38822](https://github.com/sagemath/sage/pull/38822)
 
 `jmol` and `jupyter_jmol` have been demoted from standard to optional. [#38504](https://github.com/sagemath/sage/pull/38504) [#38532](https://github.com/sagemath/sage/pull/38532)
 
