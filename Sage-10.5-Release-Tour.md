@@ -55,6 +55,47 @@ sage: G.treewidth()
 10
 ```
 
+## Graph tikz visualization
+
+Graphs and digraphs now have a `tikz()` method. It returns an instance of the `TikzPicture` module, which inherits from the `Standalone` module within the `misc/latex_standalone.py` file.
+
+As a consequence, the following now works in Jupyter. By default, it uses the `dot2tex` format if `dot2tex` and `graphviz` are available:
+
+![image](https://private-user-images.githubusercontent.com/2339795/375390896-ff3c1ffb-46ae-46bf-bf64-f26cc3f93941.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MzQ1MzA2NjYsIm5iZiI6MTczNDUzMDM2NiwicGF0aCI6Ii8yMzM5Nzk1LzM3NTM5MDg5Ni1mZjNjMWZmYi00NmFlLTQ2YmYtYmY2NC1mMjZjYzNmOTM5NDEucG5nP1gtQW16LUFsZ29yaXRobT1BV1M0LUhNQUMtU0hBMjU2JlgtQW16LUNyZWRlbnRpYWw9QUtJQVZDT0RZTFNBNTNQUUs0WkElMkYyMDI0MTIxOCUyRnVzLWVhc3QtMSUyRnMzJTJGYXdzNF9yZXF1ZXN0JlgtQW16LURhdGU9MjAyNDEyMThUMTM1OTI2WiZYLUFtei1FeHBpcmVzPTMwMCZYLUFtei1TaWduYXR1cmU9MzdjZDQ4Y2YzYWJkZDU3OGMzZWI0MmJkMDAzNDM4ZjZlMDhmNThlMjlmMzg3NzlhMTM3YjJmNDI5M2RhMjNmNSZYLUFtei1TaWduZWRIZWFkZXJzPWhvc3QifQ.Yn7og1bvIFseR1wCfvBsecBzWhymxBdTGQ8sWHSxAgs)
+
+It works in the same command line as well :
+
+```sage
+sage: g = graphs.PetersenGraph()
+sage: t = g.tikz(); t
+\documentclass[tikz]{standalone}
+\standaloneconfig{border=4mm}
+\begin{document}
+\begin{tikzpicture}[>=latex,line join=bevel,]
+...
+\end{tikzpicture}
+\end{document}
+sage: t.pdf()                     # opens the pdf in a viewer
+'/tmp/tmpw6435r83/tikz_tgs0sr2y.pdf'
+sage: t.pdf('filename.pdf')       # save the file
+'/path/to/present/working/directory/pwd/filename.pdf'
+```
+
+It works well with sagetex. For example:
+
+```latex
+\begin{sagesilent}
+g = graphs.PetersenGraph()
+tikz = g.tikz()
+\end{sagesilent}
+
+\begin{center}
+    \sageplot[scale=.5][pdf]{tikz}
+\end{center}
+```
+
+The addition was made in [#38798](https://github.com/sagemath/sage/pull/38798). Method `tikz` is planned to be added to other objects soon including posets [#38848](https://github.com/sagemath/sage/pull/38848) and crystals [#38759](https://github.com/sagemath/sage/pull/38759).
+
 ## Knot theory
 
 Sage can now identify non-prime knots as a connected sum of prime knots from the KnotInfo database. [#38254](https://github.com/sagemath/sage/pull/38254)
