@@ -17,6 +17,12 @@ sage: M.is_valid(certificate=True)
   'error': 'elimination axiom failed'})
 ```
 
+There is a direct implementation of Chow rings of matroids in Sage and some variations (all with the maximal building set) [#38281](https://github.com/sagemath/sage/pull/38281):
+
+- the "classical" Feitchner-Yuzvinsky presentation;
+- the atom-free presentation; and
+- the Feitchner-Yuzvinsky for the augmented Chow ring.
+
 ## Combinatorial species
 
 The new ring `PolynomialSpecies` supports computations with polynomial combinatorial species.  Unlike previous implementations, as in Maple, MuPad, Axiom, and Sage itself, it regards a species as a formal sum of group actions of symmetric groups.  The species must be polynomial, that is, only finitely many symmetric groups may occur.  This restriction will be removed with [#38544](https://github.com/sagemath/sage/pull/38544)
@@ -99,6 +105,10 @@ The addition was made in [#38798](https://github.com/sagemath/sage/pull/38798). 
 ## Knot theory
 
 Sage can now identify non-prime knots as a connected sum of prime knots from the KnotInfo database. [#38254](https://github.com/sagemath/sage/pull/38254)
+
+## Lie theory
+
+An implementation of the BGG resolution of a finite dimensional Lie algebra representation has been implemented [#37297](https://github.com/sagemath/sage/pull/37297). This includes a number of additional features, including all simple modules, BGG category dual modules, and additional methods to root systems.
 
 ## Package upgrades
 
