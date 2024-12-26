@@ -39,9 +39,9 @@
 
 - [Reference Manual](https://doc-release--sagemath.netlify.app/html/en/reference/index.html) &nbsp;&bull;&nbsp; [Developer Guide](https://doc-release--sagemath.netlify.app/html/en/developer/index.html) &nbsp;&bull;&nbsp; [Installation Guide](https://doc-release--sagemath.netlify.app/html/en/installation/index.html)
 
-## [Releases](https://github.com/sagemath/sage/releases)
-
-## [Release Tours](https://github.com/sagemath/sage/wiki/Release-Tours)
+## [Releases](https://github.com/sagemath/sage/releases) 
+   
+- [Release Tours](https://github.com/sagemath/sage/wiki/Release-Tours)
 
 ## [Community](https://www.sagemath.org/development-map.html)
 
