@@ -5,3 +5,5 @@
   [10.2](Sage-10.2-Release-Tour) &nbsp;&bull;&nbsp;
   [10.1](Sage-10.1-Release-Tour) &nbsp;&bull;&nbsp; 
   [10.0](Sage-10.0-Release-Tour) 
+
+- [9.8](Sage-9.8-Release-Tour) 
