@@ -42,7 +42,7 @@
 ## [Releases](https://github.com/sagemath/sage/releases) 
    
 - [Release Tours](https://github.com/sagemath/sage/wiki/Release-Tours) &nbsp;&bull;&nbsp;
-  [Changelogs](https://github.com/sagemath/website/tree/master/src/changelogs)
+  [Changelogs](https://www.sagemath.org/changelogs/index.html)
 
 ## [Community](https://www.sagemath.org/development-map.html)
 
