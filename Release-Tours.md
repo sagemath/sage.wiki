@@ -5,5 +5,3 @@
   [10.2](Sage-10.2-Release-Tour) &nbsp;&bull;&nbsp;
   [10.1](Sage-10.1-Release-Tour) &nbsp;&bull;&nbsp; 
   [10.0](Sage-10.0-Release-Tour) 
-
-- [Sage wiki Release Tours](https://wiki.sagemath.org/ReleaseTours) 
