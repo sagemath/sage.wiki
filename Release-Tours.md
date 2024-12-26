@@ -10,8 +10,8 @@
   [9.7](Sage-9.7-Release-Tour) &nbsp;&bull;&nbsp; 
   [9.6](https://github.com/sagemath/sage/releases/tag/9.6) &nbsp;&bull;&nbsp; 
   [9.5](https://github.com/sagemath/sage/releases/tag/9.5) &nbsp;&bull;&nbsp; 
-  [9.4](https://github.com/sagemath/sage/releases/tag/9.4) &nbsp;&bull;&nbsp;  
-  [9.3](https://github.com/sagemath/sage/releases/tag/9.3) &nbsp;&bull;&nbsp;  
-  [9.2](https://github.com/sagemath/sage/releases/tag/9.2) &nbsp;&bull;&nbsp;   
+  [9.4](https://github.com/sagemath/sage/releases/tag/9.4) &nbsp;&bull;&nbsp;
+  [9.3](https://github.com/sagemath/sage/releases/tag/9.3) &nbsp;&bull;&nbsp;
+  [9.2](https://github.com/sagemath/sage/releases/tag/9.2) &nbsp;&bull;&nbsp; 
   [9.1](https://github.com/sagemath/sage/releases/tag/9.1) &nbsp;&bull;&nbsp; 
   [9.0](https://github.com/sagemath/sage/releases/tag/9.0)
