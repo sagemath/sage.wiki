@@ -25,20 +25,20 @@
   [4.0.1](https://github.com/sagemath/sage/releases/tag/4.0.1) &nbsp;&bull;&nbsp;
   [4.0](https://github.com/sagemath/sage/releases/tag/4.0)
 
-- [3.4.2](https://github.com/sagemath/sage/releases/tag/3.4.2) &nbsp;&bull;&nbsp;
-  [3.4.1](https://github.com/sagemath/sage/releases/tag/3.4.1) &nbsp;&bull;&nbsp;
-  [3.4](https://github.com/sagemath/sage/releases/tag/3.4) &nbsp;&bull;&nbsp;
-  [3.2.3](https://github.com/sagemath/sage/releases/tag/3.2.3) &nbsp;&bull;&nbsp;
-  [3.2.2](https://github.com/sagemath/sage/releases/tag/3.2.2) &nbsp;&bull;&nbsp;
-  [3.2.1](https://github.com/sagemath/sage/releases/tag/3.2.1) &nbsp;&bull;&nbsp;
-  [3.2](https://github.com/sagemath/sage/releases/tag/3.2) &nbsp;&bull;&nbsp;
-  [3.1.4](https://github.com/sagemath/sage/releases/tag/3.1.4) &nbsp;&bull;&nbsp;
-  [3.1.3](https://github.com/sagemath/sage/releases/tag/3.1.3) &nbsp;&bull;&nbsp;
-  [3.1.2](https://github.com/sagemath/sage/releases/tag/3.1.2) &nbsp;&bull;&nbsp;
-  [3.1](https://github.com/sagemath/sage/releases/tag/3.1) &nbsp;&bull;&nbsp;
-  [3.0.4](https://github.com/sagemath/sage/releases/tag/3.0.4) &nbsp;&bull;&nbsp;
-  [3.0.3](https://github.com/sagemath/sage/releases/tag/3.0.3) &nbsp;&bull;&nbsp;
-  [3.0.2](https://github.com/sagemath/sage/releases/tag/3.0.2) &nbsp;&bull;&nbsp;
+- [3.4.2](https://github.com/sagemath/sage/releases/tag/3.4.2) &bull;
+  [3.4.1](https://github.com/sagemath/sage/releases/tag/3.4.1) &bull;
+  [3.4](https://github.com/sagemath/sage/releases/tag/3.4) &bull;
+  [3.2.3](https://github.com/sagemath/sage/releases/tag/3.2.3) &bull;
+  [3.2.2](https://github.com/sagemath/sage/releases/tag/3.2.2) &bull;
+  [3.2.1](https://github.com/sagemath/sage/releases/tag/3.2.1) &bull;
+  [3.2](https://github.com/sagemath/sage/releases/tag/3.2) &bull;
+  [3.1.4](https://github.com/sagemath/sage/releases/tag/3.1.4) &bull;
+  [3.1.3](https://github.com/sagemath/sage/releases/tag/3.1.3) &bull;
+  [3.1.2](https://github.com/sagemath/sage/releases/tag/3.1.2) &bull;
+  [3.1](https://github.com/sagemath/sage/releases/tag/3.1) &bull;
+  [3.0.4](https://github.com/sagemath/sage/releases/tag/3.0.4) &bull;
+  [3.0.3](https://github.com/sagemath/sage/releases/tag/3.0.3) &bull;
+  [3.0.2](https://github.com/sagemath/sage/releases/tag/3.0.2) &bull;
   [3.0.1](https://github.com/sagemath/sage/releases/tag/3.0.1) &bull;
   [3.0](https://github.com/sagemath/sage/releases/tag/3.0) 
 
