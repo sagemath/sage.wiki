@@ -39,7 +39,7 @@
   [3.0.4](https://github.com/sagemath/sage/releases/tag/3.0.4) &nbsp;&bull;&nbsp;
   [3.0.3](https://github.com/sagemath/sage/releases/tag/3.0.3) &nbsp;&bull;&nbsp;
   [3.0.2](https://github.com/sagemath/sage/releases/tag/3.0.2) &nbsp;&bull;&nbsp;
-  [3.0.1](https://github.com/sagemath/sage/releases/tag/3.0.1) &nbsp;&bull;&nbsp;
+  [3.0.1](https://github.com/sagemath/sage/releases/tag/3.0.1) &bull;
   [3.0](https://github.com/sagemath/sage/releases/tag/3.0) 
 
 - [2.11](https://github.com/sagemath/sage/releases/tag/2.11) &nbsp;&bull;&nbsp;
