@@ -42,13 +42,14 @@
 ## [Releases](https://github.com/sagemath/sage/releases) 
    
 - [Release Tours](https://github.com/sagemath/sage/wiki/Release-Tours) &nbsp;&bull;&nbsp;
-  [Changelogs](https://www.sagemath.org/changelogs/index.html)
+  [Changelogs](https://www.sagemath.org/changelogs/index.html) &nbsp;&bull;&nbsp;
+  [sage-release](https://groups.google.com/g/sage-release) 
 
 ## [Community](https://www.sagemath.org/development-map.html)
 
 - [sage-devel](https://groups.google.com/g/sage-devel) &nbsp;&bull;&nbsp;
   [sage-support](https://groups.google.com/g/sage-support) &nbsp;&bull;&nbsp;
-  [sage-release](https://groups.google.com/g/sage-release) &nbsp;&bull;&nbsp;
+  [sage-cell](https://groups.google.com/g/sage-cell) &nbsp;&bull;&nbsp;
   [Zulip](https://sagemath.zulipchat.com)
 - [Workshops](https://wiki.sagemath.org/SageWiki#Past_and_future_Workshops)  &nbsp;&bull;&nbsp;
   [Google Summer of Code](https://wiki.sagemath.org/GSoC)  &nbsp;&bull;&nbsp;
