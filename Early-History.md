@@ -1,7 +1,3 @@
-# Original Sage Logo
-
-![original sage logo](https://github.com/user-attachments/assets/f7cae065-e7f7-416b-9f2f-8dd1b2f129e7)
-
 # Sage Strategy 
 
 ```
@@ -21,6 +17,10 @@ http://wstein.org
 ```
 
 ![sage_strategy](https://github.com/user-attachments/assets/02080dbf-5f96-4910-844e-33cf175a4316)
+
+# Original Sage Logo
+
+![original sage logo](https://github.com/user-attachments/assets/f7cae065-e7f7-416b-9f2f-8dd1b2f129e7)
 
 # Sage Talk at Sun Microsystems 2009
 
