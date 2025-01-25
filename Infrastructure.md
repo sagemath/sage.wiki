@@ -6,67 +6,67 @@ Please mark which services still need to find a new home, with the system requir
 # Current services
 
 ## [GitHub organization](https://github.com/sagemath/sage/wiki/Infrastructure:-GitHub-organization)
-* Main service: maintain [github.com/sagemath](https://github.com/sagemath)
-* Managers as of 2024-06: @fchapoton, @haraldschilly, @jhpalmieri, @jplab, @mkoeppe, @nthiery, @roed314, @saraedum, @vbraun, @williamstein
+* Main service: [github.com/sagemath](https://github.com/sagemath) maintenance
+* Managers (as of June 2024): @fchapoton, @haraldschilly, @jhpalmieri, @jplab, @mkoeppe, @nthiery, @roed314, @saraedum, @vbraun, @williamstein 
 
 ## GitHub donations 
-* Main service: maintain [github.com/sponsors/sagemath](https://github.com/sponsors/sagemath)
-* Managers as of 2024-06: @dimpase, @haraldschilly
+* Main service: [github.com/sponsors/sagemath](https://github.com/sponsors/sagemath) maintenance
+* Managers (as of June 2024): @dimpase, @haraldschilly
 
 ## [GitLab organization](https://github.com/sagemath/sage/wiki/Infrastructure:-GitLab-organization)
-* Main service: maintain [gitlab.com/sagemath](https://gitlab.com/sagemath)
-* Managers as of 2024-06: @roed.math, @dimpase, @embray, @fchapoton2, @harald.schilly, @saraedum, @defeo, @master.sage, @nthiery, @slel, @videlec; review requested by @mkoeppe 2024-06-25.
+* Main service: [gitlab.com/sagemath](https://gitlab.com/sagemath) maintenance
+* Managers (as of June 2024): @roed.math, @dimpase, @embray, @fchapoton2, @harald.schilly, @saraedum, @defeo, @master.sage, @nthiery, @slel, @videlec
 
 ## OpenCollective donations
-* Main service: maintain [opencollective.com/sage_math](https://opencollective.com/sage_math)
-* Managers as of 2024-06: @dimpase, @haraldschilly
+* Main service: [opencollective.com/sage_math](https://opencollective.com/sage_math) maintenance
+* Managers (as of June 2024): @dimpase, @haraldschilly
 
 ## [PyPI](https://github.com/sagemath/sage/wiki/Infrastructure:-PyPI)
-* Main service: maintain projects deployed to the Python Package Index (PyPI).
+* Main service: maintenance of projects deployed to the Python Package Index (PyPI).
 
 ## [DockerHub organization](https://github.com/sagemath/sage/wiki/Infrastructure:-DockerHub-organization)
 * Main service: maintain [hub.docker.com/u/sagemath](https://hub.docker.com/u/sagemath/)
-* Managers as of 2024-06: @saraedum, @mkoeppe, @soehms, sagemath-admins-private@googlegroups.com
+* Managers (as of June 2024): @saraedum, @mkoeppe, @soehms, sagemath-admins-private@googlegroups.com
 
 ## [netlify](https://github.com/sagemath/sage/wiki/Infrastructure:-netlify)
 * Main service: maintain docs deployed to [sagemath.netlify.app](https://sagemath.netlify.app/)
-* Managers as of 2024-07: @kwankyu
+* Managers (as of January 2025): @kwankyu
 
 ## [Google Groups](https://github.com/sagemath/sage/wiki/Infrastructure:-Google-Groups)
 
 ## Chat: [sagemath.zulipchat.com](https://sagemath.zulipchat.com/)
-  * admin as of 2024-06: roed, ...
+* Managers (as of June 2024): ? @roed, ... 
 
-## Discourse: [sagemath-test.discourse.group](https://sagemath-test.discourse.group/) (test only)
-  * created 2024-07
-  * admin: mkoeppe, dimpase
+## Discourse: [sagemath-test.discourse.group](https://sagemath-test.discourse.group/) 
+* Test only, created in June 2024
+* Managers: @mkoeppe, @dimpase
 
 ## NumFOCUS
-  * [application](https://github.com/sagemath/sage/wiki/NumFOCUS) (2024-04)
-  * contacts: mkoeppe, kwankyu
+* [application](https://github.com/sagemath/sage/wiki/NumFOCUS) created in April 2024
+* Contacts: @mkoeppe, @kwankyu
 
 ## [gitpod.io](https://gitpod.io/)
-  * [Owner](https://gitpod.io/members) as of 2024-06: @tobiasdiez
+* [Owner](https://gitpod.io/members) (as of June 2024): @tobiasdiez
 
 ## Social networks
-  * [Facebook](https://www.facebook.com/Sage-Math-26593144945/) admin: schilly 
-  * [Twitter/X](https://twitter.com/sagemath) admin: schilly 
-  * [LinkedIn](https://www.linkedin.com/groups/2010654/profile) admin: schilly 
-  * [Mastodon](https://mathstodon.xyz/@sagemath) admin: @dimpase
+* [Facebook](https://www.facebook.com/Sage-Math-26593144945/) admin: @schilly 
+* [Twitter/X](https://twitter.com/sagemath) admin: schilly 
+* [LinkedIn](https://www.linkedin.com/groups/2010654/profile) admin: @schilly 
+* [Mastodon](https://mathstodon.xyz/@sagemath) admin: @dimpase
 
 ## DNS sagemath.org.
-* registrant: was
-* admin: was, schilly
-* tech contact: was, schilly
+* Registrant: @was
+* Admin: @was, @schilly
+* Tech contact: @was, @schilly
 
-## email for sagemath.org. 
-* as of 2024-06, hosted at sagemath.openbsd.amsterdam; sagemath-billing@sagemath.org forwarding
-* admin: [dimpase](mailto:dima@sagemath.org)
-* tech contact: dimpase
+## Email for sagemath.org. 
+* as of June 2024, hosted at sagemath.openbsd.amsterdam; sagemath-billing@sagemath.org forwarding
+* Admin: [@dimpase](mailto:dima@sagemath.org)
+* Tech contact: @dimpase
 
 ## macOS Apple Silicon box
 * in operation since 2022
-* admin: wstein
+* Admin: @wstein
 
 ## [ask.sagemath.org](https://ask.sagemath.org)
 * purpose: webserver where users can get support
