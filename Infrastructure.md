@@ -53,7 +53,7 @@ Question mark means that the information is not confirmed, please edit if you kn
 * [LinkedIn](https://www.linkedin.com/groups/2010654/profile) admin: @schilly 
 * [Mastodon](https://mathstodon.xyz/@sagemath) admin: @dimpase
 
-## Domain name: "sagemath.org"
+## Domain name: sagemath.org
 * registrant: @was
 * admin: @was, @schilly
 * tech contact: @was, @schilly
