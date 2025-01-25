@@ -1,8 +1,6 @@
 This page keeps public information about the infrastructure of Sage organization.
 
-- Question mark means that the information is not confirmed, please edit if you know more.
-- Note the date of your update so that current and stale information can be distinguished.
-- Mark which services still need to find a new home, with the system requirements and the deadline.
+Question mark means that the information is not confirmed, please edit if you know more. 
 
 # Current services
 
@@ -160,6 +158,8 @@ This page keeps public information about the infrastructure of Sage organization
 * https://groups.google.com/g/sage-devel/c/GYKHtknK-CA
 
 # Defunct services
+
+Mark which services still need to find a new home, with the system requirements and the deadline.
 
 ## sagenb.org
 * purpose: public notebook,
