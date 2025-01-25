@@ -5,38 +5,39 @@ Question mark means that the information is not confirmed, please edit if you kn
 
 ## [GitHub organization](https://github.com/sagemath/sage/wiki/Infrastructure:-GitHub-organization)
 * main service: [github.com/sagemath](https://github.com/sagemath) maintenance
-* managers (as of June 2024): @fchapoton, @haraldschilly, @jhpalmieri, @jplab, @mkoeppe, @nthiery, @roed314, @saraedum, @vbraun, @williamstein 
+* managers (as of 2024-06): @fchapoton, @haraldschilly, @jhpalmieri, @jplab, @mkoeppe, @nthiery, @roed314, @saraedum, @vbraun, @williamstein 
 
 ## GitHub donations 
 * main service: [github.com/sponsors/sagemath](https://github.com/sponsors/sagemath) maintenance
-* managers (as of June 2024): @dimpase, @haraldschilly
+* managers (as of 2024-06): @dimpase, @haraldschilly
 
 ## [GitLab organization](https://github.com/sagemath/sage/wiki/Infrastructure:-GitLab-organization)
 * main service: [gitlab.com/sagemath](https://gitlab.com/sagemath) maintenance
-* managers (as of June 2024): @roed.math, @dimpase, @embray, @fchapoton2, @harald.schilly, @saraedum, @defeo, @master.sage, @nthiery, @slel, @videlec
+* managers (as of 2024-06): @roed.math, @dimpase, @embray, @fchapoton2, @harald.schilly, @saraedum, @defeo, @master.sage, @nthiery, @slel, @videlec
 
 ## OpenCollective donations
 * main service: [opencollective.com/sage_math](https://opencollective.com/sage_math) maintenance
-* managers (as of June 2024): @dimpase, @haraldschilly
+* managers (as of 2024-06): @dimpase, @haraldschilly
 
 ## [PyPI](https://github.com/sagemath/sage/wiki/Infrastructure:-PyPI)
 * main service: maintenance of projects deployed to the Python Package Index (PyPI).
 
 ## [DockerHub organization](https://github.com/sagemath/sage/wiki/Infrastructure:-DockerHub-organization)
 * main service: maintenance of [hub.docker.com/u/sagemath](https://hub.docker.com/u/sagemath/)
-* managers (as of June 2024): @saraedum, @mkoeppe, @soehms, sagemath-admins-private@googlegroups.com
+* managers (as of 2024-06): @saraedum, @mkoeppe, @soehms, sagemath-admins-private@googlegroups.com
 
 ## [netlify](https://github.com/sagemath/sage/wiki/Infrastructure:-netlify)
 * main service: maintenance of docs deployed to [sagemath.netlify.app](https://sagemath.netlify.app/)
-* managers (as of January 2025): @kwankyu
+* managers (as of 2025-01): @kwankyu
 
 ## [Google Groups](https://github.com/sagemath/sage/wiki/Infrastructure:-Google-Groups)
+* main service: maintenance of mailing groups in https://groups.google.com
 
 ## Chat: [sagemath.zulipchat.com](https://sagemath.zulipchat.com/)
-* managers (as of June 2024): @roed, ... ?
+* managers (as of 2024-06): @roed, ... ?
 
 ## Discourse: [sagemath-test.discourse.group](https://sagemath-test.discourse.group/) 
-* test only, created in June 2024
+* test only, created in 2024-06
 * managers: @mkoeppe, @dimpase
 
 ## NumFOCUS
@@ -44,7 +45,7 @@ Question mark means that the information is not confirmed, please edit if you kn
 * contacts: @mkoeppe, @kwankyu
 
 ## [gitpod.io](https://gitpod.io/)
-* [owner](https://gitpod.io/members) (as of June 2024): @tobiasdiez
+* [owner](https://gitpod.io/members) (as of 2024-06): @tobiasdiez
 
 ## Social networks
 * [Facebook](https://www.facebook.com/Sage-Math-26593144945/) admin: @schilly 
@@ -58,7 +59,7 @@ Question mark means that the information is not confirmed, please edit if you kn
 * tech contact: @was, @schilly
 
 ## Email for sagemath.org 
-* as of June 2024, hosted at sagemath.openbsd.amsterdam; sagemath-billing@sagemath.org forwarding
+* as of 2024-06, hosted at sagemath.openbsd.amsterdam; sagemath-billing@sagemath.org forwarding
 * admin: [@dimpase](mailto:dima@sagemath.org)
 * tech contact: @dimpase
 
