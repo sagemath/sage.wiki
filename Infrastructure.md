@@ -24,17 +24,17 @@ Question mark means that the information is not confirmed, please edit if you kn
 * main service: maintenance of projects deployed to the Python Package Index (PyPI).
 
 ## [DockerHub organization](https://github.com/sagemath/sage/wiki/Infrastructure:-DockerHub-organization)
-* main service: maintain [hub.docker.com/u/sagemath](https://hub.docker.com/u/sagemath/)
+* main service: maintenance of [hub.docker.com/u/sagemath](https://hub.docker.com/u/sagemath/)
 * managers (as of June 2024): @saraedum, @mkoeppe, @soehms, sagemath-admins-private@googlegroups.com
 
 ## [netlify](https://github.com/sagemath/sage/wiki/Infrastructure:-netlify)
-* main service: maintain docs deployed to [sagemath.netlify.app](https://sagemath.netlify.app/)
+* main service: maintenance of docs deployed to [sagemath.netlify.app](https://sagemath.netlify.app/)
 * managers (as of January 2025): @kwankyu
 
 ## [Google Groups](https://github.com/sagemath/sage/wiki/Infrastructure:-Google-Groups)
 
 ## Chat: [sagemath.zulipchat.com](https://sagemath.zulipchat.com/)
-* managers (as of June 2024): ? @roed, ... 
+* managers (as of June 2024): @roed, ... ?
 
 ## Discourse: [sagemath-test.discourse.group](https://sagemath-test.discourse.group/) 
 * test only, created in June 2024
@@ -58,7 +58,7 @@ Question mark means that the information is not confirmed, please edit if you kn
 * admin: @was, @schilly
 * tech contact: @was, @schilly
 
-## Email for sagemath.org. 
+## Email for sagemath.org 
 * as of June 2024, hosted at sagemath.openbsd.amsterdam; sagemath-billing@sagemath.org forwarding
 * admin: [@dimpase](mailto:dima@sagemath.org)
 * tech contact: @dimpase
@@ -95,7 +95,6 @@ Question mark means that the information is not confirmed, please edit if you kn
 * currently keeping a daily backup of :
   * https://ask.sagemath.org
   * https://wiki.sagemath.org
-
 
 ## [doc.sagemath.org](https://doc.sagemath.org), [planet.sagemath.org](https://planet.sagemath.org), [www.sagemath.org](https://www.sagemath.org)
 * purpose: on-line browsable documentation + web homepage
