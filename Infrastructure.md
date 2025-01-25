@@ -1,4 +1,4 @@
-This page keeps public information about the infrastructure of Sage organization.
+This page keeps public information about the infrastructure of the SageMath organization.
 
 Question mark means that the information is not confirmed, please edit if you know more. 
 
