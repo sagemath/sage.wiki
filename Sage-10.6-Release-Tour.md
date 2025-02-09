@@ -6,9 +6,15 @@ For the current stable version, see the [Sage 10.5 Release Tour](https://github.
 
 ## Development tools
 
+## LaTeX
+
+* We now delay LaTeX feature tests (LuaLaTeX, XeTeX, etc.) as long as possible to avoid compiling LaTeX code when (for example) all you want to do is obtain the LaTeX representation of a matrix. As a side effect, the "engine" field of the LaTeX preferences dictionary now defaults to `None` rather than an engine name. [#39430](https://github.com/sagemath/sage/pull/39430)
+
 ## Modularization
 
 ## Deprecations
+
+* The `sage.misc.latex.default_engine()` function is now deprecated. It is being removed from the public interface in favor of the internal `_default_engine()`. [#39430](https://github.com/sagemath/sage/pull/)
 
 ## Availability and installation help
 
