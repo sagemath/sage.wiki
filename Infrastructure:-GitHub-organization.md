@@ -1,5 +1,5 @@
 * Tasks:
-  - Create, remove, rename repositories
+  - Create and remove [repositories](https://github.com/orgs/sagemath/repositories)
   - Add people to the Triage role when appropriate
   - Create new labels when appropriate
   - Monitor/configure the GH Actions workflow that updates labels https://groups.google.com/g/sage-devel/c/sulCa-6EZRA/m/6P6ZCCzkAAAJ
