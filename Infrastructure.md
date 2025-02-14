@@ -20,7 +20,7 @@ Question mark means that the information is not confirmed, please edit if you kn
 * managers (as of 2024-06): @dimpase, @haraldschilly
 
 ## [PyPI](https://github.com/sagemath/sage/wiki/Infrastructure:-PyPI)
-* main service: maintenance of projects deployed to the Python Package Index (PyPI).
+* main service: maintenance of projects deployed to the Python Package Index (PyPI)
 
 ## [DockerHub organization](https://github.com/sagemath/sage/wiki/Infrastructure:-DockerHub-organization)
 * main service: maintenance of [hub.docker.com/u/sagemath](https://hub.docker.com/u/sagemath/)
