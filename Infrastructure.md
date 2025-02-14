@@ -33,11 +33,13 @@ Question mark means that the information is not confirmed, please edit if you kn
 ## [Google Groups](https://github.com/sagemath/sage/wiki/Infrastructure:-Google-Groups)
 * main service: maintenance of mailing groups in https://groups.google.com
 
-## Chat: [sagemath.zulipchat.com](https://sagemath.zulipchat.com/)
-* managers (as of 2024-06): @roed, ... ?
+## zulipchat
+* main service: maintenance of [sagemath.zulipchat.com](https://sagemath.zulipchat.com/)
+* managers (as of 2024-06): @roed
 
-## Discourse: [sagemath-test.discourse.group](https://sagemath-test.discourse.group/) 
+## Discourse
 * test only, created in 2024-06
+* main service: maintenance of [sagemath-test.discourse.group](https://sagemath-test.discourse.group/) 
 * managers: @mkoeppe, @dimpase
 
 ## NumFOCUS
@@ -45,7 +47,7 @@ Question mark means that the information is not confirmed, please edit if you kn
 * contacts: @mkoeppe, @kwankyu
 
 ## [gitpod.io](https://gitpod.io/)
-* [owner](https://gitpod.io/members) (as of 2024-06): @tobiasdiez
+* manager (as of 2024-06): @tobiasdiez (see https://gitpod.io/members) 
 
 ## Social networks
 * [Facebook](https://www.facebook.com/Sage-Math-26593144945/) admin: @schilly 
