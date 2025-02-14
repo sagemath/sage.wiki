@@ -1,7 +1,8 @@
-* [Owners](https://github.com/orgs/sagemath/people?query=role%3Aowner) as of 2024-06: @fchapoton, @haraldschilly, @jhpalmieri, @jplab, @mkoeppe, @nthiery, @roed314, @saraedum, @vbraun, @williamstein
-
-* Maintainers role: Duties, privileges, appointment procedure
-
+* Tasks:
+  - Create, remove, rename repositories
+  - Add people to the Triage role when appropriate
+  - Create new labels when appropriate
+  - Monitor/configure the GH Actions workflow that updates labels https://groups.google.com/g/sage-devel/c/sulCa-6EZRA/m/6P6ZCCzkAAAJ
 * Daily tasks:
   - Approve [workflow runs for PRs by new contributors that are waiting for approval](https://github.com/sagemath/sage/actions?query=is%3Aaction_required++)
     - this requires at least "Write" privileges, see https://docs.github.com/en/actions/managing-workflow-runs/approving-workflow-runs-from-public-forks#about-workflow-runs-from-public-forks
@@ -14,7 +15,3 @@
   - Monitor the long-running CI workflows of development releases (check for broken optional packages)
   - Organize preparation of [Release Tours](https://wiki.sagemath.org/ReleaseTours)
   - Open a new release milestone when it is time
-* Other tasks:
-  - Add people to the Triage role when appropriate
-  - Create new labels when appropriate
-  - Monitor/configure the GH Actions workflow that updates labels https://groups.google.com/g/sage-devel/c/sulCa-6EZRA/m/6P6ZCCzkAAAJ
