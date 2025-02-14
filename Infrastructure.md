@@ -4,19 +4,19 @@ Question mark means that the information is not confirmed, please edit if you kn
 # Current services
 
 ## [GitHub organization](https://github.com/sagemath/sage/wiki/Infrastructure:-GitHub-organization)
-* main service: [github.com/sagemath](https://github.com/sagemath) maintenance
+* main service: maintenance of [github.com/sagemath](https://github.com/sagemath)
 * managers (as of 2025-02): @roed314, @saraedum, @fchapoton, @haraldschilly, @jhpalmieri, @jplab, @nthiery, @vbraun, @williamstein 
 
 ## GitHub donations 
-* main service: [github.com/sponsors/sagemath](https://github.com/sponsors/sagemath) maintenance
+* main service: maintenance of [github.com/sponsors/sagemath](https://github.com/sponsors/sagemath)
 * managers (as of 2024-06): @dimpase, @haraldschilly
 
 ## [GitLab organization](https://github.com/sagemath/sage/wiki/Infrastructure:-GitLab-organization)
-* main service: [gitlab.com/sagemath](https://gitlab.com/sagemath) maintenance
+* main service: maintenance of [gitlab.com/sagemath](https://gitlab.com/sagemath)
 * managers (as of 2024-06): @roed.math, @dimpase, @embray, @fchapoton2, @harald.schilly, @saraedum, @defeo, @master.sage, @nthiery, @slel, @videlec
 
 ## OpenCollective donations
-* main service: [opencollective.com/sage_math](https://opencollective.com/sage_math) maintenance
+* main service: maintenance of [opencollective.com/sage_math](https://opencollective.com/sage_math)
 * managers (as of 2024-06): @dimpase, @haraldschilly
 
 ## [PyPI](https://github.com/sagemath/sage/wiki/Infrastructure:-PyPI)
