@@ -5,7 +5,7 @@ Question mark means that the information is not confirmed, please edit if you kn
 
 ## [GitHub organization](https://github.com/sagemath/sage/wiki/Infrastructure:-GitHub-organization)
 * main service: [github.com/sagemath](https://github.com/sagemath) maintenance
-* managers (as of 2024-06): @roed314, @fchapoton, @haraldschilly, @jhpalmieri, @jplab, @mkoeppe, @nthiery, @saraedum, @vbraun, @williamstein 
+* managers (as of 2025-02): @roed314, @saraedum, @fchapoton, @haraldschilly, @jhpalmieri, @jplab, @nthiery, @vbraun, @williamstein 
 
 ## GitHub donations 
 * main service: [github.com/sponsors/sagemath](https://github.com/sponsors/sagemath) maintenance
