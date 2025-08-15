@@ -29,13 +29,15 @@
 - [PRs that involve me](https://github.com/sagemath/sage/issues?q=is:pr+is:open+involves:@me+sort:updated-desc) &nbsp;&bull;&nbsp; 
   [Issues that involve me](https://github.com/sagemath/sage/issues?q=is:issue+is:open+involves:@me+sort:updated-desc)  
   
-## [Checks](https://github.com/sagemath/sage/actions) <!-- :sunny: :cloud: -->
+## [Checks for last release](https://github.com/sagemath/sage/actions) <!-- :sunny: :cloud: -->
 
 - [Build & Test](https://github.com/sagemath/sage/actions/workflows/build.yml?query=branch%3Adevelop+event%3Apush) &nbsp;&bull;&nbsp; 
   [Lint](https://github.com/sagemath/sage/actions/workflows/lint.yml?query=branch%3Adevelop+event%3Apush) &nbsp;&bull;&nbsp; 
   [Build documentation](https://github.com/sagemath/sage/actions/workflows/doc-build.yml?query=branch%3Adevelop+event%3Apush)  
 
-## [Documentation](https://doc-release--sagemath.netlify.app/)
+## [Documentation for last release](https://doc-release--sagemath.netlify.app/)
+
+This build contains full documentation with live examples and pdf docs.
 
 - [Reference Manual](https://doc-release--sagemath.netlify.app/html/en/reference/index.html) &nbsp;&bull;&nbsp; [Developer Guide](https://doc-release--sagemath.netlify.app/html/en/developer/index.html) &nbsp;&bull;&nbsp; [Installation Guide](https://doc-release--sagemath.netlify.app/html/en/installation/index.html)
 
