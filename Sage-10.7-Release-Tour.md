@@ -1,3 +1,2 @@
-These are the work-in-progress release notes for the 10.7 release. Contributions are welcome!
+[Sage 10.6](https://github.com/sagemath/sage/releases/tag/10.6) was released on August 10, 2025. This is the current stable release.
 
-For the current stable version, see the [Sage 10.6 Release Tour](https://github.com/sagemath/sage/wiki/Sage-10.6-Release-Tour).
