@@ -138,9 +138,9 @@ See [this post on sage-devel](https://groups.google.com/d/msg/sage-devel/jdLfIKQ
 ## Nix
 
 * Nix package manager: https://nixos.org/nix/
-* Sage package: https://github.com/NixOS/nixpkgs/tree/master/pkgs/applications/science/math/sage
+* Sage package: https://github.com/NixOS/nixpkgs/blob/master/pkgs/by-name/sa/sage
 * Distribution-agnostic, functional, declarative package managing.
-* Should always have 0 doctest failures. To achieve that, [some](https://github.com/NixOS/nixpkgs/tree/master/pkgs/applications/science/math/sage/default.nix) dependency versions are pinned. That is not an issue because Nix allows multiple versions of a package to be installed at the same time. However the goal is to minimize the amount of pinned dependencies.
+* Should always have 0 doctest failures. To achieve that, [some](https://github.com/NixOS/nixpkgs/blob/master/pkgs/by-name/sa/sage/package.nix) dependency versions are pinned. That is not an issue because Nix allows multiple versions of a package to be installed at the same time. However the goal is to minimize the amount of pinned dependencies.
 * Should work on most Linux distributions. More precisely any Linux distro where the Nix package manager is available, e.g. [ArchLinux](https://aur.archlinux.org/packages/nix), Debian, [others](https://nixos.org/nix/) -- definitely works on [NixOS](https://nixos.org/).
 * Tested on x86 Linux. Probably works on ARM but that is as of yet untested.
 * Could run on Darwin, but currently doesn't since some dependencies don't have Darwin-specific patches. If you're a Darwin user, help with that would be very much appreciated. This is [work in progress](https://github.com/NixOS/nixpkgs/pull/45364).
