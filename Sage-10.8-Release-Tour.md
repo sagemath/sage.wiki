@@ -6,4 +6,4 @@ For the current stable version, see the [Sage 10.7 Release Tour](https://github.
 
 Methods returning the number of objects are now consistently named `number_of_*`, or, in exceptional cases, `n_*`.  For example, we now have `number_of_spanning_trees` and `n_vertices`.
 
-Proposal: Methods returning a list of counts should be named `*_count`, for example, `triangles_count` or `linear_intervals_count`.
+Proposal: Methods returning a calculated count should be named `*_count`, for example, `triangles_count` or `linear_intervals_count`.
