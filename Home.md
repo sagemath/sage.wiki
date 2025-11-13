@@ -35,7 +35,7 @@
   [Lint](https://github.com/sagemath/sage/actions/workflows/lint.yml?query=branch%3Adevelop+event%3Apush) &nbsp;&bull;&nbsp; 
   [Build documentation](https://github.com/sagemath/sage/actions/workflows/doc-build.yml?query=branch%3Adevelop+event%3Apush)  
 
-## [Documentation for last release](https://doc-release--sagemath.netlify.app/)
+## [Documentation for the last release](https://doc-release--sagemath.netlify.app/)
 
 - [Reference Manual](https://doc-release--sagemath.netlify.app/html/en/reference/index.html) &nbsp;&bull;&nbsp; [Developer Guide](https://doc-release--sagemath.netlify.app/html/en/developer/index.html) &nbsp;&bull;&nbsp; [Installation Guide](https://doc-release--sagemath.netlify.app/html/en/installation/index.html)
 
