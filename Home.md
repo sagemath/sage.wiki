@@ -29,7 +29,7 @@
 - [PRs that involve me](https://github.com/sagemath/sage/issues?q=is:pr+is:open+involves:@me+sort:updated-desc) &nbsp;&bull;&nbsp; 
   [Issues that involve me](https://github.com/sagemath/sage/issues?q=is:issue+is:open+involves:@me+sort:updated-desc)  
   
-## [Checks for last release](https://github.com/sagemath/sage/actions) <!-- :sunny: :cloud: -->
+## [Checks for the last release](https://github.com/sagemath/sage/actions) <!-- :sunny: :cloud: -->
 
 - [Build & Test](https://github.com/sagemath/sage/actions/workflows/build.yml?query=branch%3Adevelop+event%3Apush) &nbsp;&bull;&nbsp; 
   [Lint](https://github.com/sagemath/sage/actions/workflows/lint.yml?query=branch%3Adevelop+event%3Apush) &nbsp;&bull;&nbsp; 
