@@ -1,4 +1,5 @@
-- [10.8](Sage-10.8-Release-Tour) &bull;
+- [10.9](Sage-10.9-Release-Tour) &bull;
+  [10.8](Sage-10.8-Release-Tour) &bull;
   [10.7](Sage-10.7-Release-Tour) &bull;
   [10.6](Sage-10.6-Release-Tour) &bull;
   [10.5](Sage-10.5-Release-Tour) &bull;
