@@ -1,6 +1,4 @@
-[Sage 10.1](https://github.com/sagemath/sage/releases/tag/10.1) was released on Aug 20, 2023.
-
-Here is an overview of some of the main changes in this version.
+[Sage 10.1](https://github.com/sagemath/sage/releases/tag/10.1) was released on Aug 20, 2023. Here is an overview of some of the main changes in this version.
 
 ## Graph Theory
 
