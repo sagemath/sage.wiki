@@ -1,6 +1,4 @@
-[Sage 10.6](https://github.com/sagemath/sage/releases/tag/10.6) was released on April 1, 2025. This is the current stable release.
-
-Here is an overview of some of the main changes in this version.
+[Sage 10.6](https://github.com/sagemath/sage/releases/tag/10.6) was released on April 1, 2025. Here is an overview of some of the main changes in this version.
 
 ## Platform support
 
