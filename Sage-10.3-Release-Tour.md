@@ -1,6 +1,4 @@
-[Sage 10.3](https://github.com/sagemath/sage/releases/tag/10.3) was released on Mar 19, 2024. A newer stable version is available: See the [Sage 10.4 Release Tour](https://github.com/sagemath/sage/wiki/Sage-10.4-Release-Tour).
-
-Here is an overview of some of the main changes in this version.
+[Sage 10.3](https://github.com/sagemath/sage/releases/tag/10.3) was released on Mar 19, 2024. Here is an overview of some of the main changes in this version.
 
 ## User interface: JupyterLab, Notebook 7, IPython 8.18
 
