@@ -1,6 +1,4 @@
-[Sage 10.0](https://github.com/sagemath/sage/releases/tag/10.0) was released on May 20, 2023.
-
-Here is an overview of some of the main changes in this version.
+[Sage 10.0](https://github.com/sagemath/sage/releases/tag/10.0) was released on May 20, 2023. Here is an overview of some of the main changes in this version.
 
 ## Documentation
 
