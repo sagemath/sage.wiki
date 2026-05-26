@@ -1,6 +1,4 @@
-These are the work-in-progress release notes for the 10.9 release. Contributions are welcome! 
-
-For the current stable version, see the [Sage 10.8 Release Tour](https://github.com/sagemath/sage/wiki/Sage-10.8-Release-Tour).
+[Sage 10.9](https://github.com/sagemath/sage/releases/tag/10.9) was released on May 5, 2026. This is the current stable release.
 
 ### Pre-commit hook
 We created a custom `pre-commit` hook (a bash script — `git-hooks/pre-commit`), designed to run automatically before every `git commit` attempt ([#39085](https://github.com/sagemath/sage/pull/39085/changes)). It uses `ruff`, `cython-lint`, and `clang-format` to locally check for formatting issues in `Python`, `Cython`, and `C` files, respectively. It also offers partial auto-formatting abilities (except for `Cython` files) when invoked with an appropriate flag. Developers who wish to activate it, can run
