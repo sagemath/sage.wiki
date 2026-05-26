@@ -1,4 +1,4 @@
-[Sage 10.8](https://github.com/sagemath/sage/releases/tag/10.8) was released on December 19, 2025. This is the current stable release.
+[Sage 10.8](https://github.com/sagemath/sage/releases/tag/10.8) was released on December 19, 2025. 
 
 ### Naming conventions
 
