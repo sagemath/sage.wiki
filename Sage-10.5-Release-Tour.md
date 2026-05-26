@@ -1,6 +1,4 @@
-[Sage 10.5](https://github.com/sagemath/sage/releases/tag/10.5) was released on December 4, 2024. This is the current stable release.
-
-Here is an overview of some of the main changes in this version.
+[Sage 10.5](https://github.com/sagemath/sage/releases/tag/10.5) was released on December 4, 2024. Here is an overview of some of the main changes in this version.
 
 ## Matroids
 
