@@ -6,4 +6,4 @@ For the current stable version, see the [Sage 10.9 Release Tour](https://github.
 
 ### Growth Diagrams and Dual Graded Graphs
 
-Growth diagrams now have a dedicated LaTeX method, which supports arbitrary edge and vertex labels.  Moreover, the testsuite now checks that the implemented forward and backward rules respect the basic invariants, which makes it even easier to add new growth diagrams.  Finally, the growth diagrams due to Stephanie van Willigenburg, *Dual graphs from noncommutative and quasisymmetric Schur functions, have been added to the library.
+Growth diagrams now have a dedicated LaTeX method, which supports arbitrary edge and vertex labels.  Moreover, the testsuite now checks that the implemented forward and backward rules respect the basic invariants, which makes it even easier to add new growth diagrams.  Finally, the growth diagrams due to Stephanie van Willigenburg, *Dual graphs from noncommutative and quasisymmetric Schur functions*, have been added to the library. [#41764](https://github.com/sagemath/sage/pull/41764), #42079(https://github.com/sagemath/sage/pull/42079)
