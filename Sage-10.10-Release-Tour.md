@@ -1,3 +1,9 @@
 These are the work-in-progress release notes for the 10.10 release. Contributions are welcome! 
 
 For the current stable version, see the [Sage 10.9 Release Tour](https://github.com/sagemath/sage/wiki/Sage-10.9-Release-Tour).
+
+## Combinatorics
+
+### Growth Diagrams and Dual Graded Graphs
+
+Growth diagrams now have a dedicated LaTeX method, which supports arbitrary edge and vertex labels.  Moreover, the testsuite now checks that the implemented forward and backward rules respect the basic invariants, which makes it even easier to add new growth diagrams.  Finally, the growth diagrams due to Stephanie van Willigenburg, *Dual graphs from noncommutative and quasisymmetric Schur functions, have been added to the library.
