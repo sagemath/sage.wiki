@@ -11,3 +11,27 @@ Growth diagrams now have a dedicated LaTeX method, which supports arbitrary edge
 ## Matroids
 
 The method `is_quaternary` is now available. A matroid is quaternary (i.e., $\text{GF}(4)$-representable) if and only if it has no minor isomorphic to any of the matroids $U_{2, 6}$, $U_{4, 6}$, $P_6$, $F_7^-$, $(F_7^-)^*$, $P_8$, and $P_8^=$. [#42305](https://github.com/sagemath/sage/pull/42305)
+
+## Multi-polynomial ideals
+
+We have extended support to the integers by integrating the following functions from Singular's `primdecint.lib`  [#42386](https://github.com/sagemath/sage/pull/42386):
+
+```
+ primdecZ(I);       compute the primary decomposition of ideal I
+ minAssZ(I);        compute the minimal associated primes of I
+ radicalZ(I);       compute the radical of I
+ heightZ(I);        compute the height of I
+ equidimZ(I);       compute the equidimensional part of I
+ intersectZ(I,J)    compute the intersection of I and J
+```
+
+Usage example:
+```python
+sage: R.<x, y> = PolynomialRing(ZZ, 2)
+sage: I = R.ideal(x^2 + 1, y^2 + 1)
+sage: I.minimal_associated_primes()
+[Ideal (x - y, y^2 + 1) of Multivariate Polynomial Ring in x, y over Integer Ring,
+ Ideal (x + y, y^2 + 1) of Multivariate Polynomial Ring in x, y over Integer Ring]
+ ```
+ This used to yield a `ValueError: Coefficient ring must be a field for function 'minimal_associated_primes'`.
+ 
