@@ -35,3 +35,6 @@ sage: I.minimal_associated_primes()
  ```
  This used to yield a `ValueError: Coefficient ring must be a field for function 'minimal_associated_primes'`.
  
+## Old Parents
+
+In 2008, `Parent` in `parent_old.py`, `ParentWithGens` and `ParentWithBase` were deprecated.  With this release, they are gone!
