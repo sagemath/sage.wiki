@@ -6,7 +6,7 @@ For the current stable version, see the [Sage 10.9 Release Tour](https://github.
 
 ### Growth Diagrams and Dual Graded Graphs
 
-Growth diagrams now have a dedicated LaTeX method, which supports arbitrary edge and vertex labels.  Moreover, the testsuite now checks that the implemented forward and backward rules respect the basic invariants, which makes it even easier to add new growth diagrams.  Finally, the growth diagrams due to Stephanie van Willigenburg, *Dual graphs from noncommutative and quasisymmetric Schur functions*, have been added to the library. [#41764](https://github.com/sagemath/sage/pull/41764), [#42079](https://github.com/sagemath/sage/pull/42079)
+Growth diagrams now have a dedicated LaTeX method, which supports arbitrary edge and vertex labels.  Moreover, the testsuite now checks that the implemented forward and backward rules respect the basic invariants, which makes it even easier to add new growth diagrams.  Finally, the growth diagrams due to Stephanie van Willigenburg, *Dual graphs from noncommutative and quasisymmetric Schur functions*, have been added to the library. [#41764](https://github.com/sagemath/sage/pull/41764) [#42079](https://github.com/sagemath/sage/pull/42079)
 
 ## Matroids
 
@@ -35,6 +35,10 @@ sage: I.minimal_associated_primes()
  ```
  This used to yield a `ValueError: Coefficient ring must be a field for function 'minimal_associated_primes'`.
  
+## Documentation
+
+Sage documentation with live examples is revived. Check the documentation in the [Wiki](https://github.com/sagemath/sage/wiki). [#42529](https://github.com/sagemath/sage/pull/42529)
+
 ## Old Parents
 
 In 2008, `Parent` in `parent_old.py`, `ParentWithGens` and `ParentWithBase` were deprecated.  With this release, they are gone!
