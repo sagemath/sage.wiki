@@ -10,11 +10,12 @@ Growth diagrams now have a dedicated LaTeX method, which supports arbitrary edge
 
 ## Matroids
 
-The method `is_quaternary` is now available. A matroid is quaternary (i.e., $\text{GF}(4)$-representable) if and only if it has no minor isomorphic to any of the matroids $U_{2, 6}$, $U_{4, 6}$, $P_6$, $F_7^-$, $(F_7^-)^*$, $P_8$, and $P_8^=$. [#42305](https://github.com/sagemath/sage/pull/42305)
+The methods `beta_invariant` ([#42622](https://github.com/sagemath/sage/pull/42622)) and `is_quaternary` ([#42305](https://github.com/sagemath/sage/pull/42305))
+ are now available. A matroid is quaternary (i.e., $\text{GF}(4)$-representable) if and only if it has no minor isomorphic to any of the matroids $U_{2, 6}$, $U_{4, 6}$, $P_6$, $F_7^-$, $(F_7^-)^*$, $P_8$, and $P_8^=$.
 
 ## Multi-polynomial ideals
 
-We have extended support to the integers by integrating the following functions from Singular's `primdecint.lib`  [#42386](https://github.com/sagemath/sage/pull/42386):
+We have extended support to the integers by integrating the following functions from Singular's `primdecint.lib` ([#42386](https://github.com/sagemath/sage/pull/42386)):
 
 ```
  primdecZ(I);       compute the primary decomposition of ideal I
