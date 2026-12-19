@@ -1,6 +1,6 @@
-These are the work-in-progress release notes for the 10.10 release. Contributions are welcome! 
+These are the release notes for the 10.10 release. Contributions are still welcome! 
 
-For the current stable version, see the [Sage 10.9 Release Tour](https://github.com/sagemath/sage/wiki/Sage-10.9-Release-Tour).
+For the current stable version, see the [Sage 10. Release Tour](https://github.com/sagemath/sage/wiki/Sage-10.9-Release-Tour).
 
 ## Combinatorics
 
