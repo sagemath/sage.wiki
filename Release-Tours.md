@@ -1,4 +1,6 @@
-- [10.10](Sage-10.10-Release-Tour) (in development) &bull;
+- [11.0](Sage-11.0-Release-Tour) (in development) &bull;
+
+- [10.10](Sage-10.10-Release-Tour) &bull;
   [10.9](Sage-10.9-Release-Tour) &bull;
   [10.8](Sage-10.8-Release-Tour) &bull;
   [10.7](Sage-10.7-Release-Tour) &bull;
